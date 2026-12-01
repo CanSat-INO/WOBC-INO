@@ -307,6 +307,40 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "終端抵抗はどの基板につけるか検討"
+		(exclude_from_sim no)
+		(at 196.088 155.702 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+		)
+		(uuid "70328ad0-0831-4590-b57a-7d869a1c43af")
+	)
+	(text "コネクタに名前つけてあげて"
+		(exclude_from_sim no)
+		(at 186.182 163.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+		)
+		(uuid "e689e3a8-e5a3-451c-9121-c51c73a424ae")
+	)
+	(text "→\nこんな感じで配線ちょっと出してあげたほうが見やすい"
+		(exclude_from_sim no)
+		(at 128.778 101.854 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify right)
+		)
+		(uuid "f25273ce-2916-44b0-921b-7563613e1e8c")
+	)
 	(junction
 		(at 138.43 153.67)
 		(diameter 0)
@@ -342,6 +376,16 @@
 			(type default)
 		)
 		(uuid "0c2ea7b2-0767-4e5a-a818-d537796755a0")
+	)
+	(wire
+		(pts
+			(xy 132.08 105.41) (xy 143.51 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "169617e8-e02e-4eda-88d0-2037bd1ae56e")
 	)
 	(wire
 		(pts
@@ -402,6 +446,16 @@
 			(type default)
 		)
 		(uuid "513f9390-9592-4301-be28-db455e078faa")
+	)
+	(wire
+		(pts
+			(xy 132.08 101.6) (xy 143.51 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c256e77-9d94-4b24-82e0-f355524296cb")
 	)
 	(wire
 		(pts
@@ -475,6 +529,26 @@
 	)
 	(wire
 		(pts
+			(xy 132.08 109.22) (xy 143.51 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f2b6632-8389-47c3-b22a-269ed75e3fb9")
+	)
+	(wire
+		(pts
+			(xy 132.08 113.03) (xy 143.51 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7da51d2-ebfd-494a-aac8-5eab109fb977")
+	)
+	(wire
+		(pts
 			(xy 151.13 149.86) (xy 157.48 149.86)
 		)
 		(stroke
@@ -524,12 +598,12 @@
 		(uuid "f1ea1bcf-6e90-4ff9-ac35-308acd597992")
 	)
 	(label "ENC_L_A"
-		(at 143.51 101.6 180)
+		(at 132.08 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "0f9f4b38-27e2-42a6-a0c0-dc376129b06f")
 	)
@@ -614,12 +688,12 @@
 		(uuid "3dc04534-6846-4dff-8ca1-f229aebed83c")
 	)
 	(label "ENC_R_A"
-		(at 143.51 109.22 180)
+		(at 132.08 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "4796ff7f-46a2-41f3-9e00-9031bb377795")
 	)
@@ -634,12 +708,12 @@
 		(uuid "592c4c58-9630-43e4-bd01-3e9eb9131349")
 	)
 	(label "ENC_R_B"
-		(at 143.51 113.03 180)
+		(at 132.08 113.03 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "6e365dd5-c1c2-4809-931e-80cf7953b891")
 	)
@@ -764,12 +838,12 @@
 		(uuid "c6b9405e-f041-49e7-92a2-8d948990f661")
 	)
 	(label "ENC_L_B"
-		(at 143.51 105.41 180)
+		(at 132.08 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "d195aaf8-dc0e-469e-af00-64f1b61b01fe")
 	)

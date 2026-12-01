@@ -2228,6 +2228,18 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "ここは書き込み用だけでいいんじゃない？"
+		(exclude_from_sim no)
+		(at 61.976 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "35fe0996-8bb0-45d9-88cb-883c823f9f51")
+	)
 	(text "3.3V降圧（電池）"
 		(exclude_from_sim no)
 		(at 83.566 38.354 0)
@@ -2237,6 +2249,30 @@
 			)
 		)
 		(uuid "46582e8c-10ad-41ab-beb2-072ccedea7bf")
+	)
+	(text "そもそもDCDCがいらない"
+		(exclude_from_sim no)
+		(at 198.374 46.228 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "4d56084e-89d3-4035-bf3d-4999a7146c34")
+	)
+	(text "USBorLiPo→DCDC→3.3vが良い気がする"
+		(exclude_from_sim no)
+		(at 81.28 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "657da8d2-2f17-471c-a8a2-250e45261e32")
 	)
 	(text "USBか電池か決める"
 		(exclude_from_sim no)
@@ -2257,6 +2293,30 @@
 			)
 		)
 		(uuid "83a18746-5471-47ca-8379-4e9ed08f4b4b")
+	)
+	(text "↑見た目どうにかならんか"
+		(exclude_from_sim no)
+		(at 232.156 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "9ee98acd-d4c5-474e-a629-ad046bc1f27f")
+	)
+	(text "これは上のVIN直結のほうがわかりやすい気がするけど→\n特別な理由ある？"
+		(exclude_from_sim no)
+		(at 25.146 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "a31c60ca-4be9-4db2-9801-e0ed921e329d")
 	)
 	(text "3.3Vに降圧（USB）"
 		(exclude_from_sim no)
@@ -2288,6 +2348,18 @@
 		)
 		(uuid "bf589c89-5098-4d1a-8079-7207f3a8cfa0")
 	)
+	(text "出力電流足りないと思う"
+		(exclude_from_sim no)
+		(at 117.856 98.552 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "c995e4a9-8b0b-413d-89d9-7cdf9bf9c5d1")
+	)
 	(text "充電USB\n"
 		(exclude_from_sim no)
 		(at 86.36 106.172 0)
@@ -2297,6 +2369,30 @@
 			)
 		)
 		(uuid "d658cafc-dc12-4359-9f93-28803cb12bd1")
+	)
+	(text "TPS565201も検討してみてほしい\nCMGのサーボ電源で使ったやつで\n回路は存在してるから，流用はできる\nこっちはチップのハンダが難しそう"
+		(exclude_from_sim no)
+		(at 193.802 33.528 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "dd9a9249-9136-4ea6-9121-225c39bacb50")
+	)
+	(text "←これパスコン？\nだとしたらDCDCにはいらないと思う"
+		(exclude_from_sim no)
+		(at 111.506 55.118 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "f2b466e9-c964-4ff9-9240-73472e4f6587")
 	)
 	(junction
 		(at 104.14 114.3)
@@ -3662,6 +3758,7 @@
 	(symbol
 		(lib_id "Library:L")
 		(at 96.52 66.04 270)
+		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3669,7 +3766,7 @@
 		(dnp no)
 		(uuid "0748bfa1-48f7-4e75-8e97-352f64ddef3b")
 		(property "Reference" "L1"
-			(at 96.774 63.246 90)
+			(at 95.25 63.246 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3677,7 +3774,7 @@
 			)
 		)
 		(property "Value" "2.2u"
-			(at 96.774 65.024 90)
+			(at 95.25 61.468 90)
 			(effects
 				(font
 					(size 1.27 1.27)

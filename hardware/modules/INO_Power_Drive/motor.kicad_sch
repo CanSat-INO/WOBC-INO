@@ -1951,6 +1951,42 @@
 		)
 		(uuid "0046d0de-aa58-4670-b62e-efe0fbcde29c")
 	)
+	(text "INA240を使うかは検討\n俺はあまりESPのADCを信頼していない"
+		(exclude_from_sim no)
+		(at 164.592 147.828 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "03ebc435-f681-4d35-bf80-e8110555f6a6")
+	)
+	(text "形きもい"
+		(exclude_from_sim no)
+		(at 95.25 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "0bddbbeb-9e63-4a8a-a95b-94bbd10cbcfb")
+	)
+	(text "全体的にラベルが若干多い気がする\nINAのところとかは実際に配線してもいいんではとは思った\nでもこれは見た目の問題だから必須ではない"
+		(exclude_from_sim no)
+		(at 170.942 41.656 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "0d368ec3-b9f2-4e53-bb5a-a14b9084170a")
+	)
 	(text "ここの差をINAが読む"
 		(exclude_from_sim no)
 		(at 163.576 74.168 0)
@@ -1960,6 +1996,30 @@
 			)
 		)
 		(uuid "1107ad11-27e5-4849-a8bd-40ebe518aa8f")
+	)
+	(text "↑形きもい"
+		(exclude_from_sim no)
+		(at 97.282 152.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify right)
+		)
+		(uuid "5e4324a2-2093-41b0-bf83-531471ffc5fa")
+	)
+	(text "コネクタに名前つけてあげて"
+		(exclude_from_sim no)
+		(at 230.632 84.074 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "a4dc207b-0201-468b-b062-c5f229e72e6d")
 	)
 	(text "N20のON/OFF"
 		(exclude_from_sim no)

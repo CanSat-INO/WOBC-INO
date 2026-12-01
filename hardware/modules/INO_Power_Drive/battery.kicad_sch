@@ -3183,6 +3183,18 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "FuseはPolyFuseのほうが良いかな"
+		(exclude_from_sim no)
+		(at 28.448 92.456 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "0481c40d-e07a-4ca9-bc25-3b523644d022")
+	)
 	(text "シャント抵抗\n"
 		(exclude_from_sim no)
 		(at 49.53 102.108 0)
@@ -3192,6 +3204,18 @@
 			)
 		)
 		(uuid "228607ff-2407-4691-83a6-864c2710d920")
+	)
+	(text "↓これつながってる？"
+		(exclude_from_sim no)
+		(at 48.514 149.098 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "2afc99b3-f1c2-4643-8d25-aba888b86e32")
 	)
 	(text "USB-Cとお話"
 		(exclude_from_sim no)
@@ -3213,6 +3237,42 @@
 		)
 		(uuid "52e78223-995a-41cc-8aba-d27a928c7115")
 	)
+	(text "シールドは余裕あればGND直結じゃないほうが良いんだけど，まぁ変えなくてもいいかなくらい"
+		(exclude_from_sim no)
+		(at 113.03 194.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "6c38fccc-b8a3-40cb-8cd3-abe5ffbe3dea")
+	)
+	(text "Vbusはシャント抵抗の後が良いかも\n俺がやった配線かもしれなくてごめんだけど"
+		(exclude_from_sim no)
+		(at 38.608 119.634 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "6d31c17d-d6f5-4b9f-bf29-d783907f5f5d")
+	)
+	(text "回路の定数とかは見てない\nのでAIにレビューしてもらって"
+		(exclude_from_sim no)
+		(at 215.392 79.502 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "735daec5-65af-43d5-8ead-d4a4fdaafd2b")
+	)
 	(text "LiPo充電（昇圧）"
 		(exclude_from_sim no)
 		(at 170.18 64.77 0)
@@ -3222,6 +3282,18 @@
 			)
 		)
 		(uuid "74b9debe-3175-485f-a2a9-e74cddda3d42")
+	)
+	(text "←これは回転させて\n  読みやすい方に（文字）"
+		(exclude_from_sim no)
+		(at 210.312 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "8a413bf7-5d72-426f-951e-e307287a9a46")
 	)
 	(text "ヒューズ"
 		(exclude_from_sim no)
@@ -3243,6 +3315,18 @@
 		)
 		(uuid "cbbe5c6f-d644-41ba-89a0-b55915c83425")
 	)
+	(text "このIC俺が調べた限りソフト側で対応してもらわないとあまり意味がないっぽいから\nソフト担当にこれ使うように引き継ぎ必須"
+		(exclude_from_sim no)
+		(at 51.562 130.556 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "da7bd17b-1aa2-43cf-9943-d9540a0d49f6")
+	)
 	(text "充電用USB-C\n"
 		(exclude_from_sim no)
 		(at 144.78 136.144 0)
@@ -3262,6 +3346,18 @@
 			)
 		)
 		(uuid "e9be54ab-b675-47ea-9b68-df53fb603a0b")
+	)
+	(text "名前"
+		(exclude_from_sim no)
+		(at 252.476 106.426 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "f4f16eb3-2f98-45db-ab78-ee1e5c2517c8")
 	)
 	(junction
 		(at 201.93 73.66)
