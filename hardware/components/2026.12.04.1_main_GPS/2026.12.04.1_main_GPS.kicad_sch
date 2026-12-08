@@ -1,0 +1,182 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "3805280b-1de6-4b51-982a-5dc880a0fe7d")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 46.99 38.1)
+		(size 41.91 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1b0505c1-82a8-4395-87c9-d73162e927df")
+		(property "Sheetname" "GPS"
+			(at 46.99 37.3884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "GPS.kicad_sch"
+			(at 46.99 69.1646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "GPS_RXD" input
+			(at 88.9 57.15 0)
+			(uuid "a79e0002-31bd-4ca2-9dcb-267eb75872ec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GPS_TIMEPULSE" input
+			(at 88.9 60.96 0)
+			(uuid "f75f0b05-3422-4ce5-8dfa-7e13968af1fb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GPS_TXD" input
+			(at 88.9 63.5 0)
+			(uuid "b0e3f298-b86e-48c4-8733-cc064c848fa0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "2026.12.04.1_main_GPS"
+				(path "/3805280b-1de6-4b51-982a-5dc880a0fe7d"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 113.03 40.64)
+		(size 30.48 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3b5f826e-41b1-42e5-9fdd-56d8b38b934a")
+		(property "Sheetname" "気温湿度"
+			(at 113.03 39.9284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "気温湿度.kicad_sch"
+			(at 113.03 64.0846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "2026.12.04.1_main_GPS"
+				(path "/3805280b-1de6-4b51-982a-5dc880a0fe7d"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 165.1 40.64)
+		(size 50.8 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "93423089-e5fc-492d-87f2-133e13c52816")
+		(property "Sheetname" "TWELITE"
+			(at 165.1 39.9284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "TWILITE.kicad_sch"
+			(at 165.1 71.7046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "2026.12.04.1_main_GPS"
+				(path "/3805280b-1de6-4b51-982a-5dc880a0fe7d"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
