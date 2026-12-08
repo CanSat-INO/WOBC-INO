@@ -2934,18 +2934,6 @@
 		)
 		(uuid "9121ae3f-cd2b-412a-bf02-2c9fcb4664e2")
 	)
-	(text "WDTは結局どうするかを考えよう"
-		(exclude_from_sim no)
-		(at 46.99 133.35 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 255 0 0 1)
-			)
-			(justify left)
-		)
-		(uuid "9d1a3f35-cd1e-4b02-8f24-f487602d98ac")
-	)
 	(text "書き込みUSB\n"
 		(exclude_from_sim no)
 		(at 22.352 16.51 0)
@@ -3125,12 +3113,20 @@
 		(uuid "cf070cc7-1745-47f3-8031-dd96d304ebb7")
 	)
 	(no_connect
+		(at 231.14 71.12)
+		(uuid "d5e9fdb2-31f2-4dcd-a022-6be20d70aecb")
+	)
+	(no_connect
 		(at 231.14 109.22)
 		(uuid "e19f1673-981a-4cbc-94c5-e10847adf294")
 	)
 	(no_connect
 		(at 44.45 54.61)
 		(uuid "e1f7d406-8381-4f92-bb10-3229a2681d0f")
+	)
+	(no_connect
+		(at 231.14 73.66)
+		(uuid "ebe5aaa6-0980-40fb-91fb-5ea8cf3b9775")
 	)
 	(no_connect
 		(at 231.14 104.14)
@@ -3925,17 +3921,6 @@
 		)
 		(uuid "89ed8346-8da9-49c0-bc83-5a6c64ef8b80")
 	)
-	(hierarchical_label "GPIO2{slash}ADC1_CH1"
-		(shape bidirectional)
-		(at 231.14 73.66 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "9848a0fa-b714-428a-a980-c33730412050")
-	)
 	(hierarchical_label "CANL"
 		(shape bidirectional)
 		(at 55.88 166.37 0)
@@ -3990,17 +3975,6 @@
 			(justify right)
 		)
 		(uuid "cc724364-ca62-44bd-a494-1a0ecbe6ddd9")
-	)
-	(hierarchical_label "GPIO1{slash}ADC1_CH0"
-		(shape bidirectional)
-		(at 231.14 71.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ccd4066d-cbb7-4f67-a67e-9932fb4d314d")
 	)
 	(hierarchical_label "GPIO6{slash}ADC1_CH5"
 		(shape bidirectional)
