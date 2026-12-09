@@ -989,6 +989,107 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Library:PWR_FLAG"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Library:R"
 			(pin_numbers
 				(hide yes)
@@ -1758,7 +1859,7 @@
 	)
 	(text "カメラ基板へ"
 		(exclude_from_sim no)
-		(at 230.886 45.974 0)
+		(at 227.33 46.482 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1788,7 +1889,7 @@
 	)
 	(text "メイン基板へ"
 		(exclude_from_sim no)
-		(at 193.802 46.228 0)
+		(at 193.04 47.752 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1815,6 +1916,12 @@
 			)
 		)
 		(uuid "f4763573-ecca-4382-9cf6-a8d2d4e721e2")
+	)
+	(junction
+		(at 193.04 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0a68836b-2066-4a1c-b7e3-476a69c2bdb2")
 	)
 	(junction
 		(at 97.79 119.38)
@@ -1845,6 +1952,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4ff973d4-32a4-462d-b4fd-ffabb32e4612")
+	)
+	(junction
+		(at 111.76 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "59f8b9fc-537e-4377-9cfb-be811c1f19ce")
 	)
 	(junction
 		(at 134.62 83.82)
@@ -1901,6 +2014,12 @@
 		(uuid "bdea1cf9-bcb0-4c30-a900-4c66d409d5ee")
 	)
 	(junction
+		(at 189.23 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c6b5d256-ea4c-48fb-8738-160c17a246a3")
+	)
+	(junction
 		(at 146.05 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1911,12 +2030,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d69de947-9e10-4026-999c-13df1b39f53b")
-	)
-	(junction
-		(at 185.42 91.44)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d8867ec5-0b7d-4eab-87e0-bf4f819a114f")
 	)
 	(junction
 		(at 101.6 76.2)
@@ -1947,16 +2060,6 @@
 	(no_connect
 		(at 213.36 93.98)
 		(uuid "b3d98d22-79f9-4e38-b99f-883004c8663e")
-	)
-	(wire
-		(pts
-			(xy 177.8 91.44) (xy 185.42 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "014b9565-7d41-4c8b-ba4c-53cc524e66cd")
 	)
 	(wire
 		(pts
@@ -2000,7 +2103,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 91.44) (xy 193.04 91.44)
+			(xy 177.8 91.44) (xy 193.04 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2080,7 +2183,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 101.6) (xy 86.36 83.82)
+			(xy 86.36 101.6) (xy 86.36 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2150,6 +2253,16 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 86.36) (xy 77.47 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "348959dc-27ff-4a12-9abe-30d2b6aaef1b")
+	)
+	(wire
+		(pts
 			(xy 177.8 83.82) (xy 185.42 83.82)
 		)
 		(stroke
@@ -2197,6 +2310,16 @@
 			(type default)
 		)
 		(uuid "3e05a7ba-6970-4c99-a300-3d0db17952c1")
+	)
+	(wire
+		(pts
+			(xy 86.36 86.36) (xy 86.36 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3eeef466-5ce3-4efc-b685-342aed2d30e0")
 	)
 	(wire
 		(pts
@@ -2330,7 +2453,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 101.6) (xy 77.47 83.82)
+			(xy 77.47 101.6) (xy 77.47 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2410,6 +2533,16 @@
 	)
 	(wire
 		(pts
+			(xy 189.23 83.82) (xy 193.04 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80679bad-518e-4b05-bca6-ec22cb210647")
+	)
+	(wire
+		(pts
 			(xy 100.33 91.44) (xy 101.6 91.44)
 		)
 		(stroke
@@ -2427,6 +2560,16 @@
 			(type default)
 		)
 		(uuid "8b08934a-aaec-4839-afbf-aef508a8137c")
+	)
+	(wire
+		(pts
+			(xy 193.04 113.03) (xy 193.04 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93da6661-ce12-41c9-8e29-feeef16fabba")
 	)
 	(wire
 		(pts
@@ -2520,7 +2663,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 130.81) (xy 193.04 93.98)
+			(xy 193.04 130.81) (xy 193.04 113.03)
 		)
 		(stroke
 			(width 0)
@@ -2570,7 +2713,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 83.82) (xy 193.04 83.82)
+			(xy 185.42 83.82) (xy 189.23 83.82)
 		)
 		(stroke
 			(width 0)
@@ -3148,7 +3291,7 @@
 		(dnp no)
 		(uuid "2c07949a-f958-4cbe-8723-659b70dbe8fe")
 		(property "Reference" "U12"
-			(at 109.474 70.358 0)
+			(at 118.618 73.406 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3157,7 +3300,7 @@
 			)
 		)
 		(property "Value" "TPS62132"
-			(at 106.934 72.644 0)
+			(at 116.078 75.692 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3417,7 +3560,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 149.86 83.82 0)
 			(effects
 				(font
@@ -4028,7 +4171,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x04"
+		(property "Value" "CAN2"
 			(at 234.95 59.6899 0)
 			(effects
 				(font
@@ -4557,7 +4700,7 @@
 	)
 	(symbol
 		(lib_id "Library:C")
-		(at 77.47 80.01 0)
+		(at 77.47 90.17 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4565,7 +4708,7 @@
 		(dnp no)
 		(uuid "a6bf6ce3-5759-4162-94dd-1ae91b4b82f9")
 		(property "Reference" "C9"
-			(at 80.01 78.74 0)
+			(at 72.136 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4574,7 +4717,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 80.01 81.28 0)
+			(at 72.136 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4583,7 +4726,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 78.4352 83.82 0)
+			(at 78.4352 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4592,7 +4735,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 77.47 80.01 0)
+			(at 77.47 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4601,7 +4744,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 77.47 80.01 0)
+			(at 77.47 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4619,6 +4762,73 @@
 			(project "INO_Power_Drive"
 				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/3c3a59d1-a976-44d7-9eec-1e75617c99f1"
 					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Library:PWR_FLAG")
+		(at 193.04 113.03 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ac44e077-2e8c-4bd0-a426-ebc2fccf8fd6")
+		(property "Reference" "#FLG05"
+			(at 194.945 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 196.85 113.0299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 193.04 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 193.04 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 193.04 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "77fd379b-1c59-441e-af82-efd6dafa8dcd")
+		)
+		(instances
+			(project "INO_Power_Drive"
+				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/3c3a59d1-a976-44d7-9eec-1e75617c99f1"
+					(reference "#FLG05")
 					(unit 1)
 				)
 			)
@@ -4720,7 +4930,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 227.33 83.82 0)
 			(effects
 				(font
@@ -5045,7 +5255,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x04"
+		(property "Value" "CAN1"
 			(at 199.39 60.9599 0)
 			(effects
 				(font
@@ -5239,7 +5449,7 @@
 	)
 	(symbol
 		(lib_id "Library:C")
-		(at 86.36 80.01 0)
+		(at 86.36 90.17 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5247,7 +5457,7 @@
 		(dnp no)
 		(uuid "d3d97983-bb4e-42e1-9dac-387bf743dd23")
 		(property "Reference" "C12"
-			(at 88.9 78.74 0)
+			(at 80.264 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5256,7 +5466,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 88.9 81.28 0)
+			(at 80.264 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5265,7 +5475,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 87.3252 83.82 0)
+			(at 87.3252 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5274,7 +5484,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 86.36 80.01 0)
+			(at 86.36 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5283,7 +5493,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 86.36 80.01 0)
+			(at 86.36 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5301,6 +5511,72 @@
 			(project "INO_Power_Drive"
 				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/3c3a59d1-a976-44d7-9eec-1e75617c99f1"
 					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Library:PWR_FLAG")
+		(at 189.23 83.82 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d7341ea1-b889-4ee8-bfff-64c8a860d248")
+		(property "Reference" "#FLG03"
+			(at 189.23 81.915 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 189.23 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 189.23 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 189.23 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 189.23 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "120771f6-4c99-4437-80a1-2907554e5107")
+		)
+		(instances
+			(project "INO_Power_Drive"
+				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/3c3a59d1-a976-44d7-9eec-1e75617c99f1"
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -5713,7 +5989,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 151.13 130.81 0)
 			(effects
 				(font
@@ -5879,6 +6155,72 @@
 			(project "INO_Power_Drive"
 				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/3c3a59d1-a976-44d7-9eec-1e75617c99f1"
 					(reference "#PWR054")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Library:PWR_FLAG")
+		(at 111.76 76.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ff8ad390-a0f2-4659-8dc9-a2746e605a8f")
+		(property "Reference" "#FLG02"
+			(at 111.76 74.295 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 111.76 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 111.76 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 111.76 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 111.76 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1e781e35-5aec-4fe6-ab6d-f949adfddbd1")
+		)
+		(instances
+			(project "INO_Power_Drive"
+				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/3c3a59d1-a976-44d7-9eec-1e75617c99f1"
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)

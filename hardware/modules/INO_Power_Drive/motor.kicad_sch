@@ -2085,6 +2085,107 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Library:PWR_FLAG"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Library:R"
 			(pin_numbers
 				(hide yes)
@@ -2209,131 +2310,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+3.3V"
-			(power)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Value" "+3.3V"
-				(at 0 3.556 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "+3.3V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+3.3V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:GND"
 			(power)
 			(pin_numbers
@@ -2438,7 +2414,7 @@
 	)
 	(text "Q1offにしたとき電流を逃がす"
 		(exclude_from_sim no)
-		(at 62.738 19.304 0)
+		(at 62.738 21.844 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2488,7 +2464,7 @@
 	)
 	(text "右モーター駆動\n"
 		(exclude_from_sim no)
-		(at 228.092 73.406 0)
+		(at 227.584 68.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2518,7 +2494,7 @@
 	)
 	(text "左モーター駆動\n"
 		(exclude_from_sim no)
-		(at 94.234 73.914 0)
+		(at 93.218 71.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2528,7 +2504,7 @@
 	)
 	(text "N20のON/OFF"
 		(exclude_from_sim no)
-		(at 69.85 48.514 0)
+		(at 69.85 51.054 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2537,16 +2513,16 @@
 		(uuid "b8e7318b-6b42-4dd7-bc2f-f44d8c45c480")
 	)
 	(junction
-		(at 62.23 100.33)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0102fd28-6008-4681-bbbb-9530ed80bd93")
-	)
-	(junction
 		(at 24.13 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "063cd248-68ba-459e-a452-65628fd060f8")
+	)
+	(junction
+		(at 213.36 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "19349c83-652a-4231-8495-93a204a46d59")
 	)
 	(junction
 		(at 39.37 137.16)
@@ -2561,6 +2537,12 @@
 		(uuid "351b81c9-52c8-494f-af92-5b098a3bb01d")
 	)
 	(junction
+		(at 196.85 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "366f5c03-1d8f-4a6e-a5dd-73b904291e9b")
+	)
+	(junction
 		(at 114.3 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2573,22 +2555,16 @@
 		(uuid "378ea5a8-470a-4a42-aec8-e9ed5b42000b")
 	)
 	(junction
-		(at 45.72 43.18)
+		(at 45.72 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3fedc623-d647-4f88-a3da-4b74eae38d01")
 	)
 	(junction
-		(at 53.34 33.02)
+		(at 53.34 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4b182169-c9d0-47e9-b5ed-a7949f1c8964")
-	)
-	(junction
-		(at 196.85 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "50032f29-08de-44ba-a31c-4664c99b34d8")
 	)
 	(junction
 		(at 209.55 80.01)
@@ -2597,10 +2573,16 @@
 		(uuid "61f750d9-158d-49fe-a7a0-7a3550be9565")
 	)
 	(junction
-		(at 53.34 52.07)
+		(at 53.34 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "80132051-8c2f-4718-90af-bbe7b236f0bd")
+	)
+	(junction
+		(at 78.74 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8619c8cc-9ab7-4d4b-a4d2-19f7af83195b")
 	)
 	(junction
 		(at 27.94 78.74)
@@ -2609,13 +2591,19 @@
 		(uuid "875f56e3-1929-42f3-a7de-00368f3f27d6")
 	)
 	(junction
-		(at 44.45 25.4)
+		(at 62.23 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "88f27bc0-17fb-4ff0-838b-01ac227b0aa9")
+	)
+	(junction
+		(at 44.45 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8982370f-1904-46d4-b893-91eb4f65e5fb")
 	)
 	(junction
-		(at 53.34 25.4)
+		(at 53.34 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8aed854a-e671-4e0b-ae77-65986e5e0b5b")
@@ -2764,7 +2752,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 52.07) (xy 53.34 52.07)
+			(xy 45.72 54.61) (xy 53.34 54.61)
 		)
 		(stroke
 			(width 0)
@@ -2844,7 +2832,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 44.45) (xy 45.72 43.18)
+			(xy 45.72 46.99) (xy 45.72 45.72)
 		)
 		(stroke
 			(width 0)
@@ -2954,7 +2942,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 30.48) (xy 60.96 30.48)
+			(xy 59.69 33.02) (xy 60.96 33.02)
 		)
 		(stroke
 			(width 0)
@@ -3234,7 +3222,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 27.94) (xy 60.96 27.94)
+			(xy 59.69 30.48) (xy 60.96 30.48)
 		)
 		(stroke
 			(width 0)
@@ -3314,7 +3302,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 33.02) (xy 59.69 30.48)
+			(xy 59.69 35.56) (xy 59.69 33.02)
 		)
 		(stroke
 			(width 0)
@@ -3424,7 +3412,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 33.02) (xy 59.69 33.02)
+			(xy 53.34 35.56) (xy 59.69 35.56)
 		)
 		(stroke
 			(width 0)
@@ -3524,7 +3512,7 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 43.18) (xy 34.29 43.18)
+			(xy 31.75 45.72) (xy 34.29 45.72)
 		)
 		(stroke
 			(width 0)
@@ -3604,7 +3592,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 43.18) (xy 45.72 43.18)
+			(xy 41.91 45.72) (xy 45.72 45.72)
 		)
 		(stroke
 			(width 0)
@@ -3684,7 +3672,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 25.4) (xy 53.34 25.4)
+			(xy 44.45 27.94) (xy 53.34 27.94)
 		)
 		(stroke
 			(width 0)
@@ -3814,7 +3802,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 27.94) (xy 59.69 25.4)
+			(xy 59.69 30.48) (xy 59.69 27.94)
 		)
 		(stroke
 			(width 0)
@@ -3824,7 +3812,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 33.02) (xy 53.34 38.1)
+			(xy 53.34 35.56) (xy 53.34 40.64)
 		)
 		(stroke
 			(width 0)
@@ -3974,7 +3962,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 55.88) (xy 53.34 52.07)
+			(xy 53.34 58.42) (xy 53.34 54.61)
 		)
 		(stroke
 			(width 0)
@@ -4024,7 +4012,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 52.07) (xy 53.34 48.26)
+			(xy 53.34 54.61) (xy 53.34 50.8)
 		)
 		(stroke
 			(width 0)
@@ -4084,7 +4072,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 25.4) (xy 44.45 25.4)
+			(xy 40.64 27.94) (xy 44.45 27.94)
 		)
 		(stroke
 			(width 0)
@@ -4154,7 +4142,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 25.4) (xy 53.34 25.4)
+			(xy 59.69 27.94) (xy 53.34 27.94)
 		)
 		(stroke
 			(width 0)
@@ -4191,56 +4179,6 @@
 			(type default)
 		)
 		(uuid "f604d153-5b7c-46d6-ac9e-1bc3bc8faec0")
-	)
-	(label "MOTOR_AIN2"
-		(at 78.74 97.79 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "239a55d6-0b46-43bc-bbe2-4748d3d272a4")
-	)
-	(label "BAT_BUS"
-		(at 40.64 25.4 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "51977d63-1959-4d46-96d2-7f7462fc19c2")
-	)
-	(label "MOTOR_BIN2"
-		(at 213.36 99.06 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5db75b30-9391-44c1-b3dd-7bbb0ca1074d")
-	)
-	(label "MOTOR_BIN1"
-		(at 213.36 96.52 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ab27e60f-64c1-4a8b-b385-e17383856cc2")
-	)
-	(label "MOTOR_AIN1"
-		(at 78.74 95.25 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "dbee649d-5a64-47d8-b1ac-9d521d98fcef")
 	)
 	(hierarchical_label "I2C_SDA"
 		(shape input)
@@ -4299,7 +4237,7 @@
 	)
 	(hierarchical_label "N20_PWM"
 		(shape input)
-		(at 31.75 43.18 180)
+		(at 31.75 45.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4352,6 +4290,50 @@
 		)
 		(uuid "982e0b29-2e1f-44a9-baa0-3e21b0ddbe4a")
 	)
+	(hierarchical_label "MOTOR_BIN1"
+		(shape input)
+		(at 213.36 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "aff04a54-7226-431e-93b6-7abcb2a6dd80")
+	)
+	(hierarchical_label "MOTOR_AIN2"
+		(shape input)
+		(at 78.74 97.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b13d815c-9431-4203-bd92-dd18897fe719")
+	)
+	(hierarchical_label "BAT_BUS"
+		(shape input)
+		(at 40.64 27.94 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b5da00ce-eeac-4ecb-b7e2-a48618d387df")
+	)
+	(hierarchical_label "MOTOR_BIN2"
+		(shape input)
+		(at 213.36 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c2763c26-03ff-4a27-a03c-493c682eea27")
+	)
 	(hierarchical_label "ENC_L_A"
 		(shape input)
 		(at 120.65 57.15 180)
@@ -4362,6 +4344,17 @@
 			(justify right)
 		)
 		(uuid "c7389b82-9827-48c1-af57-21ede471703e")
+	)
+	(hierarchical_label "MOTOR_AIN1"
+		(shape input)
+		(at 78.74 95.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cb79ced3-b100-41a8-8e72-4b2d9e7cfd5e")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -4496,6 +4489,72 @@
 		)
 	)
 	(symbol
+		(lib_id "Library:+3V3")
+		(at 116.84 83.82 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "02feea94-ac63-409b-bf95-144da67a33e3")
+		(property "Reference" "#PWR024"
+			(at 116.84 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 116.84 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 116.84 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 116.84 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4d6c812a-9d49-4bd3-880b-8e136fb9b9fb")
+		)
+		(instances
+			(project "INO_Power_Drive"
+				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/4a0ff511-d5d6-4e8a-8513-34fa6234ced6"
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 248.92 113.03 0)
 		(unit 1)
@@ -4562,8 +4621,74 @@
 		)
 	)
 	(symbol
+		(lib_id "Library:+3V3")
+		(at 62.23 100.33 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0a5e6cbd-7a6a-4ac9-83c3-2eb785b93c7b")
+		(property "Reference" "#PWR059"
+			(at 62.23 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 62.23 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 62.23 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 62.23 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a8d01b31-78d0-4f64-965d-9fa4659bbaf8")
+		)
+		(instances
+			(project "INO_Power_Drive"
+				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/4a0ff511-d5d6-4e8a-8513-34fa6234ced6"
+					(reference "#PWR059")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Library:AO3400A")
-		(at 50.8 43.18 0)
+		(at 50.8 45.72 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4572,15 +4697,6 @@
 		(fields_autoplaced yes)
 		(uuid "0a728484-61ba-4ad8-9792-65197344951a")
 		(property "Reference" "Q1"
-			(at 57.15 41.9099 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "AO3400A"
 			(at 57.15 44.4499 0)
 			(effects
 				(font
@@ -4589,8 +4705,17 @@
 				(justify left)
 			)
 		)
+		(property "Value" "AO3400A"
+			(at 57.15 46.9899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 55.88 45.085 0)
+			(at 55.88 47.625 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4601,7 +4726,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
-			(at 55.88 46.99 0)
+			(at 55.88 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4611,7 +4736,7 @@
 			)
 		)
 		(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
-			(at 50.8 43.18 0)
+			(at 50.8 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5104,7 +5229,7 @@
 	)
 	(symbol
 		(lib_id "Library:R")
-		(at 45.72 48.26 180)
+		(at 45.72 50.8 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5112,14 +5237,6 @@
 		(dnp no)
 		(uuid "23186272-70ce-46d0-95ee-2c4ec3a46fa1")
 		(property "Reference" "R9"
-			(at 41.91 47.244 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100k"
 			(at 41.91 49.784 0)
 			(effects
 				(font
@@ -5127,8 +5244,16 @@
 				)
 			)
 		)
+		(property "Value" "100k"
+			(at 41.91 52.324 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 47.498 48.26 90)
+			(at 47.498 50.8 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5137,7 +5262,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 45.72 48.26 0)
+			(at 45.72 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5146,7 +5271,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 45.72 48.26 0)
+			(at 45.72 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5238,7 +5363,7 @@
 	)
 	(symbol
 		(lib_id "Library:Conn_01x02")
-		(at 66.04 27.94 0)
+		(at 66.04 30.48 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5247,15 +5372,6 @@
 		(fields_autoplaced yes)
 		(uuid "35d53ed8-51c0-4bc5-96b0-becf4efbfc56")
 		(property "Reference" "N20"
-			(at 68.58 27.9399 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x02"
 			(at 68.58 30.4799 0)
 			(effects
 				(font
@@ -5264,8 +5380,17 @@
 				(justify left)
 			)
 		)
+		(property "Value" "Conn_01x02"
+			(at 68.58 33.0199 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
-			(at 66.04 27.94 0)
+			(at 66.04 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5274,7 +5399,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 66.04 27.94 0)
+			(at 66.04 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5283,7 +5408,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 66.04 27.94 0)
+			(at 66.04 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5333,7 +5458,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 163.83 80.01 0)
 			(effects
 				(font
@@ -5367,72 +5492,6 @@
 			(project "INO_Power_Drive"
 				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/4a0ff511-d5d6-4e8a-8513-34fa6234ced6"
 					(reference "TP5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 196.85 101.6 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3e7efd81-7471-46d4-9092-b6bfa1bbad4a")
-		(property "Reference" "#PWR095"
-			(at 196.85 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 196.85 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 196.85 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 196.85 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 196.85 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "070b525f-0dcf-4ca1-b5f0-5d925fe63c21")
-		)
-		(instances
-			(project "INO_Power_Drive"
-				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/4a0ff511-d5d6-4e8a-8513-34fa6234ced6"
-					(reference "#PWR095")
 					(unit 1)
 				)
 			)
@@ -5639,7 +5698,7 @@
 	)
 	(symbol
 		(lib_id "Library:D_Schottky")
-		(at 53.34 29.21 270)
+		(at 53.34 31.75 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5647,15 +5706,6 @@
 		(dnp no)
 		(uuid "448e9514-22a3-4791-b41e-695558ec6802")
 		(property "Reference" "D10"
-			(at 41.402 27.432 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "D_Schottky"
 			(at 41.402 29.972 90)
 			(effects
 				(font
@@ -5664,8 +5714,17 @@
 				(justify left)
 			)
 		)
+		(property "Value" "D_Schottky"
+			(at 41.402 32.512 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 53.34 29.21 0)
+			(at 53.34 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5674,7 +5733,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 53.34 29.21 0)
+			(at 53.34 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5683,7 +5742,7 @@
 			)
 		)
 		(property "Description" "Schottky diode"
-			(at 53.34 29.21 0)
+			(at 53.34 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5734,7 +5793,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 258.572 102.87 90)
 			(effects
 				(font
@@ -5909,6 +5968,73 @@
 		)
 	)
 	(symbol
+		(lib_id "Library:PWR_FLAG")
+		(at 213.36 80.01 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "54f9f61b-5e78-4934-9081-e58a0661e9df")
+		(property "Reference" "#FLG07"
+			(at 215.265 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 217.17 80.0099 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 213.36 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 213.36 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 213.36 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0c5c2eaf-00e5-4758-9279-49c7863bd2db")
+		)
+		(instances
+			(project "INO_Power_Drive"
+				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/4a0ff511-d5d6-4e8a-8513-34fa6234ced6"
+					(reference "#FLG07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Library:C")
 		(at 195.58 90.17 180)
 		(unit 1)
@@ -6001,7 +6127,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
 			(at 167.64 81.788 90)
 			(effects
 				(font
@@ -6177,17 +6303,17 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 133.35 83.82 0)
+		(lib_id "Library:+3V3")
+		(at 266.7 85.09 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "68249c2a-647b-48d3-895b-23d5bfc4aae8")
-		(property "Reference" "#PWR080"
-			(at 133.35 87.63 0)
+		(uuid "6d041a94-4729-4572-8b48-f016e9314be3")
+		(property "Reference" "#PWR029"
+			(at 266.7 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6195,8 +6321,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+3.3V"
-			(at 133.35 78.74 0)
+		(property "Value" "+3V3"
+			(at 266.7 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6204,7 +6330,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 133.35 83.82 0)
+			(at 266.7 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6213,7 +6339,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 83.82 0)
+			(at 266.7 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6221,8 +6347,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 133.35 83.82 0)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 266.7 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6231,12 +6357,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "b6ccd3f6-c69c-4959-88ea-097a109a02db")
+			(uuid "f3729529-9129-42a7-aa5a-15a9500e80d1")
 		)
 		(instances
 			(project "INO_Power_Drive"
 				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/4a0ff511-d5d6-4e8a-8513-34fa6234ced6"
-					(reference "#PWR080")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -6268,7 +6394,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
 			(at 33.02 80.518 90)
 			(effects
 				(font
@@ -6526,72 +6652,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 116.84 83.82 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7dad0969-1d1f-46c2-8c41-256509108087")
-		(property "Reference" "#PWR028"
-			(at 116.84 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 116.84 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 116.84 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 116.84 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 116.84 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "fdac77d0-265d-4dcd-ada4-91b402cc83b0")
-		)
-		(instances
-			(project "INO_Power_Drive"
-				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/4a0ff511-d5d6-4e8a-8513-34fa6234ced6"
-					(reference "#PWR028")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "INO_MotorDrivers:DRV8874PWPR")
 		(at 228.6 99.06 0)
 		(unit 1)
@@ -6599,10 +6659,9 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "7e0794e8-a47a-4be9-b850-9abf9bc38ff6")
 		(property "Reference" "U17"
-			(at 228.6 77.47 0)
+			(at 228.092 72.644 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6610,14 +6669,14 @@
 			)
 		)
 		(property "Value" "DRV8874PWPR"
-			(at 228.6 80.01 0)
+			(at 228.092 75.184 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask3x3mm_ThermalVias"
 			(at 228.6 99.06 0)
 			(effects
 				(font
@@ -6699,72 +6758,6 @@
 			(project "INO_Power_Drive"
 				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/4a0ff511-d5d6-4e8a-8513-34fa6234ced6"
 					(reference "U17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 251.46 85.09 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8d6c3856-d359-4d94-943f-bbca445a9e50")
-		(property "Reference" "#PWR029"
-			(at 251.46 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 251.46 80.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 251.46 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 251.46 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 251.46 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d1d486b9-d1ea-4511-be05-5e4fb4daf4cd")
-		)
-		(instances
-			(project "INO_Power_Drive"
-				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/4a0ff511-d5d6-4e8a-8513-34fa6234ced6"
-					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -6864,7 +6857,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 214.63 80.01 0)
 			(effects
 				(font
@@ -6996,7 +6989,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 146.05 97.79 0)
 			(effects
 				(font
@@ -7458,7 +7451,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 80.01 78.74 0)
 			(effects
 				(font
@@ -7505,10 +7498,9 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b04d8151-f26e-44e5-854d-3e67c430c706")
 		(property "Reference" "U6"
-			(at 93.98 76.2 0)
+			(at 92.964 73.406 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7516,14 +7508,14 @@
 			)
 		)
 		(property "Value" "DRV8874PWPR"
-			(at 93.98 78.74 0)
+			(at 92.964 75.946 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask3x3mm_ThermalVias"
 			(at 93.98 97.79 0)
 			(effects
 				(font
@@ -7770,7 +7762,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 267.97 93.98 0)
 			(effects
 				(font
@@ -7811,7 +7803,7 @@
 	)
 	(symbol
 		(lib_id "Library:R")
-		(at 38.1 43.18 90)
+		(at 38.1 45.72 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7819,14 +7811,6 @@
 		(dnp no)
 		(uuid "bdc710a5-2ef8-4eaf-9711-6c171f10fe85")
 		(property "Reference" "R8"
-			(at 38.1 38.354 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100R"
 			(at 38.1 40.894 90)
 			(effects
 				(font
@@ -7834,8 +7818,16 @@
 				)
 			)
 		)
+		(property "Value" "100R"
+			(at 38.1 43.434 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 38.1 44.958 90)
+			(at 38.1 47.498 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7844,7 +7836,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 38.1 43.18 0)
+			(at 38.1 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7853,7 +7845,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 38.1 43.18 0)
+			(at 38.1 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7877,74 +7869,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 266.7 85.09 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c4491032-e1f6-4c75-849e-f7a272978526")
-		(property "Reference" "#PWR0107"
-			(at 266.7 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 266.7 80.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 266.7 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 266.7 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 266.7 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "aaf8b705-fc60-43df-9f3a-0e66b6534e53")
-		)
-		(instances
-			(project "INO_Power_Drive"
-				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/4a0ff511-d5d6-4e8a-8513-34fa6234ced6"
-					(reference "#PWR0107")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 44.45 25.4 0)
+		(at 44.45 27.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7952,15 +7878,6 @@
 		(dnp no)
 		(uuid "c5561a5d-e99c-4fe5-b900-6d2cc2588a98")
 		(property "Reference" "TP12"
-			(at 41.402 16.764 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
 			(at 41.402 19.304 0)
 			(effects
 				(font
@@ -7969,8 +7886,17 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 49.53 25.4 0)
+		(property "Value" "TestPoint"
+			(at 41.402 21.844 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 49.53 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7979,7 +7905,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 49.53 25.4 0)
+			(at 49.53 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7988,7 +7914,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 44.45 25.4 0)
+			(at 44.45 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8076,17 +8002,17 @@
 		)
 	)
 	(symbol
-		(lib_id "Library:GND")
-		(at 53.34 55.88 0)
+		(lib_id "Library:+3V3")
+		(at 196.85 101.6 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d520aad7-f614-489e-aae9-150e854683e8")
-		(property "Reference" "#PWR036"
-			(at 53.34 62.23 0)
+		(uuid "cabd0d17-a24d-40f3-878e-9e7f6bf5e19d")
+		(property "Reference" "#PWR049"
+			(at 196.85 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8094,8 +8020,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
-			(at 53.34 60.96 0)
+		(property "Value" "+3V3"
+			(at 196.85 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8103,7 +8029,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 53.34 55.88 0)
+			(at 196.85 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8112,7 +8038,139 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 53.34 55.88 0)
+			(at 196.85 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 196.85 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0caab51d-313a-490a-ad20-c9a670a445ce")
+		)
+		(instances
+			(project "INO_Power_Drive"
+				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/4a0ff511-d5d6-4e8a-8513-34fa6234ced6"
+					(reference "#PWR049")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Library:+3V3")
+		(at 251.46 85.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d40cf233-6f04-4cdf-a907-fef050148648")
+		(property "Reference" "#PWR037"
+			(at 251.46 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 251.46 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 251.46 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 251.46 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "dc2238df-6273-4957-a650-21ca9d655636")
+		)
+		(instances
+			(project "INO_Power_Drive"
+				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/4a0ff511-d5d6-4e8a-8513-34fa6234ced6"
+					(reference "#PWR037")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Library:GND")
+		(at 53.34 58.42 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d520aad7-f614-489e-aae9-150e854683e8")
+		(property "Reference" "#PWR036"
+			(at 53.34 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 53.34 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 53.34 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8121,7 +8179,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 53.34 55.88 0)
+			(at 53.34 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8168,7 +8226,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 29.21 78.74 0)
 			(effects
 				(font
@@ -8302,7 +8360,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 123.952 101.6 90)
 			(effects
 				(font
@@ -8339,6 +8397,72 @@
 			(project ""
 				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/4a0ff511-d5d6-4e8a-8513-34fa6234ced6"
 					(reference "R23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Library:+3V3")
+		(at 133.35 83.82 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e270554e-9801-4967-aeac-34b335dd8239")
+		(property "Reference" "#PWR028"
+			(at 133.35 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 133.35 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 133.35 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 133.35 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "500a11e0-165c-4ced-bc7b-5ef444f0c7c4")
+		)
+		(instances
+			(project "INO_Power_Drive"
+				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/4a0ff511-d5d6-4e8a-8513-34fa6234ced6"
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -8438,7 +8562,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 115.062 87.63 90)
 			(effects
 				(font
@@ -8706,7 +8830,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 280.67 99.06 0)
 			(effects
 				(font
@@ -8746,6 +8870,73 @@
 		)
 	)
 	(symbol
+		(lib_id "Library:PWR_FLAG")
+		(at 78.74 78.74 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f2b5ecea-ec7c-47ea-9947-f5caf0b6f658")
+		(property "Reference" "#FLG06"
+			(at 80.645 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 82.55 78.7399 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 78.74 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 78.74 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7e4dfbec-484f-4f8b-8b31-12b871632073")
+		)
+		(instances
+			(project "INO_Power_Drive"
+				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/4a0ff511-d5d6-4e8a-8513-34fa6234ced6"
+					(reference "#FLG06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 251.46 88.9 0)
 		(unit 1)
@@ -8773,7 +8964,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 249.682 88.9 90)
 			(effects
 				(font
@@ -8842,7 +9033,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
 			(at 133.35 92.71 0)
 			(effects
 				(font
@@ -8876,72 +9067,6 @@
 			(project "INO_Power_Drive"
 				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/4a0ff511-d5d6-4e8a-8513-34fa6234ced6"
 					(reference "TP4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 62.23 100.33 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f8e86a95-cac3-48ec-89c8-81d096d32ce8")
-		(property "Reference" "#PWR049"
-			(at 62.23 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 62.23 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 62.23 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 62.23 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 62.23 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "2fd0e58b-7984-4755-bd67-fb4dc70cd6c7")
-		)
-		(instances
-			(project ""
-				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/4a0ff511-d5d6-4e8a-8513-34fa6234ced6"
-					(reference "#PWR049")
 					(unit 1)
 				)
 			)

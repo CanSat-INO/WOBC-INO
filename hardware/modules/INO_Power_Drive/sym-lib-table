@@ -1,4 +1,5 @@
 (sym_lib_table
   (version 7)
   (lib (name "INO_MotorDrivers")(type "KiCad")(uri "${KIPRJMOD}/INO_MotorDrivers.kicad_sym")(options "")(descr ""))
+  (lib (name "Library")(type "KiCad")(uri "${KIPRJMOD}/Library.kicad_sym")(options "")(descr ""))
 )
