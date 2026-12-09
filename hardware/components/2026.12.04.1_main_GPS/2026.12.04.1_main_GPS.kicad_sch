@@ -173,6 +173,55 @@
 			)
 		)
 	)
+<<<<<<< HEAD
+=======
+	(sheet
+		(at 48.26 90.17)
+		(size 40.64 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a6b216b3-ccef-4f2d-bbc4-8efd782f708f")
+		(property "Sheetname" "オプティカルフローセンサー"
+			(at 48.26 89.4584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "オプティカルフローセンサー.kicad_sch"
+			(at 48.26 114.8846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "2026.12.04.1_main_GPS"
+				(path "/3805280b-1de6-4b51-982a-5dc880a0fe7d"
+					(page "5")
+				)
+			)
+		)
+	)
+>>>>>>> main
 	(sheet_instances
 		(path "/"
 			(page "1")

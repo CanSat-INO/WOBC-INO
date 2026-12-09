@@ -2,7 +2,11 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
+<<<<<<< HEAD
 	(uuid "a3790d4b-e6ac-40c4-93dc-2936bb3f4183")
+=======
+	(uuid "eb1e6bf7-40da-42e1-bd53-7e8a2f442b4c")
+>>>>>>> main
 	(paper "A4")
 	(lib_symbols
 		(symbol "Sensor:BME280"
