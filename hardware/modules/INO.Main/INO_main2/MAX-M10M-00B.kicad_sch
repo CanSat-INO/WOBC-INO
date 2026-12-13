@@ -1344,6 +1344,12 @@
 		)
 	)
 	(junction
+		(at 121.92 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7a95ca25-2e35-4c54-acb5-a14508d4ccdc")
+	)
+	(junction
 		(at 153.67 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1398,6 +1404,16 @@
 	(no_connect
 		(at 111.76 109.22)
 		(uuid "fb6aa352-40da-4033-9f6a-d4c416e9801d")
+	)
+	(wire
+		(pts
+			(xy 114.3 83.82) (xy 121.92 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09961f5a-b031-4897-916e-e3d36e52078d")
 	)
 	(wire
 		(pts
@@ -1531,6 +1547,16 @@
 	)
 	(wire
 		(pts
+			(xy 127 125.73) (xy 143.51 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fe0cb42-7e1c-405c-93f6-efc47de22567")
+	)
+	(wire
+		(pts
 			(xy 171.45 83.82) (xy 171.45 86.36)
 		)
 		(stroke
@@ -1589,7 +1615,18 @@
 		)
 		(uuid "f8a5be34-abc1-48e0-bab6-cdfd9341a5e1")
 	)
-	(hierarchical_label "GPS_RXD"
+	(hierarchical_label "GND"
+		(shape passive)
+		(at 143.51 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "12f1355b-214b-4447-b495-425e28b5de80")
+	)
+	(hierarchical_label "RXD"
 		(shape bidirectional)
 		(at 107.95 99.06 180)
 		(effects
@@ -1600,7 +1637,7 @@
 		)
 		(uuid "2c4b8b77-d6b2-4040-9e49-58e671e0a9df")
 	)
-	(hierarchical_label "GPS_TXD"
+	(hierarchical_label "TXD"
 		(shape output)
 		(at 107.95 101.6 180)
 		(effects
@@ -1611,7 +1648,18 @@
 		)
 		(uuid "a1fce9ef-ab5c-4eca-a460-cbcfb27d80cd")
 	)
-	(hierarchical_label "GPS_TIMEPULSE"
+	(hierarchical_label "+3.3V"
+		(shape passive)
+		(at 114.3 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a8e2ae86-71ae-4564-8348-04287be42c4c")
+	)
+	(hierarchical_label "TIMEPULSE"
 		(shape input)
 		(at 146.05 116.84 0)
 		(effects
@@ -1634,7 +1682,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2501c2ea-0dc0-49ca-9dbf-8ff06839ea1e")
-		(property "Reference" "J1"
+		(property "Reference" "J3"
 			(at 201.93 75.2231 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1696,6 +1744,12 @@
 			(uuid "d8bc5bb5-73ac-4159-b435-191037d8dabe")
 		)
 		(instances
+			(project "INO_main2"
+				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/e413d0b6-f9fb-4116-a91c-02c94bfbe3dd"
+					(reference "J3")
+					(unit 1)
+				)
+			)
 			(project "MAX-M10M-00B"
 				(path "/71edf3c8-cff2-4211-89af-ceb533b957c0"
 					(reference "J1")
@@ -1716,7 +1770,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "454f5fbc-1228-4fc8-8cfa-6692e435dffb")
-		(property "Reference" "U1"
+		(property "Reference" "U7"
 			(at 129.1433 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1826,6 +1880,12 @@
 			(uuid "192158b8-151e-4fc9-9a4e-0239fbaf0761")
 		)
 		(instances
+			(project "INO_main2"
+				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/e413d0b6-f9fb-4116-a91c-02c94bfbe3dd"
+					(reference "U7")
+					(unit 1)
+				)
+			)
 			(project "MAX-M10M-00B"
 				(path "/71edf3c8-cff2-4211-89af-ceb533b957c0"
 					(reference "U1")
@@ -1904,6 +1964,12 @@
 			(uuid "3b39334f-ecee-4d70-901f-5a5eb967a19d")
 		)
 		(instances
+			(project "INO_main2"
+				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/e413d0b6-f9fb-4116-a91c-02c94bfbe3dd"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
 			(project "MAX-M10M-00B"
 				(path "/71edf3c8-cff2-4211-89af-ceb533b957c0"
 					(reference "#PWR01")
@@ -1924,7 +1990,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "503682a0-5126-4f81-ab0f-a5aa2dd79d12")
-		(property "Reference" "C3"
+		(property "Reference" "C10"
 			(at 191.77 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1986,6 +2052,12 @@
 			(uuid "70861ae4-8660-4950-afaa-b2b98747dd84")
 		)
 		(instances
+			(project "INO_main2"
+				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/e413d0b6-f9fb-4116-a91c-02c94bfbe3dd"
+					(reference "C10")
+					(unit 1)
+				)
+			)
 			(project "MAX-M10M-00B"
 				(path "/71edf3c8-cff2-4211-89af-ceb533b957c0"
 					(reference "C3")
@@ -2064,6 +2136,12 @@
 			(uuid "3c0007c8-ae1f-4a9d-8fee-06c9aad14fb6")
 		)
 		(instances
+			(project "INO_main2"
+				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/e413d0b6-f9fb-4116-a91c-02c94bfbe3dd"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
 			(project "MAX-M10M-00B"
 				(path "/71edf3c8-cff2-4211-89af-ceb533b957c0"
 					(reference "#PWR03")
@@ -2144,6 +2222,12 @@
 			(uuid "af388195-419c-495b-a6a9-28f6da15b019")
 		)
 		(instances
+			(project "INO_main2"
+				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/e413d0b6-f9fb-4116-a91c-02c94bfbe3dd"
+					(reference "L1")
+					(unit 1)
+				)
+			)
 			(project "MAX-M10M-00B"
 				(path "/71edf3c8-cff2-4211-89af-ceb533b957c0"
 					(reference "L1")
@@ -2222,6 +2306,12 @@
 			(uuid "79e55b5d-ffb0-4c16-9c3d-80ee895fd5f9")
 		)
 		(instances
+			(project "INO_main2"
+				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/e413d0b6-f9fb-4116-a91c-02c94bfbe3dd"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
 			(project "MAX-M10M-00B"
 				(path "/71edf3c8-cff2-4211-89af-ceb533b957c0"
 					(reference "#PWR02")
@@ -2300,6 +2390,12 @@
 			(uuid "47d1d528-42a3-4019-8e4c-aa5aad9b4fbc")
 		)
 		(instances
+			(project "INO_main2"
+				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/e413d0b6-f9fb-4116-a91c-02c94bfbe3dd"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
 			(project "MAX-M10M-00B"
 				(path "/71edf3c8-cff2-4211-89af-ceb533b957c0"
 					(reference "#PWR04")
@@ -2320,7 +2416,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "917b8bbd-6641-45ad-b80b-3858c841b2d4")
-		(property "Reference" "C1"
+		(property "Reference" "C8"
 			(at 157.48 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2382,6 +2478,12 @@
 			(uuid "0acac3dd-2932-4911-aeff-b17561b726db")
 		)
 		(instances
+			(project "INO_main2"
+				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/e413d0b6-f9fb-4116-a91c-02c94bfbe3dd"
+					(reference "C8")
+					(unit 1)
+				)
+			)
 			(project "MAX-M10M-00B"
 				(path "/71edf3c8-cff2-4211-89af-ceb533b957c0"
 					(reference "C1")
@@ -2402,7 +2504,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dd37f6e7-6fe9-463e-8370-a02ff312c7e7")
-		(property "Reference" "R1"
+		(property "Reference" "R12"
 			(at 162.56 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2462,6 +2564,12 @@
 			(uuid "52a2d838-0b1d-425d-aa3e-788b938626ff")
 		)
 		(instances
+			(project "INO_main2"
+				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/e413d0b6-f9fb-4116-a91c-02c94bfbe3dd"
+					(reference "R12")
+					(unit 1)
+				)
+			)
 			(project "MAX-M10M-00B"
 				(path "/71edf3c8-cff2-4211-89af-ceb533b957c0"
 					(reference "R1")
@@ -2540,6 +2648,12 @@
 			(uuid "9c233b01-dbe2-4585-a28f-13af8387683a")
 		)
 		(instances
+			(project "INO_main2"
+				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/e413d0b6-f9fb-4116-a91c-02c94bfbe3dd"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
 			(project "MAX-M10M-00B"
 				(path "/71edf3c8-cff2-4211-89af-ceb533b957c0"
 					(reference "#PWR05")
@@ -2560,7 +2674,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fbe37e1e-41a6-4a76-b648-1564c8dacf2a")
-		(property "Reference" "C2"
+		(property "Reference" "C9"
 			(at 175.26 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2622,6 +2736,12 @@
 			(uuid "821cce2d-a25f-4821-b6f1-0e3511c86311")
 		)
 		(instances
+			(project "INO_main2"
+				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/e413d0b6-f9fb-4116-a91c-02c94bfbe3dd"
+					(reference "C9")
+					(unit 1)
+				)
+			)
 			(project "MAX-M10M-00B"
 				(path "/71edf3c8-cff2-4211-89af-ceb533b957c0"
 					(reference "C2")
@@ -2630,10 +2750,4 @@
 			)
 		)
 	)
-	(sheet_instances
-		(path "/"
-			(page "1")
-		)
-	)
-	(embedded_fonts no)
 )

@@ -3140,6 +3140,12 @@
 		(uuid "8d72df12-298d-4588-8231-e61a28c5737f")
 	)
 	(junction
+		(at 184.785 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "90756527-778f-4e3b-8b10-172176d53ca5")
+	)
+	(junction
 		(at 29.845 121.285)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3381,6 +3387,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.785 129.54) (xy 191.77 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "343dd88b-90db-4ace-b668-59627b849ca1")
+	)
+	(wire
+		(pts
 			(xy 41.91 154.305) (xy 45.085 154.305)
 		)
 		(stroke
@@ -3528,6 +3544,16 @@
 			(type default)
 		)
 		(uuid "63d9fc90-a5ad-4a60-bac7-ec005fc66135")
+	)
+	(wire
+		(pts
+			(xy 184.15 129.54) (xy 184.785 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a4d655a-126f-4d68-9556-b05ff2fef637")
 	)
 	(wire
 		(pts
@@ -3771,7 +3797,7 @@
 	)
 	(wire
 		(pts
-			(xy 184.785 39.37) (xy 176.53 39.37)
+			(xy 176.53 39.37) (xy 189.23 39.37)
 		)
 		(stroke
 			(width 0)
@@ -4070,6 +4096,17 @@
 		)
 		(uuid "20d00a9b-e1a0-4f07-b817-74e8d486f3ed")
 	)
+	(hierarchical_label "GND"
+		(shape passive)
+		(at 191.77 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "246c6589-5118-4c67-bd4d-86ed6d257713")
+	)
 	(hierarchical_label "GPIO13"
 		(shape bidirectional)
 		(at 230.505 101.6 0)
@@ -4190,6 +4227,17 @@
 			(justify left)
 		)
 		(uuid "adb3ba3f-fcda-4dca-abe1-15d47ea02b27")
+	)
+	(hierarchical_label "+3.3V"
+		(shape passive)
+		(at 189.23 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b4defe4b-0878-4584-856f-273ac933b18a")
 	)
 	(hierarchical_label "CANH"
 		(shape bidirectional)
