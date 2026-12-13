@@ -4326,6 +4326,28 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "DVDDの動作範囲は1.24～1.36V\n1.3ｖのレギュレータに変更"
+		(exclude_from_sim no)
+		(at 95.758 151.638 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+		)
+		(uuid "0788e362-81d8-4d2e-9874-642cf49d4c84")
+	)
+	(text "VBATだとバッテリーからの電源（今回だと7.4ｖ）	になっちゃう. 3V3とかに変更しといて"
+		(exclude_from_sim no)
+		(at 254 163.068 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+		)
+		(uuid "2259e06b-12f8-4865-ad04-f7e45c544ed3")
+	)
 	(text "1.2V降圧"
 		(exclude_from_sim no)
 		(at 89.408 157.226 0)
@@ -4336,6 +4358,18 @@
 			(justify left bottom)
 		)
 		(uuid "25352681-c25a-4f54-a818-c60f7254e806")
+	)
+	(text "終端抵抗つけてほしい\n（ここはWOBCのhardware/component/ModuleIF/ModuleIFSimple.kicad_schを参照できる.\n ただしピンの順番が違うので注意）"
+		(exclude_from_sim no)
+		(at 231.648 122.428 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "360b0134-931a-456e-af00-404a7fa453ee")
 	)
 	(text "CAMERA 接続端子"
 		(exclude_from_sim no)
@@ -4359,6 +4393,28 @@
 		)
 		(uuid "5ca71be9-92b4-452f-a0eb-b8bca49ea5d5")
 	)
+	(text "現状だと定格はMAX600mA\nWiFiとか使うと余裕で超えるから, 最大定格電流が1A以上で探してみて"
+		(exclude_from_sim no)
+		(at 141.732 113.284 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+		)
+		(uuid "6fae57d1-9467-472c-8ee1-fd33c12b5a70")
+	)
+	(text "VSにデカップリングコンデンサ（100nF）"
+		(exclude_from_sim no)
+		(at 75.946 101.854 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+		)
+		(uuid "718b65f2-ee9b-4ed0-8717-27cdd64ca386")
+	)
 	(text "LiPoかUSBか選択"
 		(exclude_from_sim no)
 		(at 184.15 125.222 0)
@@ -4370,6 +4426,18 @@
 		)
 		(uuid "74db0843-0806-4775-a875-4c430b0ec393")
 	)
+	(text "- SIOC, SIODに4.7ｋプルアップ抵抗ほしい\n- 各電源（AVDD, DVDD, DOVDD）前にコンデンサを2個ずう配置\n	→デカップリングコンデンサ（100nFと4.7uF）\n- XCLK, PCLKに直列抵抗22uΩ追加（Cam1, Cam2それぞれに）"
+		(exclude_from_sim no)
+		(at 219.964 27.178 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "878b568c-73cd-426b-b6b3-7a85e155153f")
+	)
 	(text "2.8V降圧"
 		(exclude_from_sim no)
 		(at 40.64 157.226 0)
@@ -4380,6 +4448,29 @@
 			(justify left bottom)
 		)
 		(uuid "8e74f075-f0a5-4dc4-9e89-5f304bde6d77")
+	)
+	(text "- なんとなくR3を18kΩに変更\n(切り替えしきい値電圧を2.8vに)\n- VIN2-GND間に10uFのパスコン"
+		(exclude_from_sim no)
+		(at 178.562 160.782 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "94f8e83a-81b4-432f-90bd-4da924a17360")
+	)
+	(text "D4削除"
+		(exclude_from_sim no)
+		(at 119.126 135.382 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+		)
+		(uuid "f24fcdb8-8e15-4ec6-a6d4-914af275a6a0")
 	)
 	(junction
 		(at 156.21 128.27)
@@ -5056,6 +5147,16 @@
 			(type default)
 		)
 		(uuid "5851ebd8-d4ce-4aaf-a7b0-31cf4ffea3e0")
+	)
+	(wire
+		(pts
+			(xy 59.69 101.6) (xy 59.69 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5962f146-72d1-4b5f-8f30-1fefd386da30")
 	)
 	(wire
 		(pts
@@ -7995,7 +8096,7 @@
 	)
 	(symbol
 		(lib_id "power:VDD")
-		(at 59.69 107.95 0)
+		(at 59.69 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8006,7 +8107,7 @@
 		(fields_autoplaced yes)
 		(uuid "5282d9eb-a3d3-49a9-b1fe-66120322852f")
 		(property "Reference" "#PWR024"
-			(at 59.69 111.76 0)
+			(at 59.69 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8017,7 +8118,7 @@
 			)
 		)
 		(property "Value" "VDD"
-			(at 59.69 102.87 0)
+			(at 59.69 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8027,7 +8128,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 59.69 107.95 0)
+			(at 59.69 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8038,7 +8139,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 107.95 0)
+			(at 59.69 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8049,7 +8150,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VDD\""
-			(at 59.69 107.95 0)
+			(at 59.69 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

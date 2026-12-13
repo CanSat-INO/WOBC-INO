@@ -3021,6 +3021,17 @@
 		)
 		(uuid "9121ae3f-cd2b-412a-bf02-2c9fcb4664e2")
 	)
+	(text "コンデンサ直列に配置すると電気流れない\nSWと並列に配置して, コンデンサ容量を1uFに変更\n（ENへの入力を遅らせるためと,チャタリング対策）"
+		(exclude_from_sim no)
+		(at 42.672 122.174 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+		)
+		(uuid "ab78b283-1088-4a43-8b2c-bbbbb14a7821")
+	)
 	(text "USB Type-C Connector"
 		(exclude_from_sim no)
 		(at 33.655 19.05 0)
@@ -3031,6 +3042,17 @@
 			(justify left bottom)
 		)
 		(uuid "cb495af2-6852-43c3-a411-d30661f15670")
+	)
+	(text "CAN_TXに10ｋプルアップ抵抗"
+		(exclude_from_sim no)
+		(at 44.704 140.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+		)
+		(uuid "cddc5951-bf6c-4d76-9fe7-44bb9c9d92f1")
 	)
 	(text "CC pin\n56kΩ for 0.5A\n22kΩ for 1.5A\n10kΩ for 3.0A"
 		(exclude_from_sim no)

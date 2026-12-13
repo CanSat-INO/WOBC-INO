@@ -1543,6 +1543,17 @@
 		)
 		(uuid "480645a6-345b-4906-b690-30f284e2d1f5")
 	)
+	(text "OSCI-GND間に18pFのコンデンサを追加\n（ここは説明むずいので理由気になったら聞いてください）"
+		(exclude_from_sim no)
+		(at 191.008 111.506 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+		)
+		(uuid "7c987380-c12b-4933-b135-5e40c02ce19e")
+	)
 	(text "I2C ADDR: 0x51"
 		(exclude_from_sim no)
 		(at 198.755 102.87 0)
@@ -1553,6 +1564,18 @@
 			(justify left bottom)
 		)
 		(uuid "864b9151-9311-4f72-b338-23ad8dbc79bf")
+	)
+	(text "- SD_CMD, SD_DAT1, SD_DAT2に10kΩプルアップ抵抗\n- VDDに100nFデカップリングコンデンサを追加\n"
+		(exclude_from_sim no)
+		(at 95.504 112.776 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "d8e47138-1724-496a-bd60-8e64b78b38b3")
 	)
 	(junction
 		(at 71.12 81.28)
