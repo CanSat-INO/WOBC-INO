@@ -2990,7 +2990,7 @@
 	)
 	(text "ESP32 S3"
 		(exclude_from_sim no)
-		(at 180.34 31.115 0)
+		(at 180.975 29.845 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3001,7 +3001,7 @@
 	)
 	(text "CAN Tranceiver"
 		(exclude_from_sim no)
-		(at 38.1 145.415 0)
+		(at 50.8 146.304 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3021,9 +3021,9 @@
 		)
 		(uuid "9121ae3f-cd2b-412a-bf02-2c9fcb4664e2")
 	)
-	(text "コンデンサ直列に配置すると電気流れない\nSWと並列に配置して, コンデンサ容量を1uFに変更\n（ENへの入力を遅らせるためと,チャタリング対策）"
+	(text "コンデンサ直列に配置すると電気流れない\nSWと並列に配置して, コンデンサ容量を1uFに変更\n（ENへの入力を遅らせるためと,チャタリング対策）\n【対応済】"
 		(exclude_from_sim no)
-		(at 42.672 122.174 0)
+		(at 62.484 86.868 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3034,7 +3034,7 @@
 	)
 	(text "USB Type-C Connector"
 		(exclude_from_sim no)
-		(at 33.655 19.05 0)
+		(at 34.29 17.78 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3043,9 +3043,9 @@
 		)
 		(uuid "cb495af2-6852-43c3-a411-d30661f15670")
 	)
-	(text "CAN_TXに10ｋプルアップ抵抗"
+	(text "CAN_TXに10ｋプルアップ抵抗【対応済】"
 		(exclude_from_sim no)
-		(at 44.704 140.97 0)
+		(at 65.786 143.002 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3056,7 +3056,7 @@
 	)
 	(text "CC pin\n56kΩ for 0.5A\n22kΩ for 1.5A\n10kΩ for 3.0A"
 		(exclude_from_sim no)
-		(at 66.04 36.195 0)
+		(at 66.675 34.925 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3066,170 +3066,168 @@
 		(uuid "f89a7a72-75e5-42ed-bacb-f73700d3a60e")
 	)
 	(junction
-		(at 120.65 63.5)
+		(at 31.75 160.02)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "222dfe01-e4dd-4db7-8299-51c038655809")
+		(uuid "0e088ac0-4642-4b7b-934e-98d28f332a08")
 	)
 	(junction
 		(at 33.02 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "29235304-f692-4e89-87ce-6a45e6f8b7d2")
+		(uuid "5b9a020b-1cc5-4a9f-bdce-72d13bce36a8")
 	)
 	(junction
-		(at 45.085 154.305)
+		(at 49.53 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "54b44bcb-270f-43a9-85bd-14a6712a7ebb")
+		(uuid "5caa6f53-1b03-40a7-9d44-18b8612bad00")
 	)
 	(junction
-		(at 176.53 39.37)
+		(at 254 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "5e669def-7a18-44fd-bad6-efe245b4bf28")
+		(uuid "64653bdf-ef5b-4d51-a560-1a3348b7345c")
 	)
 	(junction
-		(at 59.69 39.37)
+		(at 185.42 36.83)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "65305ae2-0630-4f98-bd32-c447416f7490")
+		(uuid "80c512fa-223c-46ad-802d-8bba4081dc70")
 	)
 	(junction
-		(at 44.45 44.45)
+		(at 44.45 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "753ec1d8-0a2f-44f8-9a32-8a61cdef21b5")
+		(uuid "85daf641-40ea-44ad-80ad-72938714c93e")
 	)
 	(junction
-		(at 230.505 68.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "853b06a6-7fc6-4891-8f43-12127065eaf3")
-	)
-	(junction
-		(at 53.975 44.45)
+		(at 54.61 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8d72df12-298d-4588-8231-e61a28c5737f")
 	)
 	(junction
-		(at 44.45 39.37)
+		(at 245.11 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b99ccf6a-b366-411c-9e77-a8327db55402")
+		(uuid "9ba9d24f-2dbc-4c1c-8cdb-f482a695c43c")
 	)
 	(junction
-		(at 243.84 68.58)
+		(at 33.02 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "c8840912-12b7-4e0a-99b3-b208e9c28f37")
+		(uuid "9d55b2d6-b1e5-4e82-b7e1-0301f0850c53")
 	)
 	(junction
-		(at 48.26 26.67)
+		(at 45.72 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d7cc22c4-1807-445e-98e9-6ebf133cc16a")
+		(uuid "a368913d-cc95-4753-b9ca-ab1c47d84f65")
 	)
 	(junction
-		(at 64.77 34.29)
+		(at 64.77 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e6cb9202-580b-4b7f-b4bb-523b396dc147")
+		(uuid "a956e8ed-a08c-40fe-acc3-22ec0b54c5b8")
 	)
 	(junction
-		(at 252.095 106.68)
+		(at 45.72 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e9683d8d-fddc-4565-9a2f-78c2dcd63c5b")
+		(uuid "ab74210e-b4bf-49dc-b020-3d3cd84d3ca0")
 	)
 	(junction
-		(at 184.785 39.37)
+		(at 45.72 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f3771991-8d7f-4d4d-b701-501d6a8bb1bc")
+		(uuid "b9382bc5-d2d2-4158-a38b-027be049ce2b")
 	)
 	(junction
-		(at 33.655 168.275)
+		(at 59.69 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c995ee4f-bf5c-4ed6-9245-1a363aea01e2")
+	)
+	(junction
+		(at 121.92 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cb6bb067-b399-4002-9030-303ac91efc2f")
+	)
+	(junction
+		(at 177.8 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cb95fc85-5ef6-4334-b02c-7d1b4b590036")
+	)
+	(junction
+		(at 34.29 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f660eb2d-6d5b-4d66-a9f2-59e36ec30688")
 	)
+	(junction
+		(at 45.72 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fb60512d-0580-4d04-9c7b-b5092cc2bda8")
+	)
 	(no_connect
-		(at 230.505 116.84)
+		(at 231.14 115.57)
 		(uuid "12889389-025e-47e0-bb5d-17d4e5aa1247")
 	)
 	(no_connect
-		(at 34.925 165.735)
+		(at 35.56 165.1)
 		(uuid "181d0588-e85d-4e41-a0b5-4fde26334109")
 	)
 	(no_connect
-		(at 139.065 121.92)
+		(at 139.7 120.65)
 		(uuid "36f3c130-f0fc-467e-8bec-903b902b6085")
 	)
 	(no_connect
-		(at 139.065 124.46)
+		(at 139.7 123.19)
 		(uuid "3ab82694-447e-4b1b-a995-ad23c7954f98")
 	)
 	(no_connect
-		(at 43.815 57.15)
+		(at 44.45 55.88)
 		(uuid "a6dbe16c-0383-49f8-9074-5a696b52f681")
 	)
 	(no_connect
-		(at 230.505 119.38)
+		(at 231.14 118.11)
 		(uuid "c3b5f4ac-331f-4b79-a19a-b262e51178e6")
 	)
 	(no_connect
-		(at 139.065 119.38)
+		(at 139.7 118.11)
 		(uuid "cf070cc7-1745-47f3-8031-dd96d304ebb7")
 	)
 	(no_connect
-		(at 43.815 54.61)
+		(at 44.45 53.34)
 		(uuid "e1f7d406-8381-4f92-bb10-3229a2681d0f")
 	)
 	(wire
 		(pts
-			(xy 44.45 39.37) (xy 59.69 39.37)
+			(xy 33.02 113.03) (xy 36.83 113.03)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "00b5c13a-654b-444c-a09f-6d9b13ba250b")
+		(uuid "069e1be0-d3f7-4dc7-a81b-67397906cc15")
 	)
 	(wire
 		(pts
-			(xy 48.26 26.67) (xy 74.0972 26.67)
+			(xy 231.14 105.41) (xy 254 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0978136e-d6e1-49f8-bdc1-83fd5be2749c")
+		(uuid "08cac065-27c7-46ba-95a8-3385b20c0cc4")
 	)
 	(wire
 		(pts
-			(xy 229.87 68.58) (xy 230.505 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a5cd6f3-1356-4306-96a4-d7ac769abea5")
-	)
-	(wire
-		(pts
-			(xy 33.02 96.52) (xy 33.02 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b2b478a-e87d-453e-81dd-34246fb8cfa0")
-	)
-	(wire
-		(pts
-			(xy 23.495 163.195) (xy 34.925 163.195)
+			(xy 22.86 162.56) (xy 35.56 162.56)
 		)
 		(stroke
 			(width 0)
@@ -3239,7 +3237,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.975 64.77) (xy 53.975 59.69)
+			(xy 54.61 63.5) (xy 54.61 58.42)
 		)
 		(stroke
 			(width 0)
@@ -3249,17 +3247,17 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 106.68) (xy 34.29 106.68)
+			(xy 121.92 62.23) (xy 139.7 62.23)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0ef1476a-f6aa-498d-b8a3-da49cd0c62db")
+		(uuid "0ebec5bf-0222-4f08-a84b-ac2859d588fd")
 	)
 	(wire
 		(pts
-			(xy 43.815 39.37) (xy 44.45 39.37)
+			(xy 44.45 38.1) (xy 45.72 38.1)
 		)
 		(stroke
 			(width 0)
@@ -3269,7 +3267,17 @@
 	)
 	(wire
 		(pts
-			(xy 23.495 160.655) (xy 34.925 160.655)
+			(xy 41.91 113.03) (xy 44.45 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1276483b-dec5-43b2-800d-d4af17fa374e")
+	)
+	(wire
+		(pts
+			(xy 22.86 160.02) (xy 31.75 160.02)
 		)
 		(stroke
 			(width 0)
@@ -3279,7 +3287,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.655 168.275) (xy 34.925 168.275)
+			(xy 34.29 167.64) (xy 35.56 167.64)
 		)
 		(stroke
 			(width 0)
@@ -3289,7 +3297,17 @@
 	)
 	(wire
 		(pts
-			(xy 53.975 44.45) (xy 53.975 52.07)
+			(xy 33.02 106.68) (xy 34.29 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a71176a-a3d8-4be3-b880-9b2051ba783e")
+	)
+	(wire
+		(pts
+			(xy 54.61 43.18) (xy 54.61 50.8)
 		)
 		(stroke
 			(width 0)
@@ -3299,7 +3317,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.815 46.99) (xy 44.45 46.99)
+			(xy 44.45 45.72) (xy 45.72 45.72)
 		)
 		(stroke
 			(width 0)
@@ -3309,27 +3327,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 64.77) (xy 59.69 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2a77a977-1c55-4c60-a8bb-c6ceb21aa842")
-	)
-	(wire
-		(pts
-			(xy 252.095 106.68) (xy 230.505 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2b57e8bd-ac42-4705-9759-a02a9dfdeb8e")
-	)
-	(wire
-		(pts
-			(xy 41.91 154.305) (xy 45.085 154.305)
+			(xy 43.18 153.67) (xy 45.72 153.67)
 		)
 		(stroke
 			(width 0)
@@ -3339,7 +3337,27 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 26.67) (xy 43.815 26.67)
+			(xy 33.02 96.52) (xy 33.02 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3646f46e-187b-4df5-9f1c-61becba6d0db")
+	)
+	(wire
+		(pts
+			(xy 31.75 160.02) (xy 35.56 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3784df26-a490-4e3a-ad81-51890407237c")
+	)
+	(wire
+		(pts
+			(xy 44.45 25.4) (xy 49.53 25.4)
 		)
 		(stroke
 			(width 0)
@@ -3349,7 +3367,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 41.91) (xy 44.45 39.37)
+			(xy 45.72 40.64) (xy 45.72 38.1)
 		)
 		(stroke
 			(width 0)
@@ -3359,7 +3377,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 31.75) (xy 64.77 31.75)
+			(xy 60.96 30.48) (xy 64.77 30.48)
 		)
 		(stroke
 			(width 0)
@@ -3369,7 +3387,7 @@
 	)
 	(wire
 		(pts
-			(xy 75.565 44.45) (xy 53.975 44.45)
+			(xy 76.2 43.18) (xy 54.61 43.18)
 		)
 		(stroke
 			(width 0)
@@ -3379,7 +3397,7 @@
 	)
 	(wire
 		(pts
-			(xy 239.395 60.96) (xy 230.505 60.96)
+			(xy 240.03 59.69) (xy 231.14 59.69)
 		)
 		(stroke
 			(width 0)
@@ -3389,7 +3407,17 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 46.99) (xy 44.45 44.45)
+			(xy 31.75 152.4) (xy 31.75 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50122222-7b94-4c4c-9f86-1f68c118b898")
+	)
+	(wire
+		(pts
+			(xy 45.72 45.72) (xy 45.72 43.18)
 		)
 		(stroke
 			(width 0)
@@ -3399,7 +3427,7 @@
 	)
 	(wire
 		(pts
-			(xy 126.365 77.47) (xy 126.365 76.2)
+			(xy 127 76.2) (xy 127 74.93)
 		)
 		(stroke
 			(width 0)
@@ -3409,7 +3437,7 @@
 	)
 	(wire
 		(pts
-			(xy 230.505 53.34) (xy 239.395 53.34)
+			(xy 231.14 52.07) (xy 240.03 52.07)
 		)
 		(stroke
 			(width 0)
@@ -3419,7 +3447,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 31.75) (xy 43.815 31.75)
+			(xy 53.34 30.48) (xy 44.45 30.48)
 		)
 		(stroke
 			(width 0)
@@ -3429,7 +3457,17 @@
 	)
 	(wire
 		(pts
-			(xy 43.815 41.91) (xy 44.45 41.91)
+			(xy 33.02 106.68) (xy 33.02 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ca96842-6147-4b80-a7b3-6e742828aa76")
+	)
+	(wire
+		(pts
+			(xy 44.45 40.64) (xy 45.72 40.64)
 		)
 		(stroke
 			(width 0)
@@ -3439,17 +3477,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 68.58) (xy 250.19 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f93049d-9f31-4e73-a4c4-a50826f50a24")
-	)
-	(wire
-		(pts
-			(xy 64.77 31.75) (xy 64.77 34.29)
+			(xy 64.77 30.48) (xy 64.77 33.02)
 		)
 		(stroke
 			(width 0)
@@ -3459,7 +3487,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.655 168.275) (xy 33.655 154.305)
+			(xy 34.29 167.64) (xy 34.29 153.67)
 		)
 		(stroke
 			(width 0)
@@ -3469,7 +3497,37 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 68.58) (xy 261.62 72.39)
+			(xy 231.14 67.31) (xy 245.11 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "655061cd-c5cb-45e4-9ea8-daa83dafecb7")
+	)
+	(wire
+		(pts
+			(xy 31.75 143.51) (xy 45.72 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "678878e8-9b6e-42a4-a578-dbce12380c8e")
+	)
+	(wire
+		(pts
+			(xy 45.72 38.1) (xy 59.69 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6afcf8a9-00a8-4ac5-bf25-e11892a6e1ae")
+	)
+	(wire
+		(pts
+			(xy 262.89 67.31) (xy 262.89 71.12)
 		)
 		(stroke
 			(width 0)
@@ -3479,7 +3537,17 @@
 	)
 	(wire
 		(pts
-			(xy 45.085 154.305) (xy 45.085 155.575)
+			(xy 121.92 53.34) (xy 121.92 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bc7237c-7463-4f5b-8fbb-575c24499250")
+	)
+	(wire
+		(pts
+			(xy 45.72 153.67) (xy 45.72 154.94)
 		)
 		(stroke
 			(width 0)
@@ -3489,7 +3557,7 @@
 	)
 	(wire
 		(pts
-			(xy 252.095 105.41) (xy 252.095 106.68)
+			(xy 254 104.14) (xy 254 105.41)
 		)
 		(stroke
 			(width 0)
@@ -3499,13 +3567,23 @@
 	)
 	(wire
 		(pts
-			(xy 230.505 68.58) (xy 243.84 68.58)
+			(xy 59.69 58.42) (xy 59.69 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8c2fab87-e5b3-49cc-a15e-6099e98b55eb")
+		(uuid "80bb339a-aaab-46b0-aad3-b44db1e3f6dc")
+	)
+	(wire
+		(pts
+			(xy 45.72 143.51) (xy 45.72 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87ef468c-9bca-49e5-ad91-ea0aee22cb04")
 	)
 	(wire
 		(pts
@@ -3519,7 +3597,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 34.29) (xy 64.77 34.29)
+			(xy 60.96 33.02) (xy 64.77 33.02)
 		)
 		(stroke
 			(width 0)
@@ -3529,17 +3607,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 102.87) (xy 33.02 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "932252ec-e500-46ce-8af2-5a77ebd527bd")
-	)
-	(wire
-		(pts
-			(xy 261.62 68.58) (xy 260.35 68.58)
+			(xy 262.89 67.31) (xy 261.62 67.31)
 		)
 		(stroke
 			(width 0)
@@ -3549,7 +3617,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.085 152.4) (xy 45.085 154.305)
+			(xy 45.72 142.24) (xy 45.72 143.51)
 		)
 		(stroke
 			(width 0)
@@ -3559,7 +3627,7 @@
 	)
 	(wire
 		(pts
-			(xy 239.395 55.88) (xy 230.505 55.88)
+			(xy 240.03 54.61) (xy 231.14 54.61)
 		)
 		(stroke
 			(width 0)
@@ -3569,7 +3637,17 @@
 	)
 	(wire
 		(pts
-			(xy 239.395 63.5) (xy 230.505 63.5)
+			(xy 44.45 113.03) (xy 44.45 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a85200b6-e479-4c5b-82e4-c3282087ec6a")
+	)
+	(wire
+		(pts
+			(xy 240.03 62.23) (xy 231.14 62.23)
 		)
 		(stroke
 			(width 0)
@@ -3579,7 +3657,17 @@
 	)
 	(wire
 		(pts
-			(xy 126.365 76.2) (xy 139.065 76.2)
+			(xy 245.11 67.31) (xy 251.46 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0f5bffc-d22d-43df-9ea1-f2e7df92a8b5")
+	)
+	(wire
+		(pts
+			(xy 127 74.93) (xy 139.7 74.93)
 		)
 		(stroke
 			(width 0)
@@ -3589,27 +3677,17 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 39.37) (xy 75.565 39.37)
+			(xy 254 105.41) (xy 255.27 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bb32f227-4489-4445-aa30-099ee5bc54c6")
+		(uuid "b96b26be-d01d-4e41-b850-536d970794ea")
 	)
 	(wire
 		(pts
-			(xy 120.65 63.5) (xy 139.065 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c31c1a4d-c0f1-4b16-bd78-b327b39f6dfd")
-	)
-	(wire
-		(pts
-			(xy 48.26 64.77) (xy 48.26 59.69)
+			(xy 49.53 58.42) (xy 49.53 63.5)
 		)
 		(stroke
 			(width 0)
@@ -3619,7 +3697,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 39.37) (xy 59.69 52.07)
+			(xy 59.69 38.1) (xy 59.69 50.8)
 		)
 		(stroke
 			(width 0)
@@ -3629,7 +3707,7 @@
 	)
 	(wire
 		(pts
-			(xy 184.785 38.1) (xy 184.785 39.37)
+			(xy 185.42 35.56) (xy 185.42 36.83)
 		)
 		(stroke
 			(width 0)
@@ -3639,7 +3717,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.975 44.45) (xy 44.45 44.45)
+			(xy 54.61 43.18) (xy 45.72 43.18)
 		)
 		(stroke
 			(width 0)
@@ -3649,7 +3727,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 106.68) (xy 44.45 110.49)
+			(xy 44.45 106.68) (xy 44.45 113.03)
 		)
 		(stroke
 			(width 0)
@@ -3659,7 +3737,7 @@
 	)
 	(wire
 		(pts
-			(xy 184.785 39.37) (xy 184.785 48.26)
+			(xy 185.42 36.83) (xy 185.42 46.99)
 		)
 		(stroke
 			(width 0)
@@ -3669,23 +3747,33 @@
 	)
 	(wire
 		(pts
-			(xy 254 106.68) (xy 252.095 106.68)
+			(xy 59.69 38.1) (xy 76.2 38.1)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d738f4b5-bc02-4612-a87d-1595c4baef63")
+		(uuid "d51ab1ce-e952-44e0-b323-c567b5efe910")
 	)
 	(wire
 		(pts
-			(xy 33.655 173.355) (xy 33.655 168.275)
+			(xy 34.29 172.72) (xy 34.29 167.64)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "d74e79bd-ac62-4a58-92e9-bd016a286718")
+	)
+	(wire
+		(pts
+			(xy 49.53 25.4) (xy 74.93 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dcd5df78-7355-461c-aa65-a8a6f4f63b73")
 	)
 	(wire
 		(pts
@@ -3699,7 +3787,7 @@
 	)
 	(wire
 		(pts
-			(xy 184.785 39.37) (xy 176.53 39.37)
+			(xy 185.42 36.83) (xy 177.8 36.83)
 		)
 		(stroke
 			(width 0)
@@ -3709,7 +3797,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 61.595) (xy 120.65 63.5)
+			(xy 121.92 60.96) (xy 121.92 62.23)
 		)
 		(stroke
 			(width 0)
@@ -3719,7 +3807,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 34.29) (xy 64.77 64.77)
+			(xy 64.77 33.02) (xy 64.77 63.5)
 		)
 		(stroke
 			(width 0)
@@ -3729,7 +3817,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.655 154.305) (xy 36.83 154.305)
+			(xy 34.29 153.67) (xy 38.1 153.67)
 		)
 		(stroke
 			(width 0)
@@ -3739,7 +3827,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.085 40.005) (xy 172.085 39.37)
+			(xy 172.72 39.37) (xy 172.72 36.83)
 		)
 		(stroke
 			(width 0)
@@ -3749,7 +3837,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.085 39.37) (xy 176.53 39.37)
+			(xy 172.72 36.83) (xy 177.8 36.83)
 		)
 		(stroke
 			(width 0)
@@ -3759,17 +3847,17 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 39.37) (xy 176.53 40.005)
+			(xy 177.8 36.83) (xy 177.8 39.37)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f25752aa-2b6e-4c55-947d-bba5bd15445c")
+		(uuid "f3d0769c-b8df-4ac0-a9e6-81f872ddb4f1")
 	)
 	(wire
 		(pts
-			(xy 48.26 26.67) (xy 48.26 52.07)
+			(xy 49.53 25.4) (xy 49.53 50.8)
 		)
 		(stroke
 			(width 0)
@@ -3779,7 +3867,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 63.5) (xy 120.65 63.5)
+			(xy 118.11 62.23) (xy 121.92 62.23)
 		)
 		(stroke
 			(width 0)
@@ -3789,7 +3877,17 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 44.45) (xy 43.815 44.45)
+			(xy 31.75 144.78) (xy 31.75 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f944c5c5-6e34-49f1-a372-170ac963267e")
+	)
+	(wire
+		(pts
+			(xy 44.45 43.18) (xy 45.72 43.18)
 		)
 		(stroke
 			(width 0)
@@ -3799,7 +3897,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 34.29) (xy 43.815 34.29)
+			(xy 53.34 33.02) (xy 44.45 33.02)
 		)
 		(stroke
 			(width 0)
@@ -3808,7 +3906,7 @@
 		(uuid "fea3cc74-19c6-48a1-bc44-a37f3b1c7d58")
 	)
 	(label "CAN_TX"
-		(at 23.495 160.655 0)
+		(at 22.86 160.02 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3818,7 +3916,7 @@
 		(uuid "03170ea5-6e05-4345-97fd-551a4284bded")
 	)
 	(label "USB_D-"
-		(at 75.565 39.37 180)
+		(at 76.2 38.1 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3828,17 +3926,17 @@
 		(uuid "1583b328-855b-486b-a13b-e2c8b9955a9e")
 	)
 	(label "CAN_TX"
-		(at 232.41 53.34 0)
+		(at 240.03 52.07 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "2448bfdd-1072-407b-a9ea-20206e4321ab")
 	)
 	(label "CAN_RX"
-		(at 239.395 55.88 180)
+		(at 240.03 54.61 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3848,7 +3946,7 @@
 		(uuid "5e86bb6e-de6d-49bf-9273-f44cde7c3aa8")
 	)
 	(label "USB_D+"
-		(at 75.565 44.45 180)
+		(at 76.2 43.18 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3858,7 +3956,7 @@
 		(uuid "6b81b24f-9acc-45d7-8565-30f3bcf4b560")
 	)
 	(label "USB_D-"
-		(at 239.395 63.5 180)
+		(at 240.03 62.23 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3868,7 +3966,7 @@
 		(uuid "7e24b347-e0cd-4fac-b9c8-5e9d0f3d0769")
 	)
 	(label "USB_D+"
-		(at 239.395 60.96 180)
+		(at 240.03 59.69 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3878,7 +3976,7 @@
 		(uuid "c1a75855-7d7c-44a0-96d3-a0d51afcd376")
 	)
 	(label "CAN_RX"
-		(at 23.495 163.195 0)
+		(at 22.86 162.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3913,7 +4011,7 @@
 	)
 	(global_label "RESET"
 		(shape input)
-		(at 139.065 53.34 180)
+		(at 139.7 52.07 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3923,7 +4021,7 @@
 		)
 		(uuid "e8699432-03ff-4a9a-b567-62803cab4a5a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 130.3347 53.34 0)
+			(at 130.9697 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3937,7 +4035,7 @@
 	)
 	(hierarchical_label "GPIO48"
 		(shape bidirectional)
-		(at 230.505 124.46 0)
+		(at 231.14 123.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3948,7 +4046,7 @@
 	)
 	(hierarchical_label "GPIO18"
 		(shape bidirectional)
-		(at 230.505 109.22 0)
+		(at 231.14 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3959,7 +4057,7 @@
 	)
 	(hierarchical_label "GPIO40"
 		(shape bidirectional)
-		(at 139.065 71.12 180)
+		(at 139.7 69.85 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3970,7 +4068,7 @@
 	)
 	(hierarchical_label "GPIO15"
 		(shape bidirectional)
-		(at 139.065 60.96 180)
+		(at 139.7 59.69 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3981,7 +4079,7 @@
 	)
 	(hierarchical_label "GPIO13"
 		(shape bidirectional)
-		(at 230.505 101.6 0)
+		(at 231.14 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3992,7 +4090,7 @@
 	)
 	(hierarchical_label "GPIO21"
 		(shape bidirectional)
-		(at 230.505 111.76 0)
+		(at 231.14 110.49 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4003,7 +4101,7 @@
 	)
 	(hierarchical_label "GPIO12"
 		(shape bidirectional)
-		(at 230.505 99.06 0)
+		(at 231.14 97.79 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4014,7 +4112,7 @@
 	)
 	(hierarchical_label "I2C_SDA"
 		(shape bidirectional)
-		(at 254 106.68 0)
+		(at 255.27 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4025,7 +4123,7 @@
 	)
 	(hierarchical_label "GPIO3{slash}ADC1_CH2"
 		(shape bidirectional)
-		(at 230.505 76.2 0)
+		(at 231.14 74.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4036,7 +4134,7 @@
 	)
 	(hierarchical_label "GPIO8{slash}ADC1_CH7"
 		(shape bidirectional)
-		(at 230.505 88.9 0)
+		(at 231.14 87.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4047,7 +4145,7 @@
 	)
 	(hierarchical_label "GPIO9{slash}ADC1_CH8"
 		(shape bidirectional)
-		(at 230.505 91.44 0)
+		(at 231.14 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4058,7 +4156,7 @@
 	)
 	(hierarchical_label "GPIO2{slash}ADC1_CH1"
 		(shape bidirectional)
-		(at 230.505 73.66 0)
+		(at 231.14 72.39 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4069,7 +4167,7 @@
 	)
 	(hierarchical_label "GPIO47"
 		(shape bidirectional)
-		(at 230.505 121.92 0)
+		(at 231.14 120.65 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4080,7 +4178,7 @@
 	)
 	(hierarchical_label "CANL"
 		(shape bidirectional)
-		(at 55.245 165.735 0)
+		(at 55.88 165.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4091,7 +4189,7 @@
 	)
 	(hierarchical_label "GPIO5{slash}ADC1_CH4"
 		(shape bidirectional)
-		(at 230.505 81.28 0)
+		(at 231.14 80.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4102,7 +4200,7 @@
 	)
 	(hierarchical_label "CANH"
 		(shape bidirectional)
-		(at 55.245 163.195 0)
+		(at 55.88 162.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4113,7 +4211,7 @@
 	)
 	(hierarchical_label "GPIO14"
 		(shape bidirectional)
-		(at 230.505 104.14 0)
+		(at 231.14 102.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4124,7 +4222,7 @@
 	)
 	(hierarchical_label "GPIO4{slash}ADC1_CH3"
 		(shape bidirectional)
-		(at 230.505 78.74 0)
+		(at 231.14 77.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4135,7 +4233,7 @@
 	)
 	(hierarchical_label "GPIO38"
 		(shape bidirectional)
-		(at 230.505 114.3 0)
+		(at 231.14 113.03 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4146,7 +4244,7 @@
 	)
 	(hierarchical_label "I2C_SCL"
 		(shape bidirectional)
-		(at 118.11 63.5 180)
+		(at 118.11 62.23 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4157,7 +4255,7 @@
 	)
 	(hierarchical_label "GPIO1{slash}ADC1_CH0"
 		(shape bidirectional)
-		(at 230.505 71.12 0)
+		(at 231.14 69.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4168,7 +4266,7 @@
 	)
 	(hierarchical_label "GPIO6{slash}ADC1_CH5"
 		(shape bidirectional)
-		(at 230.505 83.82 0)
+		(at 231.14 82.55 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4179,7 +4277,7 @@
 	)
 	(hierarchical_label "GPIO10{slash}ADC1_CH9"
 		(shape bidirectional)
-		(at 230.505 93.98 0)
+		(at 231.14 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4190,7 +4288,7 @@
 	)
 	(hierarchical_label "VUSB"
 		(shape output)
-		(at 74.0972 26.67 0)
+		(at 74.93 25.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4201,7 +4299,7 @@
 	)
 	(hierarchical_label "GPIO39"
 		(shape bidirectional)
-		(at 139.065 68.58 180)
+		(at 139.7 67.31 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4212,7 +4310,7 @@
 	)
 	(hierarchical_label "GPIO41"
 		(shape bidirectional)
-		(at 139.065 73.66 180)
+		(at 139.7 72.39 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4223,7 +4321,7 @@
 	)
 	(hierarchical_label "GPIO7{slash}ADC1_CH6"
 		(shape bidirectional)
-		(at 230.505 86.36 0)
+		(at 231.14 85.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4234,7 +4332,7 @@
 	)
 	(hierarchical_label "GPIO11"
 		(shape bidirectional)
-		(at 230.505 96.52 0)
+		(at 231.14 95.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4245,7 +4343,7 @@
 	)
 	(symbol
 		(lib_id "power:VDD")
-		(at 45.085 152.4 0)
+		(at 45.72 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4255,8 +4353,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "017be745-4efd-4987-b9b9-fb59e30a289b")
-		(property "Reference" "#PWR06"
-			(at 45.085 156.21 0)
+		(property "Reference" "#PWR030"
+			(at 45.72 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4267,7 +4365,7 @@
 			)
 		)
 		(property "Value" "VDD"
-			(at 45.085 147.32 0)
+			(at 45.72 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4277,7 +4375,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 45.085 152.4 0)
+			(at 45.72 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4288,7 +4386,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.085 152.4 0)
+			(at 45.72 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4299,7 +4397,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 45.085 152.4 0)
+			(at 45.72 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4327,7 +4425,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "#PWR06")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -4345,7 +4443,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0c74a1ff-9a30-45be-a269-723f18a05ba6")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR027"
 			(at 33.02 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4405,7 +4503,7 @@
 		(instances
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "#PWR035")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -4413,7 +4511,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 44.45 110.49 0)
+		(at 44.45 120.65 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4423,8 +4521,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "13cffbb2-8220-4c6a-af73-92fd3b1c9c5a")
-		(property "Reference" "#PWR036"
-			(at 44.45 116.84 0)
+		(property "Reference" "#PWR029"
+			(at 44.45 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4435,7 +4533,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 44.45 115.57 0)
+			(at 44.45 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4445,7 +4543,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 44.45 110.49 0)
+			(at 44.45 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4456,7 +4554,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 110.49 0)
+			(at 44.45 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4467,7 +4565,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 44.45 110.49 0)
+			(at 44.45 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4483,7 +4581,7 @@
 		(instances
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "#PWR036")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -4491,7 +4589,7 @@
 	)
 	(symbol
 		(lib_id "PCM_Espressif:ESP32-S3-WROOM-1")
-		(at 184.785 88.9 0)
+		(at 185.42 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4501,8 +4599,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1a3ca329-75d4-459d-a629-d500f11dcc90")
-		(property "Reference" "U3"
-			(at 186.9791 46.355 0)
+		(property "Reference" "U7"
+			(at 187.6141 45.085 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4513,7 +4611,7 @@
 			)
 		)
 		(property "Value" "ESP32-S3-WROOM-1"
-			(at 186.9791 48.895 0)
+			(at 187.6141 47.625 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4524,7 +4622,7 @@
 			)
 		)
 		(property "Footprint" "RF_Module:ESP32-S3-WROOM-1"
-			(at 187.325 137.16 0)
+			(at 187.96 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4535,7 +4633,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf"
-			(at 187.325 139.7 0)
+			(at 187.96 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4546,7 +4644,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 184.785 88.9 0)
+			(at 185.42 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4557,7 +4655,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 184.785 88.9 0)
+			(at 185.42 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4705,7 +4803,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "U3")
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -4713,7 +4811,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 243.84 64.77 0)
+		(at 245.11 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4723,8 +4821,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1ac5611e-79ea-4479-8101-cee5a3b01951")
-		(property "Reference" "R14"
-			(at 246.38 63.5 0)
+		(property "Reference" "R17"
+			(at 247.65 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4735,7 +4833,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 246.38 66.04 0)
+			(at 247.65 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4746,7 +4844,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 242.062 64.77 90)
+			(at 243.332 63.5 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4757,7 +4855,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 243.84 64.77 0)
+			(at 245.11 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4768,7 +4866,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 243.84 64.77 0)
+			(at 245.11 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4779,7 +4877,7 @@
 			)
 		)
 		(property "LCSC" "C25744"
-			(at 243.84 64.77 0)
+			(at 245.11 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4798,7 +4896,7 @@
 		(instances
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "R14")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -4806,7 +4904,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 176.53 45.085 0)
+		(at 177.8 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4815,8 +4913,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1c910bfe-7483-447e-8057-4796e5c58244")
-		(property "Reference" "#PWR018"
-			(at 176.53 51.435 0)
+		(property "Reference" "#PWR039"
+			(at 177.8 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4827,7 +4925,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 176.53 48.895 0)
+			(at 177.8 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4837,7 +4935,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 176.53 45.085 0)
+			(at 177.8 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4848,7 +4946,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 45.085 0)
+			(at 177.8 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4859,7 +4957,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 176.53 45.085 0)
+			(at 177.8 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4887,7 +4985,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "#PWR018")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -4895,7 +4993,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 184.785 129.54 0)
+		(at 185.42 128.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4905,8 +5003,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1d50f4c7-ab73-47ed-bace-f143fedbeb5f")
-		(property "Reference" "#PWR020"
-			(at 184.785 135.89 0)
+		(property "Reference" "#PWR041"
+			(at 185.42 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4917,7 +5015,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 184.785 134.62 0)
+			(at 185.42 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4927,7 +5025,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 184.785 129.54 0)
+			(at 185.42 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4938,7 +5036,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 184.785 129.54 0)
+			(at 185.42 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4949,7 +5047,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 184.785 129.54 0)
+			(at 185.42 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4977,7 +5075,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "#PWR020")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -4985,7 +5083,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 33.655 173.355 0)
+		(at 34.29 172.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4994,8 +5092,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1d6c2a6d-2af1-4a14-a618-9781c78b12e4")
-		(property "Reference" "#PWR05"
-			(at 33.655 179.705 0)
+		(property "Reference" "#PWR028"
+			(at 34.29 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5006,7 +5104,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 33.655 177.8 0)
+			(at 34.29 177.165 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5016,7 +5114,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 33.655 173.355 0)
+			(at 34.29 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5027,7 +5125,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.655 173.355 0)
+			(at 34.29 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5038,7 +5136,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 33.655 173.355 0)
+			(at 34.29 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5066,7 +5164,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "#PWR05")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -5074,7 +5172,7 @@
 	)
 	(symbol
 		(lib_id "power:VDD")
-		(at 243.84 60.96 0)
+		(at 245.11 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5084,8 +5182,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "213a1b74-1726-4af8-8913-6d93c6aded38")
-		(property "Reference" "#PWR037"
-			(at 243.84 64.77 0)
+		(property "Reference" "#PWR042"
+			(at 245.11 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5096,7 +5194,7 @@
 			)
 		)
 		(property "Value" "VDD"
-			(at 243.84 56.515 0)
+			(at 245.11 55.245 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5106,7 +5204,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 243.84 60.96 0)
+			(at 245.11 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5117,7 +5215,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 243.84 60.96 0)
+			(at 245.11 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5128,7 +5226,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 243.84 60.96 0)
+			(at 245.11 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5144,7 +5242,7 @@
 		(instances
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "#PWR037")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -5153,7 +5251,7 @@
 	(symbol
 		(lib_name "GND_1")
 		(lib_id "power:GND")
-		(at 261.62 72.39 0)
+		(at 262.89 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5163,8 +5261,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "233a9f2c-ea97-48bb-b883-7cdd4bc2fcbe")
-		(property "Reference" "#PWR034"
-			(at 261.62 78.74 0)
+		(property "Reference" "#PWR044"
+			(at 262.89 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5175,7 +5273,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 261.62 77.47 0)
+			(at 262.89 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5185,7 +5283,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 261.62 72.39 0)
+			(at 262.89 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5196,7 +5294,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 261.62 72.39 0)
+			(at 262.89 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5207,7 +5305,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 261.62 72.39 0)
+			(at 262.89 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5223,7 +5321,7 @@
 		(instances
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "#PWR034")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -5231,7 +5329,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 55.88 31.75 90)
+		(at 57.15 30.48 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5240,8 +5338,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "343fb6aa-757d-4d21-a8f9-a3e0075680fc")
-		(property "Reference" "R1"
-			(at 53.34 29.21 90)
+		(property "Reference" "R13"
+			(at 54.61 27.94 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5251,7 +5349,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 58.166 29.21 90)
+			(at 59.436 27.94 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5261,7 +5359,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 55.88 33.528 90)
+			(at 57.15 32.258 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5272,7 +5370,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 31.75 0)
+			(at 57.15 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5283,7 +5381,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 55.88 31.75 0)
+			(at 57.15 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5294,7 +5392,7 @@
 			)
 		)
 		(property "LCSC" "C25905"
-			(at 55.88 31.75 0)
+			(at 57.15 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5325,7 +5423,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "R1")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -5333,7 +5431,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 126.365 81.28 0)
+		(at 127 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5343,8 +5441,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3f33dcc0-ef80-4cf6-8ed0-96502f16115e")
-		(property "Reference" "R6"
-			(at 128.905 80.01 0)
+		(property "Reference" "R16"
+			(at 129.54 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5355,7 +5453,7 @@
 			)
 		)
 		(property "Value" "470"
-			(at 128.905 82.55 0)
+			(at 129.54 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5366,7 +5464,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 124.587 81.28 90)
+			(at 125.222 80.01 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5377,7 +5475,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 126.365 81.28 0)
+			(at 127 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5388,7 +5486,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 126.365 81.28 0)
+			(at 127 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5399,7 +5497,7 @@
 			)
 		)
 		(property "LCSC" "C25117"
-			(at 126.365 81.28 0)
+			(at 127 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5430,15 +5528,15 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "R6")
+					(reference "R16")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 33.02 100.33 180)
+		(lib_id "Device:R")
+		(at 31.75 148.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5446,9 +5544,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "4ccc9659-06c9-4eb1-a0a8-0f92ec55c5f3")
-		(property "Reference" "C9"
-			(at 31.115 101.6 0)
+		(uuid "490ff383-38d7-4959-bcd9-45a5c36e6a0f")
+		(property "Reference" "R11"
+			(at 26.416 147.574 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5458,8 +5556,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
-			(at 31.115 99.06 0)
+		(property "Value" "10k"
+			(at 26.416 150.114 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5469,8 +5567,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 33.02 100.33 0)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 29.972 148.59 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5481,7 +5579,88 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 100.33 0)
+			(at 31.75 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 31.75 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9ed687c6-288a-456e-a679-ca90f90abc3f")
+		)
+		(pin "1"
+			(uuid "e7915df8-3114-403e-bb29-18f0686fa921")
+		)
+		(instances
+			(project "INO.Cam"
+				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
+					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 39.37 113.03 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4ccc9659-06c9-4eb1-a0a8-0f92ec55c5f3")
+		(property "Reference" "C11"
+			(at 40.64 114.935 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 38.1 114.935 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 39.37 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 39.37 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5492,7 +5671,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 33.02 100.33 0)
+			(at 39.37 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5503,7 +5682,7 @@
 			)
 		)
 		(property "LCSC" "C96446"
-			(at 33.02 100.33 0)
+			(at 39.37 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5522,7 +5701,7 @@
 		(instances
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "C9")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -5530,7 +5709,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 172.085 42.545 180)
+		(at 172.72 41.91 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5539,8 +5718,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4d498a94-2b4d-4aac-88fa-8ced82b64c3b")
-		(property "Reference" "C3"
-			(at 170.18 43.815 0)
+		(property "Reference" "C13"
+			(at 170.815 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5551,7 +5730,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 170.18 41.275 0)
+			(at 170.815 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5562,7 +5741,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 172.085 42.545 0)
+			(at 172.72 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5573,7 +5752,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 172.085 42.545 0)
+			(at 172.72 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5584,7 +5763,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 172.085 42.545 0)
+			(at 172.72 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5595,7 +5774,7 @@
 			)
 		)
 		(property "LCSC" "C96446"
-			(at 172.085 42.545 0)
+			(at 172.72 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5626,7 +5805,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "C3")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -5634,7 +5813,7 @@
 	)
 	(symbol
 		(lib_id "power:VDD")
-		(at 184.785 38.1 0)
+		(at 185.42 35.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5644,8 +5823,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5345656b-1412-4c75-be24-35fce8269408")
-		(property "Reference" "#PWR019"
-			(at 184.785 41.91 0)
+		(property "Reference" "#PWR040"
+			(at 185.42 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5656,7 +5835,7 @@
 			)
 		)
 		(property "Value" "VDD"
-			(at 184.785 33.02 0)
+			(at 185.42 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5666,7 +5845,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 184.785 38.1 0)
+			(at 185.42 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5677,7 +5856,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 184.785 38.1 0)
+			(at 185.42 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5688,7 +5867,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 184.785 38.1 0)
+			(at 185.42 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5716,7 +5895,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "#PWR019")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -5724,7 +5903,7 @@
 	)
 	(symbol
 		(lib_id "power:VDD")
-		(at 252.095 97.79 0)
+		(at 254 96.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5733,8 +5912,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "54a2381d-bd90-4cae-ae51-30333aaf85eb")
-		(property "Reference" "#PWR021"
-			(at 252.095 101.6 0)
+		(property "Reference" "#PWR043"
+			(at 254 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5745,7 +5924,7 @@
 			)
 		)
 		(property "Value" "VDD"
-			(at 252.73 93.98 0)
+			(at 254.635 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5755,7 +5934,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 252.095 97.79 0)
+			(at 254 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5766,7 +5945,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 252.095 97.79 0)
+			(at 254 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5777,7 +5956,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 252.095 97.79 0)
+			(at 254 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5805,7 +5984,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "#PWR021")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -5813,7 +5992,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 176.53 42.545 0)
+		(at 177.8 41.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5822,8 +6001,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6989cfb6-ebb0-48f8-9d42-1100fb5ce618")
-		(property "Reference" "C4"
-			(at 178.435 41.275 0)
+		(property "Reference" "C14"
+			(at 179.705 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5834,7 +6013,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 178.435 43.815 0)
+			(at 179.705 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5845,7 +6024,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 176.53 42.545 0)
+			(at 177.8 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5856,7 +6035,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 42.545 0)
+			(at 177.8 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5867,7 +6046,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 176.53 42.545 0)
+			(at 177.8 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5878,7 +6057,7 @@
 			)
 		)
 		(property "LCSC" "C1525"
-			(at 176.53 42.545 0)
+			(at 177.8 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5909,7 +6088,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "C4")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -5917,7 +6096,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 59.69 64.77 0)
+		(at 59.69 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5927,8 +6106,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6b730f2f-349f-42d4-89fa-56a04e734490")
-		(property "Reference" "#PWR010"
-			(at 59.69 71.12 0)
+		(property "Reference" "#PWR034"
+			(at 59.69 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5939,7 +6118,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 59.69 69.85 0)
+			(at 59.69 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5949,7 +6128,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 59.69 64.77 0)
+			(at 59.69 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5960,7 +6139,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 64.77 0)
+			(at 59.69 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5971,7 +6150,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 59.69 64.77 0)
+			(at 59.69 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5999,7 +6178,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "#PWR010")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -6007,7 +6186,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 252.095 101.6 0)
+		(at 254 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6017,8 +6196,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6cf2a274-50e4-4ddb-9dab-db27f19f2e31")
-		(property "Reference" "R7"
-			(at 254.635 100.33 0)
+		(property "Reference" "R18"
+			(at 256.54 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6029,7 +6208,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 254.635 102.87 0)
+			(at 256.54 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6040,7 +6219,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 250.317 101.6 90)
+			(at 252.222 100.33 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6051,7 +6230,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 252.095 101.6 0)
+			(at 254 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6062,7 +6241,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 252.095 101.6 0)
+			(at 254 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6073,7 +6252,7 @@
 			)
 		)
 		(property "LCSC" "C25744"
-			(at 252.095 101.6 0)
+			(at 254 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6104,7 +6283,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "R7")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -6112,7 +6291,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 53.975 64.77 0)
+		(at 54.61 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6122,8 +6301,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7a141b29-f912-4fb9-acb4-fa9abba6ffa3")
-		(property "Reference" "#PWR09"
-			(at 53.975 71.12 0)
+		(property "Reference" "#PWR033"
+			(at 54.61 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6134,7 +6313,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 53.975 69.85 0)
+			(at 54.61 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6144,7 +6323,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 53.975 64.77 0)
+			(at 54.61 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6155,7 +6334,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 53.975 64.77 0)
+			(at 54.61 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6166,7 +6345,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 53.975 64.77 0)
+			(at 54.61 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6194,7 +6373,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "#PWR09")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -6202,7 +6381,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 172.085 45.085 0)
+		(at 172.72 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6211,8 +6390,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "820871d5-d65a-4b5a-b747-96d9cef43fcb")
-		(property "Reference" "#PWR017"
-			(at 172.085 51.435 0)
+		(property "Reference" "#PWR038"
+			(at 172.72 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6223,7 +6402,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 172.085 48.895 0)
+			(at 172.72 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6233,7 +6412,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 172.085 45.085 0)
+			(at 172.72 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6244,7 +6423,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 172.085 45.085 0)
+			(at 172.72 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6255,7 +6434,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 172.085 45.085 0)
+			(at 172.72 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6283,7 +6462,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "#PWR017")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -6291,7 +6470,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 48.26 64.77 0)
+		(at 49.53 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6301,8 +6480,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8cb3137a-728f-4baa-9bdb-c141aec44d20")
-		(property "Reference" "#PWR08"
-			(at 48.26 71.12 0)
+		(property "Reference" "#PWR032"
+			(at 49.53 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6313,7 +6492,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 48.26 69.85 0)
+			(at 49.53 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6323,7 +6502,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 48.26 64.77 0)
+			(at 49.53 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6334,7 +6513,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 64.77 0)
+			(at 49.53 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6345,7 +6524,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 48.26 64.77 0)
+			(at 49.53 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6373,7 +6552,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "#PWR08")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -6381,7 +6560,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 120.65 57.785 0)
+		(at 121.92 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6391,8 +6570,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8d69f109-7e2b-4f0a-a4ec-52e1b3646dcf")
-		(property "Reference" "R5"
-			(at 123.19 56.515 0)
+		(property "Reference" "R15"
+			(at 124.46 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6403,7 +6582,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 123.19 59.055 0)
+			(at 124.46 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6414,7 +6593,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 118.872 57.785 90)
+			(at 120.142 57.15 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6425,7 +6604,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 57.785 0)
+			(at 121.92 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6436,7 +6615,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 120.65 57.785 0)
+			(at 121.92 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6447,7 +6626,7 @@
 			)
 		)
 		(property "LCSC" "C25744"
-			(at 120.65 57.785 0)
+			(at 121.92 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6478,7 +6657,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "R5")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -6486,7 +6665,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 126.365 92.71 0)
+		(at 127 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6496,8 +6675,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8e55ed8c-2663-4680-8570-da48b3ff2c68")
-		(property "Reference" "#PWR016"
-			(at 126.365 99.06 0)
+		(property "Reference" "#PWR037"
+			(at 127 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6508,7 +6687,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 126.365 97.79 0)
+			(at 127 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6518,7 +6697,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 126.365 92.71 0)
+			(at 127 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6529,7 +6708,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 126.365 92.71 0)
+			(at 127 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6540,7 +6719,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 126.365 92.71 0)
+			(at 127 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6568,7 +6747,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "#PWR016")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -6576,7 +6755,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 28.575 64.77 0)
+		(at 29.21 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6586,8 +6765,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9797a050-176e-4906-8cd4-7459d50c4695")
-		(property "Reference" "#PWR02"
-			(at 28.575 71.12 0)
+		(property "Reference" "#PWR026"
+			(at 29.21 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6598,7 +6777,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 28.575 69.85 0)
+			(at 29.21 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6608,7 +6787,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 28.575 64.77 0)
+			(at 29.21 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6619,7 +6798,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 28.575 64.77 0)
+			(at 29.21 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6630,7 +6809,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 28.575 64.77 0)
+			(at 29.21 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6658,7 +6837,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "#PWR02")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -6666,7 +6845,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 20.955 64.77 0)
+		(at 21.59 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6676,8 +6855,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9db6113a-af1c-4670-aa50-d37dfff2e57b")
-		(property "Reference" "#PWR01"
-			(at 20.955 71.12 0)
+		(property "Reference" "#PWR025"
+			(at 21.59 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6688,7 +6867,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 20.955 69.85 0)
+			(at 21.59 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6698,7 +6877,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 20.955 64.77 0)
+			(at 21.59 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6709,7 +6888,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 20.955 64.77 0)
+			(at 21.59 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6720,7 +6899,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 20.955 64.77 0)
+			(at 21.59 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6748,7 +6927,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "#PWR01")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -6756,7 +6935,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 55.88 34.29 90)
+		(at 57.15 33.02 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6765,8 +6944,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9e6ed5b3-255f-4eea-a6ce-44c588bbaf7d")
-		(property "Reference" "R2"
-			(at 53.34 36.83 90)
+		(property "Reference" "R14"
+			(at 54.61 35.56 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6776,7 +6955,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 58.166 36.83 90)
+			(at 59.436 35.56 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6786,7 +6965,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 55.88 36.068 90)
+			(at 57.15 34.798 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6797,7 +6976,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 34.29 0)
+			(at 57.15 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6808,7 +6987,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 55.88 34.29 0)
+			(at 57.15 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6819,7 +6998,7 @@
 			)
 		)
 		(property "LCSC" "C25905"
-			(at 55.88 34.29 0)
+			(at 57.15 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6850,7 +7029,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "R2")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -6858,7 +7037,7 @@
 	)
 	(symbol
 		(lib_id "Diode:ESD9B5.0ST5G")
-		(at 53.975 55.88 90)
+		(at 54.61 54.61 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6868,7 +7047,7 @@
 		(dnp no)
 		(uuid "9ee40bd6-ec62-4db9-976e-616aba1eda75")
 		(property "Reference" "D2"
-			(at 55.245 54.61 90)
+			(at 55.88 53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6879,7 +7058,7 @@
 			)
 		)
 		(property "Value" "5V"
-			(at 55.245 57.15 90)
+			(at 55.88 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6890,7 +7069,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-882"
-			(at 53.975 55.88 0)
+			(at 54.61 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6901,7 +7080,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/ESD9B-D.PDF"
-			(at 53.975 55.88 0)
+			(at 54.61 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6912,7 +7091,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 53.975 55.88 0)
+			(at 54.61 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6923,7 +7102,7 @@
 			)
 		)
 		(property "LCSC" "C7420372"
-			(at 53.975 55.88 0)
+			(at 54.61 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6972,7 +7151,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a88dfea1-e011-427a-b0d5-cd5d971f2ddf")
-		(property "Reference" "SW2"
+		(property "Reference" "SW1"
 			(at 39.37 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6992,7 +7171,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "WOBCLibrary:TVAF06-A020B-R"
 			(at 39.37 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -7034,7 +7213,7 @@
 		(instances
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "SW2")
+					(reference "SW1")
 					(unit 1)
 				)
 			)
@@ -7042,7 +7221,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 255.27 68.58 0)
+		(at 256.54 67.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7052,8 +7231,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b00cb9e8-489b-448f-b035-3e43fe3a5c9a")
-		(property "Reference" "SW1"
-			(at 255.27 60.96 0)
+		(property "Reference" "SW2"
+			(at 256.54 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7063,7 +7242,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 255.27 63.5 0)
+			(at 256.54 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7072,8 +7251,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 255.27 63.5 0)
+		(property "Footprint" "WOBCLibrary:TVAF06-A020B-R"
+			(at 256.54 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7084,7 +7263,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 255.27 63.5 0)
+			(at 256.54 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7095,7 +7274,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 255.27 68.58 0)
+			(at 256.54 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7114,7 +7293,7 @@
 		(instances
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "SW1")
+					(reference "SW2")
 					(unit 1)
 				)
 			)
@@ -7122,7 +7301,7 @@
 	)
 	(symbol
 		(lib_id "Interface_CAN_LIN:SN65HVD230")
-		(at 45.085 163.195 0)
+		(at 45.72 162.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7132,8 +7311,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b0ad6e60-3d77-4804-a599-ee5e84ad14f2")
-		(property "Reference" "U2"
-			(at 47.2791 153.67 0)
+		(property "Reference" "U6"
+			(at 47.9141 153.035 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7144,7 +7323,7 @@
 			)
 		)
 		(property "Value" "SN65HVD230"
-			(at 47.2791 156.21 0)
+			(at 47.9141 155.575 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7155,7 +7334,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 45.085 175.895 0)
+			(at 45.72 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7166,7 +7345,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/sn65hvd230.pdf"
-			(at 42.545 153.035 0)
+			(at 43.18 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7177,7 +7356,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 45.085 163.195 0)
+			(at 45.72 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7188,7 +7367,7 @@
 			)
 		)
 		(property "LCSC" "C12084"
-			(at 45.085 163.195 0)
+			(at 45.72 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7237,7 +7416,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "U2")
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -7255,7 +7434,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b632105b-211f-45cb-a9bd-4624471797ae")
-		(property "Reference" "R13"
+		(property "Reference" "R12"
 			(at 35.56 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7330,7 +7509,7 @@
 		(instances
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "R13")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -7338,7 +7517,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 126.365 88.9 90)
+		(at 127 87.63 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7347,8 +7526,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b6d516ce-6886-4d62-9479-e65d5d8e39e5")
-		(property "Reference" "D6"
-			(at 130.175 87.63 90)
+		(property "Reference" "D4"
+			(at 130.81 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7359,7 +7538,7 @@
 			)
 		)
 		(property "Value" "STAT"
-			(at 130.175 90.17 90)
+			(at 130.81 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7370,7 +7549,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
-			(at 126.365 88.9 0)
+			(at 127 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7381,7 +7560,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 126.365 88.9 0)
+			(at 127 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7392,7 +7571,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 126.365 88.9 0)
+			(at 127 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7403,7 +7582,7 @@
 			)
 		)
 		(property "LCSC" "C2297"
-			(at 126.365 88.9 0)
+			(at 127 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7434,7 +7613,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "D6")
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -7442,7 +7621,7 @@
 	)
 	(symbol
 		(lib_id "Connector:USB_C_Receptacle_USB2.0")
-		(at 28.575 41.91 0)
+		(at 29.21 40.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7452,7 +7631,7 @@
 		(dnp no)
 		(uuid "ba584e31-5bac-40cf-a525-e48508fb7665")
 		(property "Reference" "USB1"
-			(at 28.575 26.67 0)
+			(at 29.21 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7462,7 +7641,7 @@
 			)
 		)
 		(property "Value" "USB_C_Receptacle_USB2.0"
-			(at 28.575 22.225 0)
+			(at 29.21 20.955 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7472,7 +7651,7 @@
 			)
 		)
 		(property "Footprint" "WOBCLibrary:USB_C_TYPEC-301S-ACP16X7"
-			(at 32.385 41.91 0)
+			(at 33.02 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7483,7 +7662,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
-			(at 32.385 41.91 0)
+			(at 33.02 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7494,7 +7673,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 28.575 41.91 0)
+			(at 29.21 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7505,7 +7684,7 @@
 			)
 		)
 		(property "LCSC" "C2856766"
-			(at 28.575 41.91 0)
+			(at 29.21 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7589,7 +7768,7 @@
 	)
 	(symbol
 		(lib_id "Diode:ESD9B5.0ST5G")
-		(at 48.26 55.88 90)
+		(at 49.53 54.61 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7599,7 +7778,7 @@
 		(dnp no)
 		(uuid "c2dd731e-0cdc-400d-8540-fb84d5210f57")
 		(property "Reference" "D1"
-			(at 49.53 54.61 90)
+			(at 50.8 53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7610,7 +7789,7 @@
 			)
 		)
 		(property "Value" "5V"
-			(at 49.53 57.15 90)
+			(at 50.8 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7621,7 +7800,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-882"
-			(at 48.26 55.88 0)
+			(at 49.53 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7632,7 +7811,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/ESD9B-D.PDF"
-			(at 48.26 55.88 0)
+			(at 49.53 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7643,7 +7822,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 48.26 55.88 0)
+			(at 49.53 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7654,7 +7833,7 @@
 			)
 		)
 		(property "LCSC" "C7420372"
-			(at 48.26 55.88 0)
+			(at 49.53 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7693,7 +7872,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 45.085 173.355 0)
+		(at 45.72 172.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7703,8 +7882,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c2e193d5-25d3-4f0c-b842-606f09357cf3")
-		(property "Reference" "#PWR07"
-			(at 45.085 179.705 0)
+		(property "Reference" "#PWR031"
+			(at 45.72 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7715,7 +7894,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 45.085 177.8 0)
+			(at 45.72 177.165 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7725,7 +7904,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 45.085 173.355 0)
+			(at 45.72 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7736,7 +7915,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.085 173.355 0)
+			(at 45.72 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7747,7 +7926,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 45.085 173.355 0)
+			(at 45.72 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7775,7 +7954,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "#PWR07")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -7783,7 +7962,7 @@
 	)
 	(symbol
 		(lib_id "Diode:ESD9B5.0ST5G")
-		(at 59.69 55.88 90)
+		(at 59.69 54.61 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7793,7 +7972,7 @@
 		(dnp no)
 		(uuid "d169d200-b079-4a32-aaa6-41a1529f6ffc")
 		(property "Reference" "D3"
-			(at 60.96 54.61 90)
+			(at 60.96 53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7804,7 +7983,7 @@
 			)
 		)
 		(property "Value" "5V"
-			(at 60.96 57.15 90)
+			(at 60.96 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7815,7 +7994,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-882"
-			(at 59.69 55.88 0)
+			(at 59.69 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7826,7 +8005,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/ESD9B-D.PDF"
-			(at 59.69 55.88 0)
+			(at 59.69 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7837,7 +8016,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 59.69 55.88 0)
+			(at 59.69 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7848,7 +8027,7 @@
 			)
 		)
 		(property "LCSC" "C7420372"
-			(at 59.69 55.88 0)
+			(at 59.69 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7887,7 +8066,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 64.77 64.77 0)
+		(at 64.77 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7897,8 +8076,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e87c0368-021f-4aef-90af-a40bf0cf2c89")
-		(property "Reference" "#PWR011"
-			(at 64.77 71.12 0)
+		(property "Reference" "#PWR035"
+			(at 64.77 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7909,7 +8088,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 64.77 69.85 0)
+			(at 64.77 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7919,7 +8098,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 64.77 64.77 0)
+			(at 64.77 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7930,7 +8109,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 64.77 0)
+			(at 64.77 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7941,7 +8120,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 64.77 64.77 0)
+			(at 64.77 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7969,7 +8148,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "#PWR011")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -7977,7 +8156,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 39.37 154.305 90)
+		(at 40.64 153.67 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7986,8 +8165,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f0db2007-5f2b-4754-a076-ba0a258c7cf1")
-		(property "Reference" "C2"
-			(at 39.37 148.59 90)
+		(property "Reference" "C12"
+			(at 40.64 147.955 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7997,7 +8176,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 39.37 151.13 90)
+			(at 40.64 150.495 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8007,7 +8186,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 39.37 154.305 0)
+			(at 40.64 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8018,7 +8197,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 39.37 154.305 0)
+			(at 40.64 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8029,7 +8208,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 39.37 154.305 0)
+			(at 40.64 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8040,7 +8219,7 @@
 			)
 		)
 		(property "LCSC" "C1525"
-			(at 39.37 154.305 0)
+			(at 40.64 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8071,7 +8250,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "C2")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -8079,7 +8258,7 @@
 	)
 	(symbol
 		(lib_id "power:VDD")
-		(at 120.65 53.975 0)
+		(at 121.92 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8089,8 +8268,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fdbb1d91-51c7-4bc2-bc0c-96025ca3ac5b")
-		(property "Reference" "#PWR015"
-			(at 120.65 57.785 0)
+		(property "Reference" "#PWR036"
+			(at 121.92 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8101,7 +8280,7 @@
 			)
 		)
 		(property "Value" "VDD"
-			(at 120.65 49.53 0)
+			(at 121.92 47.625 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8111,7 +8290,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 120.65 53.975 0)
+			(at 121.92 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8122,7 +8301,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 53.975 0)
+			(at 121.92 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8133,7 +8312,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 120.65 53.975 0)
+			(at 121.92 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8161,7 +8340,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "#PWR015")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
