@@ -260,6 +260,66 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "電源シンボルは階層シート内に書いてしまえば良い\n"
+		(exclude_from_sim no)
+		(at 56.388 155.956 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "0c6f4f06-f8b7-4663-8b3a-2b0ddb41ce54")
+	)
+	(text "使わないピンは×で封じておく"
+		(exclude_from_sim no)
+		(at 172.72 59.944 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "36526b9f-86fe-47a8-aabd-fb1915abdd5f")
+	)
+	(text "GPIO3は基本的には使わない"
+		(exclude_from_sim no)
+		(at 171.958 63.754 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "83eca1bd-a232-4994-8da4-458548751e1d")
+	)
+	(text "SPIもI2Cと同様"
+		(exclude_from_sim no)
+		(at 98.552 128.524 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "a4fff428-8e90-415a-b52a-0aa65067f1fd")
+	)
+	(text "I2Cのやつはこうやって配線するならバスっていう方法があるから後で教えます"
+		(exclude_from_sim no)
+		(at 190.246 29.718 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b6bd758f-431a-437f-a0f7-f94840adaac0")
+	)
+	(text "今のところピン余ってるみたいだし，\nSPI2系統にしてしまっても良いんじゃないと思った"
+		(exclude_from_sim no)
+		(at 116.586 148.082 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c30da5a1-6ebd-4581-b8ff-26a9e6b6735b")
+	)
 	(junction
 		(at 193.04 73.66)
 		(diameter 0)

@@ -963,6 +963,16 @@
 		)
 		(uuid "40b41f69-5657-4e7a-831b-987e5cb2cafc")
 	)
+	(text "これだとIMUが2個あることになるのでこっち消す"
+		(exclude_from_sim no)
+		(at 129.286 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "64c23e63-49ff-402f-bd47-fba350ae42ed")
+	)
 	(text "I2C ADDR : 0x68"
 		(exclude_from_sim no)
 		(at 113.03 108.458 0)

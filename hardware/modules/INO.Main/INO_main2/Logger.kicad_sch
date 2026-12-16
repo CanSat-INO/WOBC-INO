@@ -1378,6 +1378,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "RTCはいらないかも"
+		(exclude_from_sim no)
+		(at 209.296 73.914 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "11f191b0-59e2-4cc1-ba7b-9899efedcb12")
+	)
 	(text "Micro SD Card Slot"
 		(exclude_from_sim no)
 		(at 106.68 72.39 0)
@@ -1399,6 +1409,16 @@
 			(justify left bottom)
 		)
 		(uuid "480645a6-345b-4906-b690-30f284e2d1f5")
+	)
+	(text "SDはプルアップします\n後で書きます"
+		(exclude_from_sim no)
+		(at 137.16 66.802 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "76604992-2e8d-463e-b855-f6e760e619ef")
 	)
 	(text "I2C ADDR: 0x51"
 		(exclude_from_sim no)

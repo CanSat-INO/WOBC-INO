@@ -849,6 +849,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "終端抵抗は絶対つけるからジャンパーいらない"
+		(exclude_from_sim no)
+		(at 194.564 47.498 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "a7b85678-f780-4467-a9dc-9f3d0e8503ad")
+	)
 	(junction
 		(at 154.94 68.58)
 		(diameter 0)

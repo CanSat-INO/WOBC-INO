@@ -3059,6 +3059,26 @@
 		)
 		(uuid "685489b8-b0f6-4d4e-9b4a-44741e17c550")
 	)
+	(text "USB電源で動かないわこれ\nLDOで3.3V作ってあげる必要がある"
+		(exclude_from_sim no)
+		(at 102.616 32.004 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "70e49e49-bbff-4dac-9546-35c048065777")
+	)
+	(text "ウォッチドッグは必要科どうか検討\n"
+		(exclude_from_sim no)
+		(at 48.26 128.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "85381cd5-7ddf-4e3e-841b-c8bbd8317bce")
+	)
 	(text "CAN Tranceiver"
 		(exclude_from_sim no)
 		(at 38.1 145.415 0)
@@ -3081,6 +3101,26 @@
 		)
 		(uuid "9121ae3f-cd2b-412a-bf02-2c9fcb4664e2")
 	)
+	(text "USBのフットプリントとLCSCは変更したい"
+		(exclude_from_sim no)
+		(at 61.214 22.098 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b50e7c32-56e7-4224-8bf3-1befde1da083")
+	)
+	(text "I2Cのプルアップ抵抗変えたい"
+		(exclude_from_sim no)
+		(at 260.604 114.554 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "bae698fa-ed08-469e-acb1-47aad5b96918")
+	)
 	(text "USB Type-C Connector"
 		(exclude_from_sim no)
 		(at 33.655 19.05 0)
@@ -3091,6 +3131,16 @@
 			(justify left bottom)
 		)
 		(uuid "cb495af2-6852-43c3-a411-d30661f15670")
+	)
+	(text "BOOT_SWつける"
+		(exclude_from_sim no)
+		(at 243.078 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "e535d74b-4f7c-47c3-905c-3da1e073f101")
 	)
 	(text "CC pin\n56kΩ for 0.5A\n22kΩ for 1.5A\n10kΩ for 3.0A"
 		(exclude_from_sim no)

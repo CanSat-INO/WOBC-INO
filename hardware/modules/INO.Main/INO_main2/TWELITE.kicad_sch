@@ -939,17 +939,42 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "TWELITEはもしかしたら外部にピン出せるようにしておいたほうが良いかも"
+		(exclude_from_sim no)
+		(at 177.546 124.968 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "4a67d762-3827-43ec-a8d4-a3c04a1b9c31")
+	)
+	(text "RST，RPGとかはプルアップしたほうが良いかも？\n後でデータシート眺めてみます"
+		(exclude_from_sim no)
+		(at 177.292 94.234 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5b0939cb-3b50-4e80-8f4f-2747485c5726")
+	)
+	(text "パスコンがない"
+		(exclude_from_sim no)
+		(at 131.572 76.454 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "fdffd30c-0bbe-438f-9501-0b9c566e7162")
+	)
 	(junction
 		(at 142.24 127)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2a22b535-0046-421c-b9b4-21a54a00c863")
-	)
-	(junction
-		(at 124.46 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b6a802b0-6e57-4354-a806-4b438db4ca95")
 	)
 	(junction
 		(at 142.24 77.47)
@@ -1006,16 +1031,6 @@
 			(type default)
 		)
 		(uuid "70f7a46b-cccc-4ec2-849e-14f5d408d4ba")
-	)
-	(wire
-		(pts
-			(xy 125.73 93.98) (xy 124.46 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f826552-da0f-42e8-8037-5537b2a80a29")
 	)
 	(wire
 		(pts

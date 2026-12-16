@@ -534,6 +534,26 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "パスコン的なコンデンサーを一個おいておいても良いかもね"
+		(exclude_from_sim no)
+		(at 140.97 80.518 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "4b579aa7-35e8-4244-a198-195672d9abc1")
+	)
+	(text "コネクタに名前つけてあげたいのと"
+		(exclude_from_sim no)
+		(at 147.574 94.742 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "bea149d1-72d0-46f8-bb48-8c0cf30d8d95")
+	)
 	(junction
 		(at 116.84 86.36)
 		(diameter 0)

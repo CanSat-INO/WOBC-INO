@@ -807,6 +807,26 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "その他はNCで問題なさそう"
+		(exclude_from_sim no)
+		(at 173.99 133.096 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "6451a254-a18d-4d00-8db3-b28c729c4a43")
+	)
+	(text "SDX，SCXはNCじゃなくてVDDとかに繋いだ方が良いかも"
+		(exclude_from_sim no)
+		(at 172.72 126.746 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b071745f-0a7a-4f9e-bc19-b3da609cbe08")
+	)
 	(junction
 		(at 240.03 132.08)
 		(diameter 0)
