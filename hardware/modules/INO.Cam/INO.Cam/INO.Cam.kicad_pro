@@ -656,7 +656,7 @@
         "uuid": "f64675f4-de9e-4146-9205-a6d76584aca1"
       }
     ],
-    "used_designators": "J1,R1-27,MICRO_SD1,D1-4,#PWR1-55,#PWR66,C1-30,U1-9,FPC1-3,SW1-2,USB1,Y1",
+    "used_designators": "#PWR56-61",
     "variants": []
   },
   "sheets": [

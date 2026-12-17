@@ -1696,7 +1696,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "- SIOC, SIODに4.7ｋプルアップ抵抗ほしい\n- 各電源（AVDD, DVDD, DOVDD）前にコンデンサを2個ずう配置\n	→デカップリングコンデンサ（100nFと4.7uF）\n- XCLK, PCLKに直列抵抗22uΩ追加（Cam1, Cam2それぞれに）\n【対応済】"
+	(text "- SIOC, SIODに4.7ｋプルアップ抵抗ほしい【対応済】\n- 各電源（AVDD, DVDD, DOVDD）前にコンデンサを2個ずう配置\n	→デカップリングコンデンサ（100nFと4.7uF）【対応済】\n- XCLK, PCLKに直列抵抗22uΩ追加（Cam1, Cam2それぞれに）\n【22Ωの間違いではないですか？】"
 		(exclude_from_sim no)
 		(at 123.19 29.972 0)
 		(effects
@@ -1726,12 +1726,6 @@
 		(uuid "002dc716-5cbc-451d-8ca9-dc2100cc1b24")
 	)
 	(junction
-		(at 58.42 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "05957bf8-3987-4e41-b7d9-cf4c3332c126")
-	)
-	(junction
 		(at 193.04 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1756,10 +1750,10 @@
 		(uuid "19bc7229-384f-415e-a37e-95fe52a4cc1a")
 	)
 	(junction
-		(at 201.93 63.5)
+		(at 179.07 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2bbb18fb-0ef3-4269-82a2-8c7b41e4f401")
+		(uuid "1f09e36c-e1f1-4a5f-8ba0-d8628b39d82a")
 	)
 	(junction
 		(at 166.37 53.34)
@@ -1768,34 +1762,10 @@
 		(uuid "38462dd9-a954-4392-9cc0-da661f52c7ed")
 	)
 	(junction
-		(at 157.48 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "404e3f2e-ec68-4b88-a695-42346b46bd78")
-	)
-	(junction
-		(at 45.72 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "454e9a64-eabb-475a-9bcf-152e1644ef1a")
-	)
-	(junction
 		(at 45.72 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "56a00550-3093-44a8-909a-d593a6c8a657")
-	)
-	(junction
-		(at 179.07 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6d44277e-7502-40f8-b091-eee44aeb3deb")
-	)
-	(junction
-		(at 193.04 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7394fadb-3d97-49a6-87b4-9aaa63941dcf")
 	)
 	(junction
 		(at 170.18 53.34)
@@ -1810,34 +1780,28 @@
 		(uuid "78c62512-0d1a-4125-8eaf-078aaa588cbb")
 	)
 	(junction
+		(at 40.64 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7e96849a-b636-45a5-a32f-60376bb29ebb")
+	)
+	(junction
 		(at 179.07 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9392041d-c114-4952-b838-4cf42f4d93c8")
 	)
 	(junction
-		(at 54.61 63.5)
+		(at 152.4 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "9d708dd3-a860-4521-b976-9a04557a914d")
+		(uuid "9a572bce-07fc-49a7-b248-5bc815d98184")
 	)
 	(junction
 		(at 157.48 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a9f400cc-a20a-47e3-8f5b-65ee13a4ed47")
-	)
-	(junction
-		(at 81.28 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "aa9e3c98-1033-482d-83af-1338efdbe454")
-	)
-	(junction
-		(at 166.37 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ad1e3f0f-d598-46ff-ae22-ec43e96a1485")
 	)
 	(junction
 		(at 90.17 63.5)
@@ -1852,6 +1816,12 @@
 		(uuid "be834e10-89f2-4d8e-ba12-261ac8c70a21")
 	)
 	(junction
+		(at 201.93 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cc83f96b-0814-444c-b95f-1e503366ada7")
+	)
+	(junction
 		(at 90.17 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1862,12 +1832,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f128ed57-163f-4ffd-95fa-b27fb3e58bc1")
-	)
-	(junction
-		(at 170.18 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fadb81a2-0d4a-4f52-8e6f-bf52e7fa5a21")
 	)
 	(junction
 		(at 201.93 102.87)
@@ -1937,7 +1901,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 53.34) (xy 81.28 63.5)
+			(xy 81.28 53.34) (xy 81.28 90.17)
 		)
 		(stroke
 			(width 0)
@@ -1987,7 +1951,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 63.5) (xy 193.04 90.17)
+			(xy 193.04 53.34) (xy 193.04 90.17)
 		)
 		(stroke
 			(width 0)
@@ -2014,36 +1978,6 @@
 			(type default)
 		)
 		(uuid "129f744a-9ecb-4bc1-ad3c-5750f95e8e2b")
-	)
-	(wire
-		(pts
-			(xy 193.04 63.5) (xy 201.93 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "130ad092-8edf-4b19-b81c-ccef049bd118")
-	)
-	(wire
-		(pts
-			(xy 81.28 63.5) (xy 81.28 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "195c91b6-ca64-4e5b-8d96-649083947283")
-	)
-	(wire
-		(pts
-			(xy 54.61 63.5) (xy 54.61 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b979843-fa10-4f94-861e-122b6c72f0fd")
 	)
 	(wire
 		(pts
@@ -2107,16 +2041,6 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 63.5) (xy 58.42 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "31a93f79-759e-4441-bb3d-e3c92388ba9e")
-	)
-	(wire
-		(pts
 			(xy 184.15 53.34) (xy 184.15 54.61)
 		)
 		(stroke
@@ -2157,7 +2081,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 53.34) (xy 166.37 63.5)
+			(xy 166.37 53.34) (xy 166.37 92.71)
 		)
 		(stroke
 			(width 0)
@@ -2187,7 +2111,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 53.34) (xy 58.42 63.5)
+			(xy 58.42 53.34) (xy 58.42 74.93)
 		)
 		(stroke
 			(width 0)
@@ -2214,16 +2138,6 @@
 			(type default)
 		)
 		(uuid "503402c0-2b01-4ca2-bf6b-63e83b02219d")
-	)
-	(wire
-		(pts
-			(xy 170.18 63.5) (xy 170.18 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "50ac59b7-a2d7-4e4b-a89c-431ae9cde081")
 	)
 	(wire
 		(pts
@@ -2254,26 +2168,6 @@
 			(type default)
 		)
 		(uuid "5fbd3cb7-e504-464f-a9f8-e37ad6232d24")
-	)
-	(wire
-		(pts
-			(xy 170.18 63.5) (xy 179.07 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "64a4d561-c356-4b2a-82d1-a07b9922f96b")
-	)
-	(wire
-		(pts
-			(xy 193.04 53.34) (xy 193.04 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "671f6d75-666d-4a96-8d51-8c9400705275")
 	)
 	(wire
 		(pts
@@ -2344,16 +2238,6 @@
 			(type default)
 		)
 		(uuid "77ea85c6-1011-4d9b-bac7-d22ee21b97e2")
-	)
-	(wire
-		(pts
-			(xy 179.07 63.5) (xy 184.15 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "785eb375-4966-40c7-9cd6-d65475257b30")
 	)
 	(wire
 		(pts
@@ -2507,7 +2391,17 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 53.34) (xy 54.61 63.5)
+			(xy 179.07 63.5) (xy 184.15 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afc32f6c-2e0f-4076-958b-15d18683946b")
+	)
+	(wire
+		(pts
+			(xy 54.61 53.34) (xy 54.61 92.71)
 		)
 		(stroke
 			(width 0)
@@ -2534,16 +2428,6 @@
 			(type default)
 		)
 		(uuid "b2dd7824-129d-4af8-9d83-7a86391454f5")
-	)
-	(wire
-		(pts
-			(xy 81.28 63.5) (xy 90.17 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b623bfcf-3f83-4d5b-8955-24101f95d4be")
 	)
 	(wire
 		(pts
@@ -2677,33 +2561,13 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 53.34) (xy 170.18 63.5)
+			(xy 170.18 53.34) (xy 170.18 74.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ddba9682-555e-4e0c-bbc8-6699509a2bf0")
-	)
-	(wire
-		(pts
-			(xy 166.37 63.5) (xy 166.37 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de51d741-90ee-46fc-a3d0-5297d156dbf7")
-	)
-	(wire
-		(pts
-			(xy 157.48 63.5) (xy 166.37 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e762ff40-1627-46b3-800e-1eb0eba83b6d")
 	)
 	(wire
 		(pts
@@ -2754,26 +2618,6 @@
 			(type default)
 		)
 		(uuid "ee843144-0fa7-4563-af75-a0a2299218cc")
-	)
-	(wire
-		(pts
-			(xy 58.42 63.5) (xy 67.31 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef6040c6-9d36-430c-959c-dc1c40c41958")
-	)
-	(wire
-		(pts
-			(xy 45.72 63.5) (xy 54.61 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f9bfc47c-ebda-4470-bcf0-186a11f0862f")
 	)
 	(wire
 		(pts
@@ -3192,6 +3036,84 @@
 		(uuid "f883b012-7dc2-49a4-aa76-4695236382ff")
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 67.31 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "06790932-a78d-4fa4-9a2e-9a9fbbf6c44a")
+		(property "Reference" "#PWR057"
+			(at 67.31 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 67.31 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 67.31 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 67.31 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 67.31 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "248289d0-6edc-423e-952d-d2d75a4220ac")
+		)
+		(instances
+			(project "INO.Cam"
+				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/cac370da-a8d3-417d-96e2-936a207384ff"
+					(reference "#PWR057")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 207.01 58.42 0)
 		(unit 1)
@@ -3437,6 +3359,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 201.93 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "15c12d6e-446f-4803-82d2-23791bb27011")
+		(property "Reference" "#PWR061"
+			(at 201.93 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 201.93 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 201.93 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 201.93 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 201.93 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "05f61fa9-0584-4df6-95bc-30efb94be9c4")
+		)
+		(instances
+			(project "INO.Cam"
+				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/cac370da-a8d3-417d-96e2-936a207384ff"
+					(reference "#PWR061")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 201.93 138.43 0)
 		(unit 1)
 		(body_style 1)
@@ -3595,6 +3595,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 40.64 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "330df43c-d299-407d-a3fb-d765ecb1904e")
+		(property "Reference" "#PWR056"
+			(at 40.64 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 40.64 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 40.64 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "05acefb8-7684-4b8e-8a35-6f454dfcf7c9")
+		)
+		(instances
+			(project "INO.Cam"
+				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/cac370da-a8d3-417d-96e2-936a207384ff"
+					(reference "#PWR056")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 80.01 97.79 270)
 		(unit 1)
@@ -3615,7 +3693,7 @@
 				)
 			)
 		)
-		(property "Value" "22u"
+		(property "Value" "22"
 			(at 79.756 102.362 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3853,7 +3931,7 @@
 				)
 			)
 		)
-		(property "Value" "22u"
+		(property "Value" "22"
 			(at 80.01 113.284 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4362,7 +4440,7 @@
 				)
 			)
 		)
-		(property "Value" "22u"
+		(property "Value" "22"
 			(at 191.516 102.362 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4574,6 +4652,162 @@
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/cac370da-a8d3-417d-96e2-936a207384ff"
 					(reference "C19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 152.4 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "80e408d3-7f4f-474e-8b1a-9e8c3f2f36a0")
+		(property "Reference" "#PWR059"
+			(at 152.4 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 152.4 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 152.4 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 152.4 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8a503d42-3aca-4490-ae6d-808f1c4a1e59")
+		)
+		(instances
+			(project "INO.Cam"
+				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/cac370da-a8d3-417d-96e2-936a207384ff"
+					(reference "#PWR059")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 90.17 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8c06cd1c-69c1-447a-ab6a-557e8a6074a7")
+		(property "Reference" "#PWR058"
+			(at 90.17 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 90.17 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 90.17 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 90.17 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7942bdf8-9474-4f94-ad44-5fe787546f79")
+		)
+		(instances
+			(project "INO.Cam"
+				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/cac370da-a8d3-417d-96e2-936a207384ff"
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -4820,6 +5054,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 179.07 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bbcedac8-1281-4fdb-87be-995e99476d5a")
+		(property "Reference" "#PWR060"
+			(at 179.07 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 179.07 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 179.07 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 179.07 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4a006b59-4ab8-4ce6-b266-66d2f9e4c9d8")
+		)
+		(instances
+			(project "INO.Cam"
+				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/cac370da-a8d3-417d-96e2-936a207384ff"
+					(reference "#PWR060")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "FH12-24S-0.5SH_2")
 		(lib_id "easyeda2kicad:FH12-24S-0.5SH")
 		(at 224.79 96.52 0)
@@ -5026,7 +5338,7 @@
 				)
 			)
 		)
-		(property "Value" "22u"
+		(property "Value" "22"
 			(at 191.77 113.284 90)
 			(show_name no)
 			(do_not_autoplace no)
