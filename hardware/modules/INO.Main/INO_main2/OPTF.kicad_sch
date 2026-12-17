@@ -279,6 +279,161 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3.3V"
 			(power global)
 			(pin_numbers
@@ -536,7 +691,7 @@
 	)
 	(text "パスコン的なコンデンサーを一個おいておいても良いかもね"
 		(exclude_from_sim no)
-		(at 140.97 80.518 0)
+		(at 142.748 80.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -555,36 +710,46 @@
 		(uuid "bea149d1-72d0-46f8-bb48-8c0cf30d8d95")
 	)
 	(junction
-		(at 116.84 86.36)
+		(at 120.65 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "5c240d11-9930-4314-8b27-37a1bf96427a")
+		(uuid "0872765c-bf50-40f4-bbae-03b695756b59")
 	)
 	(junction
-		(at 119.38 83.82)
+		(at 113.03 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b1047768-c8c7-4efa-bf03-05b459f45fca")
+		(uuid "b2dbbfac-9fb8-4880-b5b0-67bf68437277")
 	)
 	(wire
 		(pts
-			(xy 113.03 86.36) (xy 121.92 86.36)
+			(xy 113.03 74.93) (xy 113.03 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "62a3f248-8686-4d1f-bdb1-37fed767db3e")
+		(uuid "2d5852cf-bf18-478c-9039-751cd2a56795")
 	)
 	(wire
 		(pts
-			(xy 119.38 83.82) (xy 121.92 83.82)
+			(xy 113.03 86.36) (xy 120.65 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7119d035-7183-486e-8bd9-70ac7ddf3f1b")
+		(uuid "807f8973-2e43-45c2-ac0e-a6c2bc73a881")
+	)
+	(wire
+		(pts
+			(xy 113.03 83.82) (xy 121.92 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9357399f-566d-4ea9-ba40-bf6eed43dcad")
 	)
 	(wire
 		(pts
@@ -618,16 +783,6 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 78.74) (xy 116.84 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad4e3aba-f0ea-4e03-8cfe-af3c0142fb2f")
-	)
-	(wire
-		(pts
 			(xy 113.03 91.44) (xy 121.92 91.44)
 		)
 		(stroke
@@ -638,34 +793,23 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 78.74) (xy 119.38 83.82)
+			(xy 120.65 86.36) (xy 121.92 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dd653ec7-687f-41e2-9cdf-142a06f7197c")
+		(uuid "de04a762-db2a-4dd5-b88b-c5f52c447541")
 	)
 	(wire
 		(pts
-			(xy 113.03 83.82) (xy 119.38 83.82)
+			(xy 120.65 74.93) (xy 120.65 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "eaeb3b74-48b2-4bac-904c-256abf578401")
-	)
-	(hierarchical_label "GND"
-		(shape passive)
-		(at 116.84 78.74 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "19bb5c3e-6088-4ca5-b656-dd0a90e3ad45")
+		(uuid "e5d76ce4-a1ab-47b2-a48a-1569ecbde5f0")
 	)
 	(hierarchical_label "CS"
 		(shape input)
@@ -677,17 +821,6 @@
 			(justify right)
 		)
 		(uuid "379ac3f9-8d50-4445-b1d2-33978f0a3a52")
-	)
-	(hierarchical_label "+3.3"
-		(shape passive)
-		(at 119.38 78.74 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "72a7e2c6-d4fe-4c11-92ae-6f1f6a822d62")
 	)
 	(hierarchical_label "MISO"
 		(shape output)
@@ -721,6 +854,86 @@
 			(justify right)
 		)
 		(uuid "ef0567f5-ea5f-46d2-84c4-88c1978fed23")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 116.84 74.93 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "07c19632-5c05-4a95-a2e9-4f028f04fbd3")
+		(property "Reference" "C6"
+			(at 116.84 67.31 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 116.84 69.85 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 120.65 73.9648 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 116.84 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4f8003c8-350b-4749-9057-cd3583946187")
+		)
+		(pin "1"
+			(uuid "0e76b877-1efd-4c24-8fca-54aeaf0f5c5a")
+		)
+		(instances
+			(project "INO_main2"
+				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/18bbc331-6ab7-40ea-a01d-688c490204be"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:+3.3V")
@@ -830,7 +1043,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x06"
+		(property "Value" "OPTF"
 			(at 129.54 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)

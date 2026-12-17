@@ -828,22 +828,22 @@
 		(uuid "b071745f-0a7a-4f9e-bc19-b3da609cbe08")
 	)
 	(junction
+		(at 194.31 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0bb323f4-492c-4505-8a3d-d04bfeeda1c3")
+	)
+	(junction
 		(at 240.03 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1c7fb05e-3bd1-4441-ac87-f508ad8d18d3")
 	)
 	(junction
-		(at 194.31 147.32)
+		(at 194.31 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "29a55f6b-7934-4c96-915e-3352be490915")
-	)
-	(junction
-		(at 194.31 115.57)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "79c934e4-f55c-4bb3-9075-fb8d552bfe5f")
+		(uuid "5a22accb-d223-4948-ba83-670d47fd643c")
 	)
 	(junction
 		(at 240.03 142.24)
@@ -874,10 +874,6 @@
 		(uuid "5da61112-61ec-41c3-8afe-6e6303f129d9")
 	)
 	(no_connect
-		(at 195.58 132.08)
-		(uuid "6f76e2fc-335a-4e7c-a4b5-d4362f1f7ff5")
-	)
-	(no_connect
 		(at 228.6 134.62)
 		(uuid "8fd085c3-c1ee-4883-8760-055aae6ef905")
 	)
@@ -888,10 +884,6 @@
 	(no_connect
 		(at 195.58 134.62)
 		(uuid "da7a251d-07b6-4567-8b4d-85557394ff42")
-	)
-	(no_connect
-		(at 195.58 129.54)
-		(uuid "fa0abf60-fec0-4c34-856f-a50652b23cf1")
 	)
 	(wire
 		(pts
@@ -905,13 +897,23 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 115.57) (xy 200.66 115.57)
+			(xy 195.58 127) (xy 194.31 127)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0a7cfe00-b329-48be-9d30-78d990ca1364")
+		(uuid "1e154a27-c551-4877-9d23-d6c451ef5cc0")
+	)
+	(wire
+		(pts
+			(xy 194.31 129.54) (xy 195.58 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28101048-fa84-4f17-bc95-fd37e2655499")
 	)
 	(wire
 		(pts
@@ -951,7 +953,27 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "991dec87-cc55-4a63-9019-f387e43b96ee")
+		(uuid "6381d5dd-b2c6-41c2-9c39-51d16a246605")
+	)
+	(wire
+		(pts
+			(xy 194.31 132.08) (xy 195.58 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6809cb0d-86de-407d-b9f3-d6647487fcad")
+	)
+	(wire
+		(pts
+			(xy 195.58 137.16) (xy 194.31 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81cbeedd-6303-447e-90c5-3fe93bd74610")
 	)
 	(wire
 		(pts
@@ -965,17 +987,17 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 137.16) (xy 194.31 137.16)
+			(xy 194.31 129.54) (xy 194.31 127)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ab5ed0bc-bc6a-4066-b53a-8ad45482308f")
+		(uuid "a9d1e316-873e-4eaf-afa6-6de61cea3635")
 	)
 	(wire
 		(pts
-			(xy 194.31 137.16) (xy 194.31 127)
+			(xy 194.31 137.16) (xy 194.31 132.08)
 		)
 		(stroke
 			(width 0)
@@ -995,16 +1017,6 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 127) (xy 195.58 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c13f3fd2-7c0e-4508-94a6-91810bbdeb22")
-	)
-	(wire
-		(pts
 			(xy 194.31 115.57) (xy 194.31 127)
 		)
 		(stroke
@@ -1012,6 +1024,16 @@
 			(type default)
 		)
 		(uuid "cad02f2e-5587-4a8e-a2ac-3ee2ed8a2d7b")
+	)
+	(wire
+		(pts
+			(xy 194.31 132.08) (xy 194.31 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb2367c7-9624-48e9-a961-8a89bed57852")
 	)
 	(wire
 		(pts
@@ -1025,7 +1047,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 142.24) (xy 194.31 147.32)
+			(xy 194.31 142.24) (xy 194.31 149.86)
 		)
 		(stroke
 			(width 0)
@@ -1045,16 +1067,6 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 147.32) (xy 198.12 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f305f237-00e2-448e-8c19-fe4153c90662")
-	)
-	(wire
-		(pts
 			(xy 240.03 115.57) (xy 240.03 132.08)
 		)
 		(stroke
@@ -1065,16 +1077,6 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 147.32) (xy 194.31 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fc035db3-ccaf-418a-afbe-81a7a9f9357b")
-	)
-	(wire
-		(pts
 			(xy 194.31 139.7) (xy 194.31 142.24)
 		)
 		(stroke
@@ -1082,17 +1084,6 @@
 			(type default)
 		)
 		(uuid "ffdc3436-1281-4034-81b3-bfc45ed25714")
-	)
-	(hierarchical_label "GND"
-		(shape passive)
-		(at 198.12 147.32 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "41df3b95-6443-4c73-9cf0-95456f89e83a")
 	)
 	(hierarchical_label "I2C_SCL"
 		(shape input)
@@ -1115,17 +1106,6 @@
 			(justify left)
 		)
 		(uuid "b06e94bd-332a-4f8f-9fb0-94fece62b345")
-	)
-	(hierarchical_label "+3.3V"
-		(shape passive)
-		(at 200.66 115.57 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f8d63bba-831a-424d-9f0f-7119d83ebaf2")
 	)
 	(symbol
 		(lib_id "power:GND")

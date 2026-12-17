@@ -1412,7 +1412,7 @@
 	)
 	(text "SDはプルアップします\n後で書きます"
 		(exclude_from_sim no)
-		(at 137.16 66.802 0)
+		(at 137.16 69.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1438,29 +1438,29 @@
 		(uuid "3b475a1a-ca94-4d16-819e-4d128e5c135c")
 	)
 	(junction
-		(at 145.415 96.52)
+		(at 146.05 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8c31e987-c5cf-483a-940d-28cb39067f52")
+		(uuid "5b4fc502-4a82-4495-a17a-fc1c4e455394")
 	)
 	(junction
-		(at 145.415 99.06)
+		(at 146.05 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a2482900-a0e1-4bd2-bdef-80839f06a587")
+		(uuid "9848b4db-1d11-462f-a19e-946a2242d35b")
 	)
 	(junction
-		(at 145.415 83.82)
+		(at 146.05 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a38409bb-b0e6-48b3-971a-1016aa5d8bfc")
+		(uuid "aa71f86b-2151-4c59-bab2-492d14dd16ff")
 	)
 	(no_connect
-		(at 99.695 93.98)
+		(at 100.33 93.98)
 		(uuid "2ded9b6f-dcf8-4043-9322-04dd055b8b69")
 	)
 	(no_connect
-		(at 99.695 96.52)
+		(at 100.33 96.52)
 		(uuid "43d5e9f5-1596-49d1-a9f2-49061b6b771c")
 	)
 	(no_connect
@@ -1470,6 +1470,26 @@
 	(no_connect
 		(at 200.66 93.345)
 		(uuid "eb1cac15-6aca-487b-8559-d07fe7e391bd")
+	)
+	(wire
+		(pts
+			(xy 146.05 96.52) (xy 146.05 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01ff826a-464c-44f3-890b-9a3c45e1bc41")
+	)
+	(wire
+		(pts
+			(xy 135.89 99.06) (xy 146.05 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "075ff58b-d810-464f-aa8f-40e4b9547b37")
 	)
 	(wire
 		(pts
@@ -1483,17 +1503,17 @@
 	)
 	(wire
 		(pts
-			(xy 135.255 83.82) (xy 151.13 83.82)
+			(xy 146.05 99.06) (xy 146.05 100.33)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3f646044-708b-4c35-9d8a-71e4f56b5662")
+		(uuid "218b01b8-7a47-4803-9091-b06bc1ea5a0f")
 	)
 	(wire
 		(pts
-			(xy 145.415 89.535) (xy 145.415 96.52)
+			(xy 146.05 90.17) (xy 146.05 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1523,23 +1543,13 @@
 	)
 	(wire
 		(pts
-			(xy 145.415 82.55) (xy 145.415 83.82)
+			(xy 146.05 83.82) (xy 146.05 85.09)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "88fd2990-d69b-4067-a3aa-b0819d73d912")
-	)
-	(wire
-		(pts
-			(xy 145.415 99.06) (xy 145.415 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ec4d013-c72e-4077-a86d-3ab25aeaf476")
+		(uuid "9a4430a7-59d3-4dd8-8b2f-e5646571671c")
 	)
 	(wire
 		(pts
@@ -1553,7 +1563,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.255 96.52) (xy 145.415 96.52)
+			(xy 135.89 96.52) (xy 146.05 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1563,13 +1573,13 @@
 	)
 	(wire
 		(pts
-			(xy 135.255 99.06) (xy 151.13 99.06)
+			(xy 135.89 83.82) (xy 146.05 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ad1b3316-4e39-4c03-a459-59d41a8c5d16")
+		(uuid "ad5a9371-50e0-4c36-894c-ad66bb333ffd")
 	)
 	(wire
 		(pts
@@ -1580,16 +1590,6 @@
 			(type default)
 		)
 		(uuid "b25c5976-1db8-4c90-8d7f-0e39c2baef1d")
-	)
-	(wire
-		(pts
-			(xy 145.415 96.52) (xy 145.415 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bdaa656a-8775-495c-bffd-713bde9576eb")
 	)
 	(wire
 		(pts
@@ -1613,7 +1613,7 @@
 	)
 	(wire
 		(pts
-			(xy 145.415 83.82) (xy 145.415 84.455)
+			(xy 146.05 82.55) (xy 146.05 83.82)
 		)
 		(stroke
 			(width 0)
@@ -1644,7 +1644,7 @@
 	)
 	(hierarchical_label "SD_MOSI"
 		(shape input)
-		(at 99.695 86.36 180)
+		(at 100.33 86.36 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1655,7 +1655,7 @@
 	)
 	(hierarchical_label "SD_MISO"
 		(shape output)
-		(at 99.695 91.44 180)
+		(at 100.33 91.44 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1666,7 +1666,7 @@
 	)
 	(hierarchical_label "SD_DET"
 		(shape output)
-		(at 135.255 91.44 0)
+		(at 135.89 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1674,17 +1674,6 @@
 			(justify left)
 		)
 		(uuid "81ab3bc4-b48a-48dc-9ee7-dc3e4e50c8be")
-	)
-	(hierarchical_label "+3.3V"
-		(shape passive)
-		(at 151.13 83.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "95c79623-8aa6-4c19-9b5b-54cbcde75ead")
 	)
 	(hierarchical_label "I2C_SDA"
 		(shape bidirectional)
@@ -1699,7 +1688,7 @@
 	)
 	(hierarchical_label "SD_SS"
 		(shape input)
-		(at 99.695 99.06 180)
+		(at 100.33 99.06 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1708,20 +1697,9 @@
 		)
 		(uuid "b5ab4b21-a389-474f-8239-3c227a13392b")
 	)
-	(hierarchical_label "GND"
-		(shape passive)
-		(at 151.13 99.06 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ec61038b-18c8-40e8-8306-b5ffb607b595")
-	)
 	(hierarchical_label "SD_CLK"
 		(shape input)
-		(at 99.695 83.82 180)
+		(at 100.33 83.82 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1732,7 +1710,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 145.415 86.995 0)
+		(at 146.05 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1742,7 +1720,7 @@
 		(dnp no)
 		(uuid "061e4163-88c9-43ac-915a-a1148ee67af8")
 		(property "Reference" "C20"
-			(at 140.97 85.725 0)
+			(at 141.605 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1753,7 +1731,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 138.43 88.265 0)
+			(at 139.065 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1764,7 +1742,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 145.415 86.995 0)
+			(at 146.05 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1775,7 +1753,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 145.415 86.995 0)
+			(at 146.05 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1786,7 +1764,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 145.415 86.995 0)
+			(at 146.05 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1797,7 +1775,7 @@
 			)
 		)
 		(property "LCSC" "C96446"
-			(at 145.415 86.995 0)
+			(at 146.05 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1836,7 +1814,7 @@
 	)
 	(symbol
 		(lib_id "WOBCLibrary:TF-01A")
-		(at 117.475 91.44 0)
+		(at 118.11 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1847,7 +1825,7 @@
 		(fields_autoplaced yes)
 		(uuid "16e16059-d81c-4be3-9a06-e21042430304")
 		(property "Reference" "MICRO_SD1"
-			(at 117.475 76.2 0)
+			(at 118.11 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1857,7 +1835,7 @@
 			)
 		)
 		(property "Value" "TF-01A"
-			(at 117.475 78.74 0)
+			(at 118.11 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1867,7 +1845,7 @@
 			)
 		)
 		(property "Footprint" "WOBCLibrary:TF-01A"
-			(at 117.475 91.44 0)
+			(at 118.11 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1879,7 +1857,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 117.475 91.44 0)
+			(at 118.11 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1890,7 +1868,7 @@
 			)
 		)
 		(property "Description" "Standard Card Edge Connectors"
-			(at 117.475 91.44 0)
+			(at 118.11 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1902,7 +1880,7 @@
 			)
 		)
 		(property "MF" "HRO Electronics Co., Ltd."
-			(at 117.475 91.44 0)
+			(at 118.11 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1914,7 +1892,7 @@
 			)
 		)
 		(property "Package" "Package"
-			(at 117.475 91.44 0)
+			(at 118.11 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1926,7 +1904,7 @@
 			)
 		)
 		(property "Price" "None"
-			(at 117.475 91.44 0)
+			(at 118.11 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1938,7 +1916,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/TF-01A/HRO+Electronics+Co.%252C+Ltd./view-part/?ref=snap"
-			(at 117.475 91.44 0)
+			(at 118.11 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1950,7 +1928,7 @@
 			)
 		)
 		(property "MP" "TF-01A"
-			(at 117.475 91.44 0)
+			(at 118.11 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1962,7 +1940,7 @@
 			)
 		)
 		(property "Availability" "Not in stock"
-			(at 117.475 91.44 0)
+			(at 118.11 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1974,7 +1952,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/TF-01A/HRO+Electronics+Co.%252C+Ltd./view-part/?ref=eda"
-			(at 117.475 91.44 0)
+			(at 118.11 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1986,7 +1964,7 @@
 			)
 		)
 		(property "LCSC" "C5155563"
-			(at 117.475 91.44 0)
+			(at 118.11 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2237,7 +2215,7 @@
 	)
 	(symbol
 		(lib_id "power:VDD")
-		(at 145.415 82.55 0)
+		(at 146.05 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2248,7 +2226,7 @@
 		(fields_autoplaced yes)
 		(uuid "59dd57ee-b476-4311-b257-0f0b30b492e9")
 		(property "Reference" "#PWR061"
-			(at 145.415 86.36 0)
+			(at 146.05 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2259,7 +2237,7 @@
 			)
 		)
 		(property "Value" "VDD"
-			(at 145.415 78.105 0)
+			(at 146.05 78.105 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2269,7 +2247,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 145.415 82.55 0)
+			(at 146.05 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2280,7 +2258,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 145.415 82.55 0)
+			(at 146.05 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2291,7 +2269,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 145.415 82.55 0)
+			(at 146.05 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2450,7 +2428,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 145.415 100.33 0)
+		(at 146.05 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2461,7 +2439,7 @@
 		(fields_autoplaced yes)
 		(uuid "9235200b-3fa0-4987-9c4f-ea64eac561ca")
 		(property "Reference" "#PWR062"
-			(at 145.415 106.68 0)
+			(at 146.05 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2472,7 +2450,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 145.415 104.775 0)
+			(at 146.05 104.775 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2482,7 +2460,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 145.415 100.33 0)
+			(at 146.05 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2493,7 +2471,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 145.415 100.33 0)
+			(at 146.05 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2504,7 +2482,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 145.415 100.33 0)
+			(at 146.05 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
