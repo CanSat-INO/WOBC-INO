@@ -2297,10 +2297,6 @@
 		)
 		(instances
 			(project "INO_main2"
-				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/3325597c-436c-4ae8-aa20-0861b5332dd8"
-					(reference "LED2")
-					(unit 1)
-				)
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/f505fb60-a055-47cb-9c47-9124de6b1f10"
 					(reference "LED1")
 					(unit 1)
@@ -2421,10 +2417,6 @@
 		)
 		(instances
 			(project "INO_main2"
-				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/3325597c-436c-4ae8-aa20-0861b5332dd8"
-					(reference "J5")
-					(unit 1)
-				)
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/f505fb60-a055-47cb-9c47-9124de6b1f10"
 					(reference "J2")
 					(unit 1)
@@ -2515,10 +2507,6 @@
 		)
 		(instances
 			(project "INO_main2"
-				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/3325597c-436c-4ae8-aa20-0861b5332dd8"
-					(reference "#PWR060")
-					(unit 1)
-				)
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/f505fb60-a055-47cb-9c47-9124de6b1f10"
 					(reference "#PWR060")
 					(unit 1)
@@ -2623,10 +2611,6 @@
 		)
 		(instances
 			(project "INO_main2"
-				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/3325597c-436c-4ae8-aa20-0861b5332dd8"
-					(reference "R16")
-					(unit 1)
-				)
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/f505fb60-a055-47cb-9c47-9124de6b1f10"
 					(reference "R11")
 					(unit 1)
@@ -2744,10 +2728,6 @@
 		)
 		(instances
 			(project "INO_main2"
-				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/3325597c-436c-4ae8-aa20-0861b5332dd8"
-					(reference "U8")
-					(unit 1)
-				)
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/f505fb60-a055-47cb-9c47-9124de6b1f10"
 					(reference "U4")
 					(unit 1)
@@ -2877,10 +2857,6 @@
 		)
 		(instances
 			(project "INO_main2"
-				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/3325597c-436c-4ae8-aa20-0861b5332dd8"
-					(reference "U9")
-					(unit 1)
-				)
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/f505fb60-a055-47cb-9c47-9124de6b1f10"
 					(reference "U5")
 					(unit 1)
@@ -2970,10 +2946,6 @@
 		)
 		(instances
 			(project "INO_main2"
-				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/3325597c-436c-4ae8-aa20-0861b5332dd8"
-					(reference "#PWR059")
-					(unit 1)
-				)
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/f505fb60-a055-47cb-9c47-9124de6b1f10"
 					(reference "#PWR059")
 					(unit 1)
@@ -3070,10 +3042,6 @@
 		)
 		(instances
 			(project "INO_main2"
-				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/3325597c-436c-4ae8-aa20-0861b5332dd8"
-					(reference "#PWR054")
-					(unit 1)
-				)
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/f505fb60-a055-47cb-9c47-9124de6b1f10"
 					(reference "#PWR054")
 					(unit 1)
@@ -3178,10 +3146,6 @@
 		)
 		(instances
 			(project "INO_main2"
-				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/3325597c-436c-4ae8-aa20-0861b5332dd8"
-					(reference "R13")
-					(unit 1)
-				)
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/f505fb60-a055-47cb-9c47-9124de6b1f10"
 					(reference "R8")
 					(unit 1)
@@ -3290,10 +3254,6 @@
 		)
 		(instances
 			(project "INO_main2"
-				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/3325597c-436c-4ae8-aa20-0861b5332dd8"
-					(reference "R15")
-					(unit 1)
-				)
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/f505fb60-a055-47cb-9c47-9124de6b1f10"
 					(reference "R10")
 					(unit 1)
@@ -3404,10 +3364,6 @@
 		)
 		(instances
 			(project "INO_main2"
-				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/3325597c-436c-4ae8-aa20-0861b5332dd8"
-					(reference "C13")
-					(unit 1)
-				)
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/f505fb60-a055-47cb-9c47-9124de6b1f10"
 					(reference "C7")
 					(unit 1)
@@ -3503,10 +3459,6 @@
 		)
 		(instances
 			(project "INO_main2"
-				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/3325597c-436c-4ae8-aa20-0861b5332dd8"
-					(reference "#PWR056")
-					(unit 1)
-				)
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/f505fb60-a055-47cb-9c47-9124de6b1f10"
 					(reference "#PWR056")
 					(unit 1)
@@ -3603,10 +3555,6 @@
 		)
 		(instances
 			(project "INO_main2"
-				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/3325597c-436c-4ae8-aa20-0861b5332dd8"
-					(reference "#PWR058")
-					(unit 1)
-				)
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/f505fb60-a055-47cb-9c47-9124de6b1f10"
 					(reference "#PWR058")
 					(unit 1)
@@ -3697,10 +3645,6 @@
 		)
 		(instances
 			(project "INO_main2"
-				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/3325597c-436c-4ae8-aa20-0861b5332dd8"
-					(reference "#PWR053")
-					(unit 1)
-				)
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/f505fb60-a055-47cb-9c47-9124de6b1f10"
 					(reference "#PWR053")
 					(unit 1)
@@ -3803,10 +3747,6 @@
 		)
 		(instances
 			(project "INO_main2"
-				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/3325597c-436c-4ae8-aa20-0861b5332dd8"
-					(reference "R14")
-					(unit 1)
-				)
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/f505fb60-a055-47cb-9c47-9124de6b1f10"
 					(reference "R9")
 					(unit 1)
@@ -3903,10 +3843,6 @@
 		)
 		(instances
 			(project "INO_main2"
-				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/3325597c-436c-4ae8-aa20-0861b5332dd8"
-					(reference "#PWR061")
-					(unit 1)
-				)
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/f505fb60-a055-47cb-9c47-9124de6b1f10"
 					(reference "#PWR061")
 					(unit 1)
@@ -3997,10 +3933,6 @@
 		)
 		(instances
 			(project "INO_main2"
-				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/3325597c-436c-4ae8-aa20-0861b5332dd8"
-					(reference "#PWR055")
-					(unit 1)
-				)
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/f505fb60-a055-47cb-9c47-9124de6b1f10"
 					(reference "#PWR055")
 					(unit 1)
@@ -4105,10 +4037,6 @@
 		)
 		(instances
 			(project "INO_main2"
-				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/3325597c-436c-4ae8-aa20-0861b5332dd8"
-					(reference "C11")
-					(unit 1)
-				)
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/f505fb60-a055-47cb-9c47-9124de6b1f10"
 					(reference "C5")
 					(unit 1)
@@ -4204,10 +4132,6 @@
 		)
 		(instances
 			(project "INO_main2"
-				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/3325597c-436c-4ae8-aa20-0861b5332dd8"
-					(reference "#PWR057")
-					(unit 1)
-				)
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/f505fb60-a055-47cb-9c47-9124de6b1f10"
 					(reference "#PWR057")
 					(unit 1)
@@ -4312,10 +4236,6 @@
 		)
 		(instances
 			(project "INO_main2"
-				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/3325597c-436c-4ae8-aa20-0861b5332dd8"
-					(reference "C12")
-					(unit 1)
-				)
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/f505fb60-a055-47cb-9c47-9124de6b1f10"
 					(reference "C6")
 					(unit 1)
@@ -4425,10 +4345,6 @@
 		)
 		(instances
 			(project "INO_main2"
-				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/3325597c-436c-4ae8-aa20-0861b5332dd8"
-					(reference "J4")
-					(unit 1)
-				)
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/f505fb60-a055-47cb-9c47-9124de6b1f10"
 					(reference "J1")
 					(unit 1)
