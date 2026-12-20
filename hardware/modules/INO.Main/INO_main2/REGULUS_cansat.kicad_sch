@@ -807,6 +807,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "電源の3.3Vは基本的にそれを入れるっていう意味になっちゃうからこれはマイコンから電源とるからVDDのシンボルに変更してほしい　佐藤"
+		(exclude_from_sim no)
+		(at 212.598 164.592 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 151 253 1)
+			)
+		)
+		(uuid "3ddcb746-f508-49da-9f70-c563b456e87f")
+	)
 	(text "その他はNCで問題なさそう"
 		(exclude_from_sim no)
 		(at 173.99 133.096 0)

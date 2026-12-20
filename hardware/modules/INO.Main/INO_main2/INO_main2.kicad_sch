@@ -248,12 +248,20 @@
 		(uuid "f4aa67cd-3983-4de6-9099-84fd67954b0c")
 	)
 	(no_connect
+		(at 172.72 109.22)
+		(uuid "03ddc369-9cdd-4ae0-890a-25d7d34b62d4")
+	)
+	(no_connect
 		(at 172.72 71.12)
 		(uuid "0d545a8f-6766-499a-a33e-b552ad4c0e67")
 	)
 	(no_connect
 		(at 172.72 68.58)
 		(uuid "6a52b9d1-6b7a-4523-9ff4-355356bd51cd")
+	)
+	(no_connect
+		(at 172.72 105.41)
+		(uuid "7b756dbe-22e4-4f7d-9969-3f25aee9a45f")
 	)
 	(no_connect
 		(at 172.72 76.2)
@@ -266,10 +274,6 @@
 	(no_connect
 		(at 172.72 66.04)
 		(uuid "cd95b980-7d7a-4163-ac34-0464c69bb01e")
-	)
-	(no_connect
-		(at 199.39 59.69)
-		(uuid "d7270154-189b-405a-94f9-84aac2d3294a")
 	)
 	(wire
 		(pts
@@ -908,7 +912,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
@@ -918,7 +921,7 @@
 		)
 		(uuid "294ee1a2-9229-4402-b08c-8a8a9e29b61d")
 		(property "Sheetname" "IMUmag"
-			(at 196.85 60.2484 0)
+			(at 196.85 60.198 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

@@ -689,6 +689,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "電源の3.3Vは基本的にそれを入れるっていう意味になっちゃうからこれはマイコンから電源とるからVDDのシンボルに変更してほしい　佐藤"
+		(exclude_from_sim no)
+		(at 137.414 103.632 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 255 1)
+			)
+		)
+		(uuid "40c0997a-32ac-46f4-b9fc-c8325929ed1e")
+	)
 	(text "パスコン的なコンデンサーを一個おいておいても良いかもね"
 		(exclude_from_sim no)
 		(at 142.748 80.01 0)
@@ -698,6 +709,17 @@
 			)
 		)
 		(uuid "4b579aa7-35e8-4244-a198-195672d9abc1")
+	)
+	(text "SPIを複数でやるようにCSと3.3Vの間に10kΩくらいのプルアップ抵抗を追加してあげるとさらにいいかも"
+		(exclude_from_sim no)
+		(at 126.238 108.712 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 255 1)
+			)
+		)
+		(uuid "96809688-26df-40ab-89b8-e52c338ebb1c")
 	)
 	(text "コネクタに名前つけてあげたいのと"
 		(exclude_from_sim no)

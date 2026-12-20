@@ -1410,6 +1410,17 @@
 		)
 		(uuid "480645a6-345b-4906-b690-30f284e2d1f5")
 	)
+	(text "7,2,3のピンと3.3Vの間にそれぞれ10kΩくらいをプルアップ抵抗で入れてほしい"
+		(exclude_from_sim no)
+		(at 94.234 114.808 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 255 1)
+			)
+		)
+		(uuid "6fb2b49a-7b43-4cac-a548-3a2dcf320a56")
+	)
 	(text "SDはプルアップします\n後で書きます"
 		(exclude_from_sim no)
 		(at 137.16 69.85 0)
@@ -1430,6 +1441,17 @@
 			(justify left bottom)
 		)
 		(uuid "864b9151-9311-4f72-b338-23ad8dbc79bf")
+	)
+	(text "MPのところがなんか重なってるかも"
+		(exclude_from_sim no)
+		(at 78.994 121.158 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 255 1)
+			)
+		)
+		(uuid "e16b5891-1728-4926-a751-6e1b67422eee")
 	)
 	(junction
 		(at 190.5 72.39)
