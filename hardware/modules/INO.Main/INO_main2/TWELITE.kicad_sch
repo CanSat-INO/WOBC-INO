@@ -1526,7 +1526,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 77.47) (xy 157.48 77.47)
+			(xy 154.94 77.47) (xy 157.48 77.47)
 		)
 		(stroke
 			(width 0)
@@ -1800,7 +1800,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 149.86 77.47 90)
+		(at 151.13 77.47 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1811,7 +1811,7 @@
 		(fields_autoplaced yes)
 		(uuid "2de374f3-e8e7-408c-91fe-5f3b07d2b16f")
 		(property "Reference" "C12"
-			(at 149.86 69.85 90)
+			(at 151.13 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1821,7 +1821,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 149.86 72.39 90)
+			(at 151.13 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1831,7 +1831,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 153.67 76.5048 0)
+			(at 154.94 76.5048 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1842,7 +1842,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 77.47 0)
+			(at 151.13 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1853,7 +1853,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 149.86 77.47 0)
+			(at 151.13 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

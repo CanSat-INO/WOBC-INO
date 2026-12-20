@@ -1343,15 +1343,27 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "パスコンがない"
+	(text "6のV_BCKPも電源に繋いであげてほしい"
 		(exclude_from_sim no)
-		(at 144.018 69.342 0)
+		(at 103.124 139.7 0)
 		(effects
 			(font
 				(size 1.27 1.27)
+				(color 255 0 255 1)
 			)
 		)
-		(uuid "4eab64b9-97f0-4e0c-bcb7-2099263ee8f2")
+		(uuid "1477f7cf-af8f-41fc-b2e3-441682488be0")
+	)
+	(text "3.3vをVDDに統一"
+		(exclude_from_sim no)
+		(at 95.758 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 255 1)
+			)
+		)
+		(uuid "d8dd16f0-d91f-47a1-8bea-5a00f82aae3d")
 	)
 	(junction
 		(at 93.98 85.09)

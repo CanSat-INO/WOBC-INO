@@ -1258,7 +1258,7 @@
 				(justify right)
 			)
 		)
-		(pin "VUSB" input
+		(pin "VUSB" output
 			(at 140.97 34.29 90)
 			(uuid "d0623225-e6d1-49e1-a172-fe82cc09c747")
 			(effects
