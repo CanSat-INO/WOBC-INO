@@ -4066,6 +4066,16 @@
 		)
 		(uuid "03170ea5-6e05-4345-97fd-551a4284bded")
 	)
+	(label "{SPI_MOSI SPI_MISO SPI_SCLK}"
+		(at 2.0957 30.1355 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0e688993-7e80-46eb-8aa6-18aa1eecb757")
+	)
 	(label "USB_D-"
 		(at 76.2 39.37 180)
 		(effects
@@ -4125,6 +4135,16 @@
 			(justify right bottom)
 		)
 		(uuid "7e24b347-e0cd-4fac-b9c8-5e9d0f3d0769")
+	)
+	(label "{SPI_MOSI SPI_MISO SPI_SCLK}"
+		(at 4.6357 32.6755 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b7329708-0472-47b4-99d6-1a74e1195aa1")
 	)
 	(label "USB_D+"
 		(at 240.03 60.96 180)
