@@ -5,6 +5,132 @@
 	(uuid "e7938ee9-f6e9-4fe0-ac4d-f50e886613af")
 	(paper "A4")
 	(lib_symbols
+<<<<<<< HEAD
+=======
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+>>>>>>> feature/INO.Cam
 		(symbol "Connector_Generic:Conn_01x06"
 			(pin_names
 				(offset 1.016)
@@ -872,7 +998,11 @@
 		(uuid "bea149d1-72d0-46f8-bb48-8c0cf30d8d95")
 	)
 	(junction
+<<<<<<< HEAD
 		(at 120.65 86.36)
+=======
+		(at 121.92 86.36)
+>>>>>>> feature/INO.Cam
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0872765c-bf50-40f4-bbae-03b695756b59")
@@ -881,7 +1011,29 @@
 		(at 113.03 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
+<<<<<<< HEAD
 		(uuid "340c74b0-2f0b-46c1-9cac-6151bf6b266a")
+=======
+		(uuid "3876414f-25ae-4d6f-a805-58e9afa3bf75")
+	)
+	(junction
+		(at 114.3 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "635da27c-4e0f-4745-a68b-ad09cdd54822")
+	)
+	(junction
+		(at 118.11 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b4b96413-b7ed-488e-b51c-cef4942d196e")
+	)
+	(junction
+		(at 119.38 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bda85fcf-1218-4e07-a6a4-edd116fac10b")
+>>>>>>> feature/INO.Cam
 	)
 	(junction
 		(at 118.11 96.52)
@@ -891,17 +1043,29 @@
 	)
 	(wire
 		(pts
+<<<<<<< HEAD
 			(xy 113.03 74.93) (xy 113.03 83.82)
+=======
+			(xy 119.38 86.36) (xy 128.27 86.36)
+>>>>>>> feature/INO.Cam
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
+<<<<<<< HEAD
 		(uuid "2d5852cf-bf18-478c-9039-751cd2a56795")
 	)
 	(wire
 		(pts
 			(xy 113.03 86.36) (xy 120.65 86.36)
+=======
+		(uuid "64a37bdd-b64a-4c0f-8fe9-44a2bdfa31a9")
+	)
+	(wire
+		(pts
+			(xy 113.03 86.36) (xy 119.38 86.36)
+>>>>>>> feature/INO.Cam
 		)
 		(stroke
 			(width 0)
@@ -911,6 +1075,7 @@
 	)
 	(wire
 		(pts
+<<<<<<< HEAD
 			(xy 113.03 83.82) (xy 121.92 83.82)
 		)
 		(stroke
@@ -922,6 +1087,9 @@
 	(wire
 		(pts
 			(xy 113.03 93.98) (xy 121.92 93.98)
+=======
+			(xy 113.03 93.98) (xy 128.27 93.98)
+>>>>>>> feature/INO.Cam
 		)
 		(stroke
 			(width 0)
@@ -931,7 +1099,11 @@
 	)
 	(wire
 		(pts
+<<<<<<< HEAD
 			(xy 118.11 96.52) (xy 121.92 96.52)
+=======
+			(xy 118.11 96.52) (xy 128.27 96.52)
+>>>>>>> feature/INO.Cam
 		)
 		(stroke
 			(width 0)
@@ -941,7 +1113,21 @@
 	)
 	(wire
 		(pts
+<<<<<<< HEAD
 			(xy 113.03 88.9) (xy 121.92 88.9)
+=======
+			(xy 118.11 107.95) (xy 118.11 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a32bbc2d-2a72-4aea-825e-dd5102b2cd2e")
+	)
+	(wire
+		(pts
+			(xy 113.03 88.9) (xy 128.27 88.9)
+>>>>>>> feature/INO.Cam
 		)
 		(stroke
 			(width 0)
@@ -961,7 +1147,41 @@
 	)
 	(wire
 		(pts
+<<<<<<< HEAD
 			(xy 113.03 91.44) (xy 121.92 91.44)
+=======
+			(xy 114.3 83.82) (xy 128.27 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acf744eb-aea2-4fd5-9f90-217c6bb34ec6")
+	)
+	(wire
+		(pts
+			(xy 113.03 83.82) (xy 114.3 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0e549e9-7071-4fbb-9c69-94d7135d1dd3")
+	)
+	(wire
+		(pts
+			(xy 114.3 66.04) (xy 114.3 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4490973-5bcd-46ed-a3d1-cbc587ab1427")
+	)
+	(wire
+		(pts
+			(xy 113.03 91.44) (xy 128.27 91.44)
+>>>>>>> feature/INO.Cam
 		)
 		(stroke
 			(width 0)
@@ -971,17 +1191,29 @@
 	)
 	(wire
 		(pts
+<<<<<<< HEAD
 			(xy 120.65 86.36) (xy 121.92 86.36)
+=======
+			(xy 118.11 106.68) (xy 118.11 104.14)
+>>>>>>> feature/INO.Cam
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
+<<<<<<< HEAD
 		(uuid "de04a762-db2a-4dd5-b88b-c5f52c447541")
 	)
 	(wire
 		(pts
 			(xy 120.65 74.93) (xy 120.65 86.36)
+=======
+		(uuid "dee50d98-0a8f-4b94-a08b-44b8259879bc")
+	)
+	(wire
+		(pts
+			(xy 121.92 66.04) (xy 121.92 86.36)
+>>>>>>> feature/INO.Cam
 		)
 		(stroke
 			(width 0)
@@ -1035,7 +1267,11 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+<<<<<<< HEAD
 		(at 116.84 74.93 90)
+=======
+		(at 118.11 66.04 90)
+>>>>>>> feature/INO.Cam
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1046,7 +1282,11 @@
 		(fields_autoplaced yes)
 		(uuid "07c19632-5c05-4a95-a2e9-4f028f04fbd3")
 		(property "Reference" "C6"
+<<<<<<< HEAD
 			(at 116.84 67.31 90)
+=======
+			(at 118.11 58.42 90)
+>>>>>>> feature/INO.Cam
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1056,7 +1296,11 @@
 			)
 		)
 		(property "Value" "100nF"
+<<<<<<< HEAD
 			(at 116.84 69.85 90)
+=======
+			(at 118.11 60.96 90)
+>>>>>>> feature/INO.Cam
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1066,7 +1310,11 @@
 			)
 		)
 		(property "Footprint" ""
+<<<<<<< HEAD
 			(at 120.65 73.9648 0)
+=======
+			(at 121.92 65.0748 0)
+>>>>>>> feature/INO.Cam
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1077,7 +1325,11 @@
 			)
 		)
 		(property "Datasheet" ""
+<<<<<<< HEAD
 			(at 116.84 74.93 0)
+=======
+			(at 118.11 66.04 0)
+>>>>>>> feature/INO.Cam
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1088,7 +1340,11 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+<<<<<<< HEAD
 			(at 116.84 74.93 0)
+=======
+			(at 118.11 66.04 0)
+>>>>>>> feature/INO.Cam
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1197,7 +1453,11 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x06")
+<<<<<<< HEAD
 		(at 127 88.9 0)
+=======
+		(at 133.35 88.9 0)
+>>>>>>> feature/INO.Cam
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1208,7 +1468,11 @@
 		(fields_autoplaced yes)
 		(uuid "49f1ffcd-639e-4f2e-94e4-96ca17bbe404")
 		(property "Reference" "J6"
+<<<<<<< HEAD
 			(at 129.54 88.8999 0)
+=======
+			(at 135.89 88.8999 0)
+>>>>>>> feature/INO.Cam
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1219,7 +1483,11 @@
 			)
 		)
 		(property "Value" "OPTF"
+<<<<<<< HEAD
 			(at 129.54 91.4399 0)
+=======
+			(at 135.89 91.4399 0)
+>>>>>>> feature/INO.Cam
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1230,7 +1498,11 @@
 			)
 		)
 		(property "Footprint" ""
+<<<<<<< HEAD
 			(at 127 88.9 0)
+=======
+			(at 133.35 88.9 0)
+>>>>>>> feature/INO.Cam
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1241,7 +1513,11 @@
 			)
 		)
 		(property "Datasheet" ""
+<<<<<<< HEAD
 			(at 127 88.9 0)
+=======
+			(at 133.35 88.9 0)
+>>>>>>> feature/INO.Cam
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1252,7 +1528,11 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+<<<<<<< HEAD
 			(at 127 88.9 0)
+=======
+			(at 133.35 88.9 0)
+>>>>>>> feature/INO.Cam
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1381,8 +1661,13 @@
 		)
 	)
 	(symbol
+<<<<<<< HEAD
 		(lib_id "power:VDD")
 		(at 118.11 104.14 180)
+=======
+		(lib_id "Connector:TestPoint")
+		(at 119.38 86.36 0)
+>>>>>>> feature/INO.Cam
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1390,31 +1675,53 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+<<<<<<< HEAD
 		(fields_autoplaced yes)
 		(uuid "a7498edd-1588-4221-a9ff-3e835cd3032a")
 		(property "Reference" "#PWR023"
 			(at 118.11 100.33 0)
 			(hide yes)
+=======
+		(uuid "98700c71-1c69-492b-94d1-c7dedf00c6dc")
+		(property "Reference" "TP2"
+			(at 121.666 83.058 0)
+>>>>>>> feature/INO.Cam
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+<<<<<<< HEAD
 			)
 		)
 		(property "Value" "VDD"
 			(at 118.11 109.22 0)
+=======
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 120.904 85.09 0)
+>>>>>>> feature/INO.Cam
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+<<<<<<< HEAD
 			)
 		)
 		(property "Footprint" ""
 			(at 118.11 104.14 0)
+=======
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 86.36 0)
+>>>>>>> feature/INO.Cam
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1425,6 +1732,55 @@
 			)
 		)
 		(property "Datasheet" ""
+<<<<<<< HEAD
+=======
+			(at 124.46 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 119.38 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "682c7d73-d804-4243-91ae-89abfa893a0f")
+		)
+		(instances
+			(project "INO_main2"
+				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/18bbc331-6ab7-40ea-a01d-688c490204be"
+					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VDD")
+		(at 118.11 107.95 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a7498edd-1588-4221-a9ff-3e835cd3032a")
+		(property "Reference" "#PWR023"
+>>>>>>> feature/INO.Cam
 			(at 118.11 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -1435,8 +1791,45 @@
 				)
 			)
 		)
+<<<<<<< HEAD
 		(property "Description" "Power symbol creates a global label with name \"VDD\""
 			(at 118.11 104.14 0)
+=======
+		(property "Value" "VDD"
+			(at 118.11 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 118.11 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
+			(at 118.11 107.95 0)
+>>>>>>> feature/INO.Cam
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1537,4 +1930,164 @@
 			)
 		)
 	)
+<<<<<<< HEAD
+=======
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 113.03 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e028548a-f61d-4270-8e44-9b13fe0552c1")
+		(property "Reference" "TP3"
+			(at 115.57 79.2479 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 115.824 81.026 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 118.11 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 113.03 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9dbca49a-bc9c-4b5a-ad07-d3d9ab1cb1d7")
+		)
+		(instances
+			(project "INO_main2"
+				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/18bbc331-6ab7-40ea-a01d-688c490204be"
+					(reference "TP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 118.11 106.68 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eb03cd5f-299b-4252-866d-ddb101a973b8")
+		(property "Reference" "TP1"
+			(at 123.19 105.4099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 123.19 107.9499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 118.11 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 118.11 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1534ed81-e795-4f1c-930c-bc74b4c800e5")
+		)
+		(instances
+			(project "INO_main2"
+				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/18bbc331-6ab7-40ea-a01d-688c490204be"
+					(reference "TP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+>>>>>>> feature/INO.Cam
 )
