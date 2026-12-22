@@ -2025,6 +2025,12 @@
 		(uuid "0550e882-77ff-4299-8099-6d2603836cd9")
 	)
 	(junction
+		(at 252.73 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "135a644e-9b3f-44c8-a0e0-3f00dd511237")
+	)
+	(junction
 		(at 59.69 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2197,12 +2203,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e87187c9-96d4-4fcd-aa3f-b701af7065ed")
-	)
-	(junction
-		(at 252.73 143.51)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ec0d7dfc-3752-4828-9081-ca6d4510f5cb")
 	)
 	(junction
 		(at 165.1 71.12)
@@ -2856,7 +2856,7 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 143.51) (xy 260.35 138.43)
+			(xy 261.62 143.51) (xy 261.62 138.43)
 		)
 		(stroke
 			(width 0)
@@ -2896,7 +2896,7 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 138.43) (xy 262.89 138.43)
+			(xy 261.62 138.43) (xy 262.89 138.43)
 		)
 		(stroke
 			(width 0)
@@ -3346,7 +3346,7 @@
 	)
 	(wire
 		(pts
-			(xy 252.73 143.51) (xy 260.35 143.51)
+			(xy 252.73 143.51) (xy 261.62 143.51)
 		)
 		(stroke
 			(width 0)
@@ -8478,7 +8478,7 @@
 				(justify left)
 			)
 		)
-		(pin "GPIO1{slash}ADC1_CH0" bidirectional
+		(pin "GPIO11" bidirectional
 			(at 144.78 35.56 0)
 			(uuid "89b46a4c-b22d-4709-b8f3-a63cfd77144f")
 			(effects
@@ -8488,7 +8488,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO2{slash}ADC1_CH1" bidirectional
+		(pin "GPIO47" bidirectional
 			(at 144.78 38.1 0)
 			(uuid "dba5a680-d00f-4bab-8924-89f16e998b75")
 			(effects
@@ -8508,7 +8508,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO4{slash}ADC1_CH3" bidirectional
+		(pin "GPIO7{slash}ADC1_CH6" bidirectional
 			(at 144.78 43.18 0)
 			(uuid "d34bb12d-1fc5-44b0-9b81-e5764579394e")
 			(effects
@@ -8528,7 +8528,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO6{slash}ADC1_CH5" bidirectional
+		(pin "GPIO4{slash}ADC1_CH3" bidirectional
 			(at 144.78 48.26 0)
 			(uuid "31e220a8-f8dd-4c6d-b79f-173846d17744")
 			(effects
@@ -8538,7 +8538,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO7{slash}ADC1_CH6" bidirectional
+		(pin "GPIO6{slash}ADC1_CH5" bidirectional
 			(at 144.78 50.8 0)
 			(uuid "f4ceae63-35f8-4687-86ed-c16866ad89da")
 			(effects
@@ -8548,7 +8548,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO8{slash}ADC1_CH7" bidirectional
+		(pin "GPIO15" bidirectional
 			(at 144.78 53.34 0)
 			(uuid "54e60d7b-2260-408b-9536-380610d9a6ad")
 			(effects
@@ -8558,7 +8558,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO9{slash}ADC1_CH8" bidirectional
+		(pin "GPIO17" bidirectional
 			(at 144.78 55.88 0)
 			(uuid "7b62b2cd-f62e-4967-85b8-a1f2769f4990")
 			(effects
@@ -8568,7 +8568,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO10{slash}ADC1_CH9" bidirectional
+		(pin "GPIO18" bidirectional
 			(at 144.78 58.42 0)
 			(uuid "b8fcaacd-3041-4d5a-af4a-8e3e3ab72351")
 			(effects
@@ -8578,7 +8578,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO11" bidirectional
+		(pin "GPIO9{slash}ADC1_CH8" bidirectional
 			(at 144.78 60.96 0)
 			(uuid "826313b9-652e-48a9-b07c-79dba5e1a37c")
 			(effects
@@ -8588,7 +8588,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO12" bidirectional
+		(pin "GPIO16" bidirectional
 			(at 144.78 63.5 0)
 			(uuid "02c3cda4-d6fe-45e4-8e8f-71fcf12ca1ee")
 			(effects
@@ -8598,7 +8598,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO13" bidirectional
+		(pin "GPIO12" bidirectional
 			(at 144.78 66.04 0)
 			(uuid "3e1b5330-9f63-4686-b365-6857bf61017e")
 			(effects
@@ -8608,7 +8608,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO14" bidirectional
+		(pin "GPIO10{slash}ADC1_CH9" bidirectional
 			(at 144.78 68.58 0)
 			(uuid "1d767286-a4d0-4d53-99e5-88f04ea59a9b")
 			(effects
@@ -8618,7 +8618,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO18" bidirectional
+		(pin "GPIO8{slash}ADC1_CH7" bidirectional
 			(at 102.87 35.56 180)
 			(uuid "71c5b3fe-c897-49ca-b105-5957256fdad9")
 			(effects
@@ -8628,7 +8628,7 @@
 				(justify left)
 			)
 		)
-		(pin "GPIO21" bidirectional
+		(pin "GPIO14" bidirectional
 			(at 102.87 38.1 180)
 			(uuid "e1ec23f7-9da4-4a58-9a3e-c901e38ef314")
 			(effects
@@ -8638,7 +8638,7 @@
 				(justify left)
 			)
 		)
-		(pin "GPIO38" bidirectional
+		(pin "GPIO21" bidirectional
 			(at 102.87 40.64 180)
 			(uuid "fe8be51f-60bd-4a42-947f-ec9c70055f3a")
 			(effects
@@ -8668,7 +8668,7 @@
 				(justify left)
 			)
 		)
-		(pin "GPIO47" bidirectional
+		(pin "GPIO1{slash}ADC1_CH0" bidirectional
 			(at 102.87 48.26 180)
 			(uuid "8bdb3f60-856a-4151-9a89-5fcb964fea63")
 			(effects
@@ -8678,7 +8678,7 @@
 				(justify left)
 			)
 		)
-		(pin "GPIO48" bidirectional
+		(pin "GPIO2{slash}ADC1_CH1" bidirectional
 			(at 102.87 50.8 180)
 			(uuid "da9549fc-0d0f-49d7-a94a-b58b05e32719")
 			(effects
@@ -8718,7 +8718,7 @@
 				(justify left)
 			)
 		)
-		(pin "GPIO41" bidirectional
+		(pin "GPIO48" bidirectional
 			(at 144.78 73.66 0)
 			(uuid "38a3af96-d668-4f3a-81e6-2cb8774bebd6")
 			(effects
@@ -8728,7 +8728,7 @@
 				(justify right)
 			)
 		)
-		(pin "GPIO15" bidirectional
+		(pin "GPIO13" bidirectional
 			(at 144.78 71.12 0)
 			(uuid "9f573564-2312-4b24-a83b-ccfdeb6cda06")
 			(effects
