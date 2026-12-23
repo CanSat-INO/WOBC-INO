@@ -1039,7 +1039,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f60fa543-3d7b-44e3-bcf0-d9781efb49c6")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR0101"
 			(at 190.5 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -1099,7 +1099,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240"
-					(reference "#PWR027")
+					(reference "#PWR0101")
 					(unit 1)
 				)
 			)

@@ -1717,22 +1717,10 @@
 		(uuid "e16b5891-1728-4926-a751-6e1b67422eee")
 	)
 	(junction
-		(at 146.05 81.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "04627a8b-651c-4885-b23a-8d64ed04ac5e")
-	)
-	(junction
 		(at 151.13 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "13cd4bd1-4f3a-4f4c-8bf4-5990700b8688")
-	)
-	(junction
-		(at 179.07 72.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2c3b7f22-9d83-4bf7-befe-97b8575b83d2")
 	)
 	(junction
 		(at 190.5 72.39)
@@ -1968,7 +1956,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 72.39) (xy 180.34 72.39)
+			(xy 177.8 72.39) (xy 180.34 72.39)
 		)
 		(stroke
 			(width 0)
@@ -2178,16 +2166,6 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 72.39) (xy 179.07 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c2f4818c-5ef0-4b5d-8436-858f2cc8d144")
-	)
-	(wire
-		(pts
 			(xy 72.39 91.44) (xy 72.39 80.01)
 		)
 		(stroke
@@ -2334,7 +2312,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "061e4163-88c9-43ac-915a-a1148ee67af8")
-		(property "Reference" "C20"
+		(property "Reference" "C801"
 			(at 141.605 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2409,7 +2387,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/ce4f6e06-8a7f-4961-a1c4-52acbfb55bfa"
-					(reference "C20")
+					(reference "C801")
 					(unit 1)
 				)
 			)
@@ -2439,7 +2417,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "06b67563-df04-40eb-8c88-cf78c260c5c9")
-		(property "Reference" "R10"
+		(property "Reference" "R804"
 			(at 91.44 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2461,7 +2439,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 87.122 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -2503,86 +2481,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/ce4f6e06-8a7f-4961-a1c4-52acbfb55bfa"
-					(reference "R10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 146.05 81.28 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0aac2ab3-3c5a-477a-a5bc-e8662be05ecc")
-		(property "Reference" "TP11"
-			(at 151.13 80.0099 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 151.13 82.5499 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 146.05 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 146.05 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 146.05 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "857c496f-68b0-4c1c-ac3c-ba08695fa1c8")
-		)
-		(instances
-			(project "INO_main2"
-				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/ce4f6e06-8a7f-4961-a1c4-52acbfb55bfa"
-					(reference "TP11")
+					(reference "R804")
 					(unit 1)
 				)
 			)
@@ -2600,7 +2499,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "16e16059-d81c-4be3-9a06-e21042430304")
-		(property "Reference" "MICRO_SD1"
+		(property "Reference" "MICRO_SD801"
 			(at 118.11 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2792,7 +2691,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/ce4f6e06-8a7f-4961-a1c4-52acbfb55bfa"
-					(reference "MICRO_SD1")
+					(reference "MICRO_SD801")
 					(unit 1)
 				)
 			)
@@ -2821,7 +2720,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "232da5b7-13dc-44c3-b246-f89fcc82eadb")
-		(property "Reference" "#PWR063"
+		(property "Reference" "#PWR0804"
 			(at 171.45 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -2881,7 +2780,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/ce4f6e06-8a7f-4961-a1c4-52acbfb55bfa"
-					(reference "#PWR063")
+					(reference "#PWR0804")
 					(unit 1)
 				)
 			)
@@ -2911,7 +2810,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "266841ce-20c9-4aab-b272-dcc520c2f34c")
-		(property "Reference" "#PWR0103"
+		(property "Reference" "#PWR0801"
 			(at 83.82 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -2971,7 +2870,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/ce4f6e06-8a7f-4961-a1c4-52acbfb55bfa"
-					(reference "#PWR0103")
+					(reference "#PWR0801")
 					(unit 1)
 				)
 			)
@@ -2989,7 +2888,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3f6b4087-54c7-49de-8562-87bc815e4fb3")
-		(property "Reference" "R11"
+		(property "Reference" "R805"
 			(at 100.33 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3011,7 +2910,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 96.012 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -3053,7 +2952,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/ce4f6e06-8a7f-4961-a1c4-52acbfb55bfa"
-					(reference "R11")
+					(reference "R805")
 					(unit 1)
 				)
 			)
@@ -3071,7 +2970,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "584bd797-b4bc-478e-93f5-dbac1fefb423")
-		(property "Reference" "#PWR065"
+		(property "Reference" "#PWR0806"
 			(at 190.5 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -3131,7 +3030,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/ce4f6e06-8a7f-4961-a1c4-52acbfb55bfa"
-					(reference "#PWR065")
+					(reference "#PWR0806")
 					(unit 1)
 				)
 			)
@@ -3161,7 +3060,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "592e0f67-1d71-4257-be7e-49cda6b25345")
-		(property "Reference" "R15"
+		(property "Reference" "R806"
 			(at 153.67 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3183,7 +3082,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 149.352 87.63 90)
 			(hide yes)
 			(show_name no)
@@ -3225,7 +3124,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/ce4f6e06-8a7f-4961-a1c4-52acbfb55bfa"
-					(reference "R15")
+					(reference "R806")
 					(unit 1)
 				)
 			)
@@ -3243,7 +3142,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "59dd57ee-b476-4311-b257-0f0b30b492e9")
-		(property "Reference" "#PWR061"
+		(property "Reference" "#PWR0802"
 			(at 146.05 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -3303,7 +3202,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/ce4f6e06-8a7f-4961-a1c4-52acbfb55bfa"
-					(reference "#PWR061")
+					(reference "#PWR0802")
 					(unit 1)
 				)
 			)
@@ -3333,7 +3232,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "646c4df7-cfdf-4dc1-81fc-cdb6263e34f8")
-		(property "Reference" "TP9"
+		(property "Reference" "TP801"
 			(at 88.9 64.7699 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3355,7 +3254,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 83.82 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -3394,7 +3293,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/ce4f6e06-8a7f-4961-a1c4-52acbfb55bfa"
-					(reference "TP9")
+					(reference "TP801")
 					(unit 1)
 				)
 			)
@@ -3412,7 +3311,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7a8358da-d584-4a28-99ba-b996aac254ba")
-		(property "Reference" "TP10"
+		(property "Reference" "TP803"
 			(at 151.13 99.0599 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3434,7 +3333,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 146.05 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -3473,7 +3372,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/ce4f6e06-8a7f-4961-a1c4-52acbfb55bfa"
-					(reference "TP10")
+					(reference "TP803")
 					(unit 1)
 				)
 			)
@@ -3491,7 +3390,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7ab32ddf-9e54-440a-a97e-d60d4db0b29a")
-		(property "Reference" "U12"
+		(property "Reference" "U801"
 			(at 192.6941 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3584,7 +3483,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/ce4f6e06-8a7f-4961-a1c4-52acbfb55bfa"
-					(reference "U12")
+					(reference "U801")
 					(unit 1)
 				)
 			)
@@ -3614,7 +3513,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9235200b-3fa0-4987-9c4f-ea64eac561ca")
-		(property "Reference" "#PWR062"
+		(property "Reference" "#PWR0803"
 			(at 146.05 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -3674,7 +3573,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/ce4f6e06-8a7f-4961-a1c4-52acbfb55bfa"
-					(reference "#PWR062")
+					(reference "#PWR0803")
 					(unit 1)
 				)
 			)
@@ -3704,7 +3603,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "afffe5b1-95aa-4948-938c-2709331f7a3b")
-		(property "Reference" "R14"
+		(property "Reference" "R802"
 			(at 74.93 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3726,7 +3625,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 70.612 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -3768,7 +3667,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/ce4f6e06-8a7f-4961-a1c4-52acbfb55bfa"
-					(reference "R14")
+					(reference "R802")
 					(unit 1)
 				)
 			)
@@ -3785,7 +3684,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b2637021-a39a-4cd4-92f3-c8fedcb5920a")
-		(property "Reference" "C21"
+		(property "Reference" "C802"
 			(at 182.88 66.675 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3858,7 +3757,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/ce4f6e06-8a7f-4961-a1c4-52acbfb55bfa"
-					(reference "C21")
+					(reference "C802")
 					(unit 1)
 				)
 			)
@@ -3888,7 +3787,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b6f3d322-58a2-4a45-b596-c72bce1f262b")
-		(property "Reference" "#PWR064"
+		(property "Reference" "#PWR0805"
 			(at 190.5 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3948,7 +3847,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/ce4f6e06-8a7f-4961-a1c4-52acbfb55bfa"
-					(reference "#PWR064")
+					(reference "#PWR0805")
 					(unit 1)
 				)
 			)
@@ -3978,7 +3877,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bc603c8c-1e2a-4ca8-9539-e34745ff2ffa")
-		(property "Reference" "TP12"
+		(property "Reference" "TP805"
 			(at 195.58 100.3299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4000,7 +3899,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 190.5 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -4039,7 +3938,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/ce4f6e06-8a7f-4961-a1c4-52acbfb55bfa"
-					(reference "TP12")
+					(reference "TP805")
 					(unit 1)
 				)
 			)
@@ -4057,7 +3956,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c0fbffa5-aae9-484b-b715-e91c9549e57b")
-		(property "Reference" "R9"
+		(property "Reference" "R803"
 			(at 82.55 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4079,7 +3978,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 78.232 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -4121,7 +4020,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/ce4f6e06-8a7f-4961-a1c4-52acbfb55bfa"
-					(reference "R9")
+					(reference "R803")
 					(unit 1)
 				)
 			)
@@ -4138,7 +4037,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e572d5d4-6615-4e6b-95eb-fd7bfe492103")
-		(property "Reference" "Y1"
+		(property "Reference" "Y801"
 			(at 173.355 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4213,7 +4112,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/ce4f6e06-8a7f-4961-a1c4-52acbfb55bfa"
-					(reference "Y1")
+					(reference "Y801")
 					(unit 1)
 				)
 			)
@@ -4232,85 +4131,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 179.07 72.39 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f672ca75-0146-43df-939f-f8993eb57835")
-		(property "Reference" "TP13"
-			(at 181.61 74.4219 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 181.61 76.9619 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 173.99 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 173.99 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 179.07 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "565cf971-f750-4814-9d45-77b030af9d0f")
-		)
-		(instances
-			(project "INO_main2"
-				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/ce4f6e06-8a7f-4961-a1c4-52acbfb55bfa"
-					(reference "TP13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 63.5 76.2 0)
 		(unit 1)
@@ -4322,7 +4142,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "facd9ff6-be2a-4417-a6c5-a314949f7ffc")
-		(property "Reference" "R13"
+		(property "Reference" "R801"
 			(at 66.04 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4344,7 +4164,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 61.722 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -4386,7 +4206,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/ce4f6e06-8a7f-4961-a1c4-52acbfb55bfa"
-					(reference "R13")
+					(reference "R801")
 					(unit 1)
 				)
 			)

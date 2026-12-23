@@ -1692,12 +1692,6 @@
 		(uuid "fdffd30c-0bbe-438f-9501-0b9c566e7162")
 	)
 	(junction
-		(at 115.57 85.09)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "458616a5-a329-4975-9f56-25f6c4c21f4e")
-	)
-	(junction
 		(at 115.57 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1710,12 +1704,6 @@
 		(uuid "4e88fba6-e5d9-436b-8945-8c96ccb7402a")
 	)
 	(junction
-		(at 167.64 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5c7bd0af-8e1c-4cc0-a0e2-6969e73fa09f")
-	)
-	(junction
 		(at 142.24 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1726,12 +1714,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5d3e144c-7640-46ac-8e11-e4e5b51a3eb9")
-	)
-	(junction
-		(at 156.21 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "61714ace-8132-42d2-aa95-8e7e68e8f495")
 	)
 	(junction
 		(at 142.24 128.27)
@@ -1760,16 +1742,6 @@
 			(type default)
 		)
 		(uuid "08eb8e5b-7e70-4aad-9a51-805a91e064de")
-	)
-	(wire
-		(pts
-			(xy 167.64 88.9) (xy 167.64 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "169a5f99-3782-47b0-bfdf-21a07926ee41")
 	)
 	(wire
 		(pts
@@ -1853,7 +1825,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 85.09) (xy 115.57 86.36)
+			(xy 115.57 82.55) (xy 115.57 86.36)
 		)
 		(stroke
 			(width 0)
@@ -1863,7 +1835,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 87.63) (xy 167.64 88.9)
+			(xy 167.64 87.63) (xy 167.64 91.44)
 		)
 		(stroke
 			(width 0)
@@ -1890,16 +1862,6 @@
 			(type default)
 		)
 		(uuid "7623c128-9739-43a4-94a6-5a3d84debd45")
-	)
-	(wire
-		(pts
-			(xy 115.57 82.55) (xy 115.57 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ed54efb-08d5-4b7d-bfbe-8f20bf302659")
 	)
 	(wire
 		(pts
@@ -1943,7 +1905,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 77.47) (xy 156.21 77.47)
+			(xy 154.94 77.47) (xy 157.48 77.47)
 		)
 		(stroke
 			(width 0)
@@ -1990,16 +1952,6 @@
 			(type default)
 		)
 		(uuid "bbe7916c-4edd-496f-aa9b-d0a66dd28a0d")
-	)
-	(wire
-		(pts
-			(xy 156.21 77.47) (xy 157.48 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c2b7ca36-6eff-42c6-8266-c23f3c3f7110")
 	)
 	(wire
 		(pts
@@ -2178,7 +2130,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "055f1269-d5f6-4e9c-96e5-ccad698419fd")
-		(property "Reference" "#PWR0105"
+		(property "Reference" "#PWR0405"
 			(at 167.64 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -2238,83 +2190,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/fada6746-15fc-4639-b0a2-da224462bced"
-					(reference "#PWR0105")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 115.57 85.09 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "075591d5-f2b1-4467-b99c-1e5cb0799f62")
-		(property "Reference" "TP25"
-			(at 104.394 82.55 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 112.268 82.55 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 115.57 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 115.57 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 115.57 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "20bef9b5-4438-4c94-9d67-bcd0959d2e7a")
-		)
-		(instances
-			(project "INO_main2"
-				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/fada6746-15fc-4639-b0a2-da224462bced"
-					(reference "TP25")
+					(reference "#PWR0405")
 					(unit 1)
 				)
 			)
@@ -2332,7 +2208,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1a1c1da3-8969-4cf2-805f-04d70413748c")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR0404"
 			(at 163.83 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -2393,85 +2269,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/fada6746-15fc-4639-b0a2-da224462bced"
-					(reference "#PWR041")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 156.21 77.47 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1d5929fd-ded2-4fcf-b260-5f9f6aa940ea")
-		(property "Reference" "TP26"
-			(at 158.75 72.8979 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 164.084 72.898 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 161.29 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 161.29 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 156.21 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "75d9a67d-6649-4a8a-8b98-5dc9f8822df1")
-		)
-		(instances
-			(project "INO_main2"
-				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/fada6746-15fc-4639-b0a2-da224462bced"
-					(reference "TP26")
+					(reference "#PWR0404")
 					(unit 1)
 				)
 			)
@@ -2489,7 +2287,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "20893ea2-3d61-4864-ab63-295f95d6a566")
-		(property "Reference" "TP46"
+		(property "Reference" "TP403"
 			(at 147.32 126.9999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2511,7 +2309,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 142.24 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -2550,7 +2348,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/fada6746-15fc-4639-b0a2-da224462bced"
-					(reference "TP46")
+					(reference "TP403")
 					(unit 1)
 				)
 			)
@@ -2568,7 +2366,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2de374f3-e8e7-408c-91fe-5f3b07d2b16f")
-		(property "Reference" "C12"
+		(property "Reference" "C401"
 			(at 151.13 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2588,7 +2386,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 154.94 76.5048 0)
 			(hide yes)
 			(show_name no)
@@ -2630,7 +2428,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/fada6746-15fc-4639-b0a2-da224462bced"
-					(reference "C12")
+					(reference "C401")
 					(unit 1)
 				)
 			)
@@ -2648,7 +2446,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "424fd7bc-aee0-4752-84f4-af45e1124d79")
-		(property "Reference" "J4"
+		(property "Reference" "J401"
 			(at 210.82 128.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2670,7 +2468,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical"
 			(at 208.28 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -2727,7 +2525,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/fada6746-15fc-4639-b0a2-da224462bced"
-					(reference "J4")
+					(reference "J401")
 					(unit 1)
 				)
 			)
@@ -2745,7 +2543,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7014476c-9625-49eb-b863-ac46a8b62c21")
-		(property "Reference" "#PWR0104"
+		(property "Reference" "#PWR0401"
 			(at 115.57 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -2805,7 +2603,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/fada6746-15fc-4639-b0a2-da224462bced"
-					(reference "#PWR0104")
+					(reference "#PWR0401")
 					(unit 1)
 				)
 			)
@@ -2823,7 +2621,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "73e361df-30e8-4261-b7f3-9ec04da07607")
-		(property "Reference" "TP29"
+		(property "Reference" "TP407"
 			(at 203.2 141.7319 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2845,7 +2643,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 195.58 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -2884,7 +2682,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/fada6746-15fc-4639-b0a2-da224462bced"
-					(reference "TP29")
+					(reference "TP407")
 					(unit 1)
 				)
 			)
@@ -2902,7 +2700,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7768e6a0-05f6-458b-a4f4-979d086e38d2")
-		(property "Reference" "R16"
+		(property "Reference" "R401"
 			(at 118.11 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2924,7 +2722,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 113.792 90.17 90)
 			(hide yes)
 			(show_name no)
@@ -2966,7 +2764,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/fada6746-15fc-4639-b0a2-da224462bced"
-					(reference "R16")
+					(reference "R401")
 					(unit 1)
 				)
 			)
@@ -2983,7 +2781,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a2ebd8b1-df02-426a-87a1-5f8c90179854")
-		(property "Reference" "TP24"
+		(property "Reference" "TP402"
 			(at 131.318 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3003,7 +2801,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 142.24 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -3042,7 +2840,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/fada6746-15fc-4639-b0a2-da224462bced"
-					(reference "TP24")
+					(reference "TP402")
 					(unit 1)
 				)
 			)
@@ -3060,7 +2858,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "acdee04c-a924-4b8d-9b6a-68f2a7af89aa")
-		(property "Reference" "#PWR0101"
+		(property "Reference" "#PWR0402"
 			(at 142.24 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3120,7 +2918,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/fada6746-15fc-4639-b0a2-da224462bced"
-					(reference "#PWR0101")
+					(reference "#PWR0402")
 					(unit 1)
 				)
 			)
@@ -3144,7 +2942,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aeca0871-6bad-43c9-b793-becc9faf2a0e")
-		(property "Reference" "R17"
+		(property "Reference" "R402"
 			(at 170.18 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3166,7 +2964,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 165.862 95.25 90)
 			(hide yes)
 			(show_name no)
@@ -3208,7 +3006,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/fada6746-15fc-4639-b0a2-da224462bced"
-					(reference "R17")
+					(reference "R402")
 					(unit 1)
 				)
 			)
@@ -3226,7 +3024,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d3855837-eb59-4e44-89b5-67adda8928cd")
-		(property "Reference" "#PWR0102"
+		(property "Reference" "#PWR0403"
 			(at 142.24 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -3286,7 +3084,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/fada6746-15fc-4639-b0a2-da224462bced"
-					(reference "#PWR0102")
+					(reference "#PWR0403")
 					(unit 1)
 				)
 			)
@@ -3310,7 +3108,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e1690967-4e2c-4857-8e9c-e3a05137ba8b")
-		(property "Reference" "TP28"
+		(property "Reference" "TP406"
 			(at 195.58 117.3479 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3332,7 +3130,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 198.12 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -3371,86 +3169,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/fada6746-15fc-4639-b0a2-da224462bced"
-					(reference "TP28")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 167.64 88.9 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f750d220-5b94-48ec-a6e8-cac1cb61368e")
-		(property "Reference" "TP27"
-			(at 172.72 87.6299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 172.72 90.1699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 167.64 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 167.64 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 167.64 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4a0c1f8c-59d2-4d1c-90b2-cdb5f98abe0a")
-		)
-		(instances
-			(project "INO_main2"
-				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/fada6746-15fc-4639-b0a2-da224462bced"
-					(reference "TP27")
+					(reference "TP406")
 					(unit 1)
 				)
 			)
@@ -3467,7 +3186,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f93a90f6-0087-4eba-92be-3983244c3a62")
-		(property "Reference" "U6"
+		(property "Reference" "U401"
 			(at 142.494 55.3466 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3487,7 +3206,7 @@
 				)
 			)
 		)
-		(property "Footprint" "WOBCLibrary:TWELITE-SMD"
+		(property "Footprint" "RF_Module:MonoWireless_TWE-L-WX"
 			(at 142.24 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -3619,7 +3338,7 @@
 		(instances
 			(project "INO_main2"
 				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/fada6746-15fc-4639-b0a2-da224462bced"
-					(reference "U6")
+					(reference "U401")
 					(unit 1)
 				)
 			)
