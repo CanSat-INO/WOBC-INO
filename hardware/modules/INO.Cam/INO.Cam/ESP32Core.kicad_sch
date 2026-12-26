@@ -720,6 +720,135 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector_Generic:Conn_01x01"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x01"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x01_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C_Small"
 			(pin_numbers
 				(hide yes)
@@ -3174,10 +3303,6 @@
 		(uuid "fb60512d-0580-4d04-9c7b-b5092cc2bda8")
 	)
 	(no_connect
-		(at 231.14 115.57)
-		(uuid "12889389-025e-47e0-bb5d-17d4e5aa1247")
-	)
-	(no_connect
 		(at 35.56 165.1)
 		(uuid "181d0588-e85d-4e41-a0b5-4fde26334109")
 	)
@@ -3192,10 +3317,6 @@
 	(no_connect
 		(at 44.45 55.88)
 		(uuid "a6dbe16c-0383-49f8-9074-5a696b52f681")
-	)
-	(no_connect
-		(at 231.14 118.11)
-		(uuid "c3b5f4ac-331f-4b79-a19a-b262e51178e6")
 	)
 	(no_connect
 		(at 139.7 118.11)
@@ -3587,6 +3708,16 @@
 	)
 	(wire
 		(pts
+			(xy 231.14 115.57) (xy 238.76 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88ce1298-412f-48ed-8929-230e5e79b8bb")
+	)
+	(wire
+		(pts
 			(xy 33.02 95.25) (xy 33.02 96.52)
 		)
 		(stroke
@@ -3594,6 +3725,16 @@
 			(type default)
 		)
 		(uuid "8d333646-c2ff-47c0-a24c-1c3b53abf416")
+	)
+	(wire
+		(pts
+			(xy 237.49 119.38) (xy 238.76 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f66a2d2-f51e-4dc9-a9c2-6d0b1a38fbe5")
 	)
 	(wire
 		(pts
@@ -3624,6 +3765,16 @@
 			(type default)
 		)
 		(uuid "969c01d7-0022-4355-892d-391fbb9080df")
+	)
+	(wire
+		(pts
+			(xy 237.49 118.11) (xy 231.14 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4d9388f-ed5d-4586-9c2f-cde8b5b1dbe8")
 	)
 	(wire
 		(pts
@@ -3814,6 +3965,16 @@
 			(type default)
 		)
 		(uuid "e3e7b147-61b1-4184-acc1-503fb125fe3a")
+	)
+	(wire
+		(pts
+			(xy 237.49 119.38) (xy 237.49 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eacd1bdf-9881-4c93-87b6-16a861294863")
 	)
 	(wire
 		(pts
@@ -4821,7 +4982,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1ac5611e-79ea-4479-8101-cee5a3b01951")
-		(property "Reference" "R17"
+		(property "Reference" "R16"
 			(at 247.65 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4896,7 +5057,7 @@
 		(instances
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "R17")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -4913,7 +5074,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1c910bfe-7483-447e-8057-4796e5c58244")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR038"
 			(at 177.8 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -4985,7 +5146,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "#PWR039")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -5003,7 +5164,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1d50f4c7-ab73-47ed-bace-f143fedbeb5f")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR040"
 			(at 185.42 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -5075,7 +5236,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "#PWR041")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -5182,7 +5343,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "213a1b74-1726-4af8-8913-6d93c6aded38")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR041"
 			(at 245.11 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -5242,7 +5403,7 @@
 		(instances
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "#PWR042")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -5261,7 +5422,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "233a9f2c-ea97-48bb-b883-7cdd4bc2fcbe")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR043"
 			(at 262.89 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -5321,7 +5482,7 @@
 		(instances
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "#PWR044")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -5441,7 +5602,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3f33dcc0-ef80-4cf6-8ed0-96502f16115e")
-		(property "Reference" "R16"
+		(property "Reference" "R18"
 			(at 274.32 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5528,7 +5689,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "R16")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -5823,7 +5984,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5345656b-1412-4c75-be24-35fce8269408")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR039"
 			(at 185.42 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -5895,7 +6056,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "#PWR040")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -5912,7 +6073,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "54a2381d-bd90-4cae-ae51-30333aaf85eb")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR042"
 			(at 247.65 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -5984,7 +6145,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "#PWR043")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -6196,7 +6357,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6cf2a274-50e4-4ddb-9dab-db27f19f2e31")
-		(property "Reference" "R18"
+		(property "Reference" "R17"
 			(at 250.19 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6283,7 +6444,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "R18")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -6390,7 +6551,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "820871d5-d65a-4b5a-b747-96d9cef43fcb")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR037"
 			(at 172.72 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -6462,7 +6623,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "#PWR038")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -6675,7 +6836,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8e55ed8c-2663-4680-8570-da48b3ff2c68")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR044"
 			(at 271.78 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -6747,7 +6908,7 @@
 			)
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
-					(reference "#PWR037")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -7961,6 +8122,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 243.84 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cde82e0c-7ee0-4a41-8ec0-d1c9bf35f653")
+		(property "Reference" "J3"
+			(at 246.38 114.2999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x01"
+			(at 246.38 116.8399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWirePad_1x01_SMD_1x2mm"
+			(at 243.84 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 243.84 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "92d37145-c829-4978-9057-cce31640fa75")
+		)
+		(instances
+			(project "INO.Cam"
+				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Diode:ESD9B5.0ST5G")
 		(at 59.69 54.61 90)
 		(unit 1)
@@ -8059,6 +8299,85 @@
 			(project "INO.Cam"
 				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
 					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 243.84 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "da88a16c-8847-4b67-8f0f-263d58146930")
+		(property "Reference" "J4"
+			(at 246.38 118.1099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x01"
+			(at 246.38 120.6499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWirePad_1x01_SMD_1x2mm"
+			(at 243.84 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 243.84 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "60c0ece4-a6c6-4419-a95d-6bf59f266feb")
+		)
+		(instances
+			(project "INO.Cam"
+				(path "/f64675f4-de9e-4146-9205-a6d76584aca1/aa4f7720-359b-4ae0-afc8-4d3ecbcf7def"
+					(reference "J4")
 					(unit 1)
 				)
 			)
