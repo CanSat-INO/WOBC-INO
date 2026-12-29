@@ -947,7 +947,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "WOBCLibrary:WLP4_0P82X0P82_MEM-L"
+		(property "Footprint" "Magnetic_MMC5603NJ:FLIPCHIP-4_L0.8-W0.8-R2-C2-P0.40-TL"
 			(at 199.39 97.79 0)
 			(hide yes)
 			(show_name no)
