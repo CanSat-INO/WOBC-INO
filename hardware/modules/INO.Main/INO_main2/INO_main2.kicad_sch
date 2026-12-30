@@ -1249,9 +1249,9 @@
 				(justify left)
 			)
 		)
-		(pin "VIO" bidirectional
+		(pin "VDD" bidirectional
 			(at 196.85 109.22 180)
-			(uuid "107cd97d-bed6-4308-a1ea-ff402e25e892")
+			(uuid "327ee8e9-27fa-456e-aa98-2b423120daff")
 			(effects
 				(font
 					(size 1.27 1.27)

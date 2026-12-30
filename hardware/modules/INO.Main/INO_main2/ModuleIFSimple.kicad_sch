@@ -128,7 +128,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic_MountingPin:Conn_01x04_MountingPin"
+		(symbol "Connector_Generic:Conn_01x04"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -148,15 +148,14 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x04_MountingPin"
-				(at 1.27 -7.62 0)
+			(property "Value" "Conn_01x04"
+				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
 			(property "Footprint" ""
@@ -181,7 +180,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connectable mounting pin connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -203,7 +202,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Connector*:*_1x??-1MP*"
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -214,7 +213,7 @@
 					)
 				)
 			)
-			(symbol "Conn_01x04_MountingPin_1_1"
+			(symbol "Conn_01x04_1_1"
 				(rectangle
 					(start -1.27 3.81)
 					(end 1.27 -6.35)
@@ -268,26 +267,6 @@
 					)
 					(fill
 						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 -7.112) (xy 1.016 -7.112)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(text "Mounting"
-					(at 0 -6.731 0)
-					(effects
-						(font
-							(size 0.381 0.381)
-						)
 					)
 				)
 				(pin passive line
@@ -355,24 +334,6 @@
 						)
 					)
 					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -10.16 90)
-					(length 3.048)
-					(name "MountPin"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "MP"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -977,7 +938,7 @@
 		)
 		(uuid "36e33a2c-ddf0-40f7-ad94-0d1b25b7473a")
 	)
-	(hierarchical_label "VIO"
+	(hierarchical_label "VDD"
 		(shape bidirectional)
 		(at 165.1 63.5 180)
 		(effects
@@ -989,7 +950,7 @@
 		(uuid "a9f896c1-5c24-4d18-805e-8fa3db779532")
 	)
 	(symbol
-		(lib_id "Connector_Generic_MountingPin:Conn_01x04_MountingPin")
+		(lib_id "Connector_Generic:Conn_01x04")
 		(at 187.96 66.04 0)
 		(unit 1)
 		(body_style 1)
@@ -1001,7 +962,7 @@
 		(fields_autoplaced yes)
 		(uuid "021cb314-136b-4da4-8e1f-6729fd302d6d")
 		(property "Reference" "J301"
-			(at 191.135 66.3956 0)
+			(at 190.5 66.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1011,8 +972,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x04_MountingPin"
-			(at 191.135 68.9356 0)
+		(property "Value" "Conn_01x04"
+			(at 190.5 68.5799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1022,7 +983,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "WOBCLibrary:Grove_4P_L_SMD"
+		(property "Footprint" "Connector_JST:JST_PH_S4B-PH-K_1x04_P2.00mm_Horizontal"
 			(at 187.96 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -1044,7 +1005,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 187.96 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -1077,9 +1038,6 @@
 		)
 		(pin "4"
 			(uuid "bafc71a1-2f75-49b8-a8d1-b5abe265b516")
-		)
-		(pin "MP"
-			(uuid "05a7fa43-ce51-4efe-89e5-6a6434f551cb")
 		)
 		(instances
 			(project "INO_main2"
@@ -1209,100 +1167,6 @@
 			(project "ModuleIFSimple"
 				(path "/d339b9d8-51a7-460e-bb19-8d8c25d3e2aa"
 					(reference "C101")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 187.96 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8bee61be-f40c-46ad-816d-825def9d72d5")
-		(property "Reference" "#PWR0303"
-			(at 187.96 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 187.96 81.28 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 187.96 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 187.96 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 187.96 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f0f97f87-71a6-4434-89ea-2ca4ff70c86f")
-		)
-		(instances
-			(project "INO_main2"
-				(path "/0e866fdf-2273-4ef9-b52b-1b17648a6240/1a31c6bd-8b67-4423-b85d-df998b2b198e"
-					(reference "#PWR0303")
-					(unit 1)
-				)
-			)
-			(project "GS"
-				(path "/920f9ee9-d8de-4f24-ad72-1c45434a67fe/b6596e6a-331e-4110-9845-3f13c73105a2"
-					(reference "#PWR03")
-					(unit 1)
-				)
-				(path "/920f9ee9-d8de-4f24-ad72-1c45434a67fe/b68d4887-c983-40fc-adcd-c70e88ae0d4a"
-					(reference "#PWR03")
-					(unit 1)
-				)
-			)
-			(project "ModuleIFSimple"
-				(path "/d339b9d8-51a7-460e-bb19-8d8c25d3e2aa"
-					(reference "#PWR0103")
 					(unit 1)
 				)
 			)
