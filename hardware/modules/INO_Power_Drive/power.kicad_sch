@@ -638,172 +638,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Library:D_Schottky"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "D_Schottky"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Schottky diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode Schottky"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_Schottky_0_1"
-				(polyline
-					(pts
-						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_Schottky_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Library:GND"
 			(power global)
 			(pin_numbers
@@ -2017,16 +1851,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "充電USB給電入力"
-		(exclude_from_sim no)
-		(at 27.432 72.136 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "097e815c-f5d8-4163-83ea-2a7c160bb439")
-	)
 	(text "カメラ基板へ"
 		(exclude_from_sim no)
 		(at 227.33 46.482 0)
@@ -2049,7 +1873,7 @@
 	)
 	(text "書き込みUSB給電入力"
 		(exclude_from_sim no)
-		(at 27.94 81.28 0)
+		(at 40.64 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2146,12 +1970,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8ecb38a0-bea0-4caa-b800-1f66a1dd457b")
-	)
-	(junction
-		(at 68.58 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9a23768d-46b6-4e34-8230-c1f221769c39")
 	)
 	(junction
 		(at 219.71 83.82)
@@ -2253,16 +2071,6 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 76.2) (xy 68.58 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0bdd27b7-b4c4-4e83-9b88-25b055414982")
-	)
-	(wire
-		(pts
 			(xy 135.89 130.81) (xy 146.05 130.81)
 		)
 		(stroke
@@ -2280,16 +2088,6 @@
 			(type default)
 		)
 		(uuid "0f8a0be2-9865-4599-91c9-51f572f12710")
-	)
-	(wire
-		(pts
-			(xy 68.58 71.12) (xy 68.58 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "108036b6-948c-4887-9b51-5229e25b9eed")
 	)
 	(wire
 		(pts
@@ -2513,16 +2311,6 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 81.28) (xy 63.5 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5834b652-83dc-4746-abc6-e47318c8daac")
-	)
-	(wire
-		(pts
 			(xy 107.95 135.89) (xy 115.57 135.89)
 		)
 		(stroke
@@ -2530,16 +2318,6 @@
 			(type default)
 		)
 		(uuid "5be3f7ed-783c-4579-96cc-8ecce5cafaa6")
-	)
-	(wire
-		(pts
-			(xy 63.5 71.12) (xy 68.58 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c8375e8-eb22-4541-8974-1414135fb043")
 	)
 	(wire
 		(pts
@@ -2993,17 +2771,6 @@
 		)
 		(uuid "1f5f25f7-8c6a-4934-9cd9-ebc8cf373b01")
 	)
-	(hierarchical_label "USB_CHARGE_VBUS"
-		(shape input)
-		(at 55.88 71.12 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2a3a566f-96ee-404f-95bd-cd43a141d09d")
-	)
 	(hierarchical_label "BAT_BUS"
 		(shape input)
 		(at 97.79 115.57 180)
@@ -3017,7 +2784,7 @@
 	)
 	(hierarchical_label "USB_PROG_VBUS"
 		(shape input)
-		(at 55.88 81.28 180)
+		(at 68.58 76.2 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3645,86 +3412,6 @@
 			(project "INO_Power_Drive"
 				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/3c3a59d1-a976-44d7-9eec-1e75617c99f1"
 					(reference "U12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Library:D_Schottky")
-		(at 59.69 71.12 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "33f9007f-6626-4eab-acb1-76c1a30f1b64")
-		(property "Reference" "D11"
-			(at 60.0075 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "D_Schottky"
-			(at 60.0075 74.93 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 59.69 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 59.69 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Schottky diode"
-			(at 59.69 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "87022863-db4f-4549-9940-2728ca2a6905")
-		)
-		(pin "1"
-			(uuid "9b298b38-f5e2-4c0f-9a67-8597eb057c56")
-		)
-		(instances
-			(project "INO_Power_Drive"
-				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/3c3a59d1-a976-44d7-9eec-1e75617c99f1"
-					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -5572,86 +5259,6 @@
 			(project "INO_Power_Drive"
 				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/3c3a59d1-a976-44d7-9eec-1e75617c99f1"
 					(reference "#PWR0110")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Library:D_Schottky")
-		(at 59.69 81.28 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bb8f57cb-1105-42bf-a642-66676561dbc1")
-		(property "Reference" "D12"
-			(at 60.0075 87.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "D_Schottky"
-			(at 60.0075 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 59.69 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 59.69 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Schottky diode"
-			(at 59.69 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "82d6f3c2-609d-441b-b8c3-622270c39d75")
-		)
-		(pin "1"
-			(uuid "4691d623-3a05-4925-8dea-b087780cc1a5")
-		)
-		(instances
-			(project "INO_Power_Drive"
-				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/3c3a59d1-a976-44d7-9eec-1e75617c99f1"
-					(reference "D12")
 					(unit 1)
 				)
 			)

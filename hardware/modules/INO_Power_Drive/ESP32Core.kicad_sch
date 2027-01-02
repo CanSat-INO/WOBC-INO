@@ -6038,111 +6038,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Library:R")
-		(at 252.73 101.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6cf2a274-50e4-4ddb-9dab-db27f19f2e31")
-		(property "Reference" "R7"
-			(at 255.27 100.33 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 255.27 102.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 250.952 101.6 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 252.73 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 252.73 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25744"
-			(at 252.73 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a746d82c-c5d8-464e-a5ee-6ccc1fe57e67")
-		)
-		(pin "2"
-			(uuid "fe76dba3-e985-4748-839e-14deb8d660ad")
-		)
-		(instances
-			(project "INO_Power_Drive"
-				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/026d84db-c6e7-4362-bc71-5f7050826874"
-					(reference "R7")
-					(unit 1)
-				)
-			)
-			(project "GS"
-				(path "/920f9ee9-d8de-4f24-ad72-1c45434a67fe/951c9b78-7f7a-40cb-9924-3a13ae950f3e"
-					(reference "R7")
-					(unit 1)
-				)
-			)
-			(project "ESP32Core"
-				(path "/d339b9d8-51a7-460e-bb19-8d8c25d3e2aa"
-					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Library:+3V3")
 		(at 30.48 110.49 0)
 		(unit 1)
@@ -6215,6 +6110,99 @@
 			(project "INO_Power_Drive"
 				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/026d84db-c6e7-4362-bc71-5f7050826874"
 					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Library:R")
+		(at 252.73 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6f526b93-699c-4252-a7ff-ddce701f1e2b")
+		(property "Reference" "R7"
+			(at 255.27 100.3299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 255.27 102.8699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 250.952 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 252.73 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 252.73 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25900"
+			(at 252.73 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c25b932e-dada-416c-82fe-81a9b01bc96d")
+		)
+		(pin "2"
+			(uuid "225adddb-3523-4a83-b28e-68a6b8715ffb")
+		)
+		(instances
+			(project "INO_Power_Drive"
+				(path "/3b2e04ec-1ea6-485c-95d3-aa9339d002ec/026d84db-c6e7-4362-bc71-5f7050826874"
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -6685,7 +6673,7 @@
 		(fields_autoplaced yes)
 		(uuid "8d69f109-7e2b-4f0a-a4ec-52e1b3646dcf")
 		(property "Reference" "R5"
-			(at 123.19 57.15 0)
+			(at 123.19 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6695,8 +6683,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
-			(at 123.19 59.69 0)
+		(property "Value" "4.7k"
+			(at 123.19 59.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6739,7 +6727,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25744"
+		(property "LCSC" "C25900"
 			(at 120.65 58.42 0)
 			(hide yes)
 			(show_name no)
